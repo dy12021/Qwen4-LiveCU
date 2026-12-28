@@ -69,6 +69,10 @@ python predict.py --device cpu --wav your-command.wav --vectors command.npy
 
 计时均来自隔离 Windows 桌面上的窗口消息与应用效果检查，未计人工审批、物理显示链路和实体鼠标。独立的 540 条合成口语挑战更难，默认模式在 228 条正例上答对 86 条，312 条负例中误提议 4 条。自然说法模式对应 154 条和 25 条。选择模式前请先读[完整报告](REPORT.md)。
 
+### 从公开仓库复测
+
+从 GitHub 匿名下载代码，重新编译语言和视觉程序，再用 Hugging Face 下载件重复 180 次窗口实验。177 次点击通过效果检查，3 次拒绝与原实验相同。两轮的窗口采集方式略有不同。见[分项对比](REPORT.md#replay)和[逐条记录](results/hub-replay.csv)。在源码目录用 `python scripts/recheck.py` 即可离线核对两轮结果。
+
 ## 许可
 
 原始代码和适配器采用 [Apache-2.0](LICENSE)。Strata 补丁保留 [MIT 许可](patches/LICENSE-Strata)。详见 [NOTICE](NOTICE) 和 [来源](REPRODUCE.md#sources)。本项目为独立实验。

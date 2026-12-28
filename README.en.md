@@ -35,4 +35,6 @@ For a reproducible test, see [private desktop demos](REPRODUCE.md#demos). The te
 
 This is a constrained pointing prototype. It does not support general dialogue, speech output, arbitrary command names or autonomous desktop workflows. Never use it for consequential actions. Test only in disposable windows.
 
+An anonymous GitHub checkout, a clean engine build and weights downloaded from Hugging Face reproduced 177 successful clicks in 180 trials, with identical abstentions. The observer used its fallback capture path on 27 trials. Compare [the measurements](REPORT.md#replay) and [per-trial data](results/hub-replay.csv) offline with `python scripts/recheck.py`.
+
 Original work is Apache-2.0. See [NOTICE](NOTICE) and [Strata MIT license](patches/LICENSE-Strata).
