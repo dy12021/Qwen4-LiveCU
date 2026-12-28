@@ -1,5 +1,5 @@
 """Verify and extract exactly two upstream subtrees, then apply the reviewed LiveCU patches."""
-import os, argparse, hashlib, json, shutil, subprocess, tempfile, zipfile
+import argparse, hashlib, json, re, tempfile, zipfile
 from pathlib import Path
 root = Path(__file__).resolve().parents[1]
 patches = root/'patches'
@@ -8,6 +8,34 @@ runtime = root/'runtime'
 def sha(b): return hashlib.sha256(b).hexdigest()
 def require(ok, msg):
     if not ok: raise RuntimeError(msg)
+
+def patched(original, diff):
+    """Apply the fixed unified hunks exactly. No shell, global Git configuration or fuzzy offsets."""
+    lines=original.splitlines(keepends=True)
+    patch=diff.replace(b'\r\n',b'\n').splitlines(keepends=True)
+    require(patch[0].startswith(b'--- ') and patch[1].startswith(b'+++ '),'Invalid diff header')
+    out=[]
+    start=0
+    i=2
+    while i<len(patch):
+        h=re.fullmatch(rb'@@ -(\d+)(?:,(\d+))? \+(\d+)(?:,(\d+))? @@[^\n]*\n',patch[i])
+        require(h is not None,'Unexpected patch header')
+        a,n,b,m=map(int,h.groups(b'1'))
+        pos=max(0,a-1)
+        require(start<=pos<=len(lines),'Overlapping hunks')
+        out.extend(lines[start:pos])
+        require(len(out)==max(0,b-1),'Unexpected target offset')
+        i+=1
+        before=[];after=[]
+        while i<len(patch) and not patch[i].startswith(b'@@ '):
+            marker,payload=patch[i][:1],patch[i][1:]
+            require(marker in (b' ',b'+',b'-'),'Unsupported patch line')
+            if marker!=b'+':before.append(payload)
+            if marker!=b'-':after.append(payload)
+            i+=1
+        require(len(before)==n and len(after)==m and before==lines[pos:pos+n],'Patch context mismatch')
+        out.extend(after);start=pos+n
+    return b''.join(out+lines[start:])
 
 def source(path):
     if path: return path.resolve(strict=True)
@@ -45,11 +73,11 @@ def unpack(src, path):
             require(sha(''.join(lines).encode())==expect['sha256'], 'Upstream bytes changed: '+folder)
     for key, fp in pin['files'].items():
         target=path/key
-        if fp['src']:
-            require(sha(target.read_bytes().replace(b'\r\n',b'\n'))==fp['src'],key)
-            target.write_bytes(target.read_bytes().replace(b'\r\n',b'\n'))
-        subprocess.run(['git','-c','core.autocrlf=false','apply','--whitespace=nowarn',str(patches/fp['patch'])],cwd=path,check=True,env=dict(os.environ,GIT_CEILING_DIRECTORIES=str(path.parent)))
-        require(sha(target.read_bytes().replace(b'\r\n',b'\n'))==fp['out'],'Patch mismatch: '+key)
+        before=target.read_bytes().replace(b'\r\n',b'\n') if target.exists() else b''
+        require((sha(before) if before else None)==fp['src'],key)
+        result=patched(before,(patches/fp['patch']).read_bytes())
+        require(sha(result)==fp['out'],'Patch mismatch: '+key)
+        target.write_bytes(result)
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
