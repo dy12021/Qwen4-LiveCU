@@ -23,6 +23,16 @@ $py = '.\.venv\Scripts\python.exe'
 
 若没有样例按钮，安装简体中文语音后运行 `& $py scripts\make_samples.py`，再重启。也可以直接输入文字，或导入 20 毫秒至 7 秒的 16 kHz 单声道 16 位 PCM WAV。语音样例以原速输入模型，扬声器不播放。麦克风只在手动开启后工作。
 
+## 小窗口放大
+
+密集排列的按钮容易选错。可以在连接前打开「小窗口放大 1.25 倍」。窗口最长边不超过 1024 像素时，模型会收到放大后的当前帧，窗口名旁显示 1.25×。真实窗口和最终坐标不变。要切换此选项，先断开当前会话。
+
+| 连接前打开 | 放大已生效 |
+|---|---|
+| ![放大开关](results/capsule_toggle.png) | ![窗口旁的放大标识](results/capsule_detail.png) |
+
+同一编辑器的 60 对[小窗口实验](REPORT.md#scale)中，原尺寸完成 53 次，放大后完成 59 次。首帧计算更重，也没有跨应用验证。这个开关默认关闭。外部窗口始终逐次审批。
+
 ## 试一次连续操作
 
 1. 点「打开练习文档」。等到模型就绪，确认下方显示的是自己的练习窗口。
@@ -57,16 +67,17 @@ $py = '.\.venv\Scripts\python.exe'
 
 ## 自己复测
 
-先退出已打开的本项目实例。下面的命令在独立桌面里运行，不切换当前屏幕。每次改用新的标签以保留前一次结果。前两项只验证启动与界面。第三项需要双卡与样例，后两项还需要便携版 Notepad++。外部窗口测试会在专用临时文档上发出测试确认，禁止对个人窗口运行。
+先退出已打开的本项目实例。下面的命令在独立桌面里运行，不切换当前屏幕。每次改用新的标签以保留前一次结果。前两项只验证启动与界面。原尺寸和放大练习需要双卡与样例，后两项还需要便携版 Notepad++。外部窗口测试会在专用临时文档上发出测试确认，禁止对个人窗口运行。
 
 ```powershell
 $py = '.\.venv\Scripts\python.exe'
 & $py -B -X utf8 bench\isolated.py Pill01 capsule launcher
 & $py -B -X utf8 bench\isolated.py Pill02 capsule quick
 & $py -B -X utf8 bench\isolated.py Pill03 capsule flow
+& $py -B -X utf8 bench\isolated.py PillZoom capsule detail
 & $py scripts\resources.py npp
 & $py -B -X utf8 bench\isolated.py Pill04 capsule controls
 & $py -B -X utf8 bench\isolated.py Pill05 capsule external
 ```
 
-`launcher` 运行真正的批处理入口，`quick` 检查主题、折叠与托盘，`flow` 跑连续操作、重放旧确认、停止与断开，`controls` 检查过期、移动窗口和托盘断开，`external` 检查取消和确认后的真实文档效果。查看 `logs/<标签>.txt` 和 `results/<标签>/`。以命令退出码和文档检查为准。测试不打开实体麦克风。
+`launcher` 运行真正的批处理入口，`quick` 检查主题、折叠与托盘，`flow` 跑连续操作、重放旧确认、停止与断开，`detail` 在放大模式重跑练习并验证连接中不能切换，`controls` 检查过期、移动窗口和托盘断开，`external` 检查取消和确认后的真实文档效果。查看 `logs/<标签>.txt` 和 `results/<标签>/`。以命令退出码和文档检查为准。测试不打开实体麦克风。

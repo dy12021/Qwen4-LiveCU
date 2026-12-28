@@ -40,7 +40,7 @@ $py = '.\.venv\Scripts\python.exe'
 
 ### 可选的 Open Skydive 悬浮窗
 
-完成以上准备后，关闭独立运行的经典控制台，执行下列命令。Electron 单独安装，前端不调用上游的云服务。适配器仍为 1.0.0 版本。参见[悬浮窗操作、离线安装与五项界面检查](CAPSULE.md)。
+完成以上准备后，关闭独立运行的经典控制台，执行下列命令。Electron 单独安装，前端不调用上游的云服务。适配器仍为 1.0.0 版本。参见[悬浮窗操作、离线安装与六项界面检查](CAPSULE.md)。
 
 ```powershell
 & $py scripts\setup_capsule.py
@@ -72,6 +72,18 @@ $py = '.\.venv\Scripts\python.exe'
 ```
 
 选新的标签，保留 `results/Pause01.json`、`film/takes/Pause01` 和日志。采集器检查首段加 560 ms 静音和停止指令能否逐采样点还原 `samples/retract.wav`。核算器验证每次的 WAV、时间线、首帧及计划顺序。脚本不要求新机器跑出与[这次实验](REPORT.md#pause)相同的成绩。延迟从首段音频裁切点算起，上一节的 180 条实验从窗口出现算起。
+
+<a id="scale"></a>
+### 复测小窗口放大
+
+只需复核[120 条已发布记录](results/scale-windows.json)时，运行 `python scripts/check_scale.py`。重新测量需要准备相同语音和便携版 Notepad++，使用相同 Windows 缩放和窗口尺寸。两个条件逐对运行，第二轮反转先后顺序，界面会在独立桌面里的临时文档上实际点击。命令中的 2 表示两轮。用新标签保留旧记录。
+
+```powershell
+& $py -B -X utf8 bench\isolated.py Scale01 scale_windows 2
+& $py -B -X utf8 scripts\check_scale.py results\Scale01.json
+```
+
+核算器检查同一对的 WAV 散列、按钮矩形、试次顺序、命中范围和结果。不同机器的窗口尺寸不一致时，不宜把两次实验的延迟直接合并。详见[指标与局限](REPORT.md#scale)。
 
 ### 可选的识别辅助模式
 

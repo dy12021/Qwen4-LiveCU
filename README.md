@@ -16,6 +16,8 @@ LiveCU 是一个本地运行的桌面语音控制实验。它持续读取一个�
 
 已有完整运行环境时，先执行 `.\.venv\Scripts\python.exe scripts\setup_capsule.py`，再双击 [run-capsule.cmd](run-capsule.cmd)。初次使用见[安装与操作说明](CAPSULE.md)。[经典控制台](run.cmd) 仍然可用。两个界面共用同一个本地推理后端。
 
+在相邻按钮容易混淆的小对话框里，可以在连接前开启 **小窗口放大 1.25 倍**。Notepad++ 的[60 对对照实验](REPORT.md#scale)里，原尺寸完成 53 次，放大后完成 59 次。首帧编码开销上升，默认关闭。
+
 ## 先试哪一部分
 
 - **直接看结果**　下载源码并在浏览器打开 [report.html](report.html)，无需安装模型。可以逐条看 335 次实验的窗口截图、落点、音频活动和时序。也可以查看 [CSV](results/trials.csv)。

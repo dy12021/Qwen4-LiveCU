@@ -10,7 +10,7 @@ const root=path.dirname(__dirname)
 const documentPath=path.join(__dirname,'index.html')
 const mainURL=pathToFileURL(documentPath).href
 const shortcut='Control+Alt+F8'
-const ops=new Set(['sync','practice','list','mode','connect','disconnect','microphone','say','sample','wav','stop','clear','approve','deny','console','expanded'])
+const ops=new Set(['sync','practice','list','mode','detail','connect','disconnect','microphone','say','sample','wav','stop','clear','approve','deny','console','expanded'])
 const displayTitle='LiveCU · Open Skydive'
 let win=null, tray=null, child=null, state=null, stopping=false, restarting=false, registered=false, minimized=false
 let stream=null, reason='', dimensions={width:474,height:509}

@@ -14,6 +14,8 @@ The microphone starts off. Start with the practice document. Check the actual pi
 
 In a [separate 60-trial stop experiment](REPORT.md#pause) the editor received 35 clicks. Only 20 replaced all four occurrences. Thirteen changed one word and two left the document length unchanged. A spoken stop cannot undo a click. Always verify the target and stick to disposable documents.
 
+Optional 1.25× scaling for small windows is off by default. It increased verified task completions from 53/60 to 59/60 in [one paired Notepad++ experiment](REPORT.md#scale). The first image took longer to encode. This experiment used six synthetic utterances in one voice and five client widths. Other applications and voices remain untested for this setting.
+
 ## Try the audio adapter
 
 Use Python 3.11. A CPU is sufficient to produce vectors. Supply your own 16 kHz mono PCM16 WAV, 20 ms to 7 seconds long.

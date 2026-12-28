@@ -149,7 +149,7 @@ if mode == 'launcher':
     launcher()
 elif mode in ('external', 'controls'):
     editor_test()
-elif mode in ('flow', 'quick'):
+elif mode in ('flow', 'quick', 'detail'):
     run_driver()
 else:
-    raise ValueError('Choose launcher, quick, flow, controls or external')
+    raise ValueError('Choose launcher, quick, flow, detail, controls or external')

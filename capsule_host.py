@@ -13,6 +13,7 @@ import time
 
 from PIL import Image
 from app import App, BASE, MODES, RED, TEAL, Window, gui, pid, tk, visible
+from livecu.detail import Enlarged
 
 # These are local example filenames, never user-controlled paths.
 SAMPLES = {
@@ -33,6 +34,7 @@ COMMANDS = {
     'practice',
     'disconnect',
     'mode',
+    'detail',
     'say',
     'sample',
     'microphone',
@@ -103,6 +105,7 @@ class Capsule(App):
         self.closing = False
         self.turns = 0
         self.activity = []
+        self.enlarge = False
         root.withdraw()
         super().__init__(root)
         root.protocol('WM_DELETE_WINDOW', self.hide_console)
@@ -113,6 +116,17 @@ class Capsule(App):
         self.stop()
         self.r.withdraw()
         self.mark('idle')
+
+    def attach(self):
+        # App.attach passes this encoder to a single new Controller. Never switch the encoder
+        # while a session owns its observation history or an uncommitted proposal.
+        vision = self.vision
+        if self.enlarge and vision is not None:
+            self.vision = Enlarged(vision)
+        try:
+            super().attach()
+        finally:
+            self.vision = vision
 
     def redraw(self):
         if self.exiting:
@@ -259,6 +273,11 @@ class Capsule(App):
         if op == 'sync':
             self.last_packet = None
             return
+        if op == 'detail':
+            if not self.loading and self.s is None and type(v) is bool:
+                self.enlarge = v
+            self.last_packet = None
+            return
         if op == 'expanded':
             self.expanded = v is True
             if not self.expanded:
@@ -396,6 +415,8 @@ class Capsule(App):
             loading=self.loading,
             loaded=self.q is not None,
             connected=ok,
+            enlarge=self.enlarge,
+            scaled=bool(self.enlarge and frame is not None and Enlarged.applies(frame.bgr)),
             attached=bool(s),
             practice=practice,
             automatic=bool(practice and self.auto.get()),

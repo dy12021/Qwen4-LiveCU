@@ -35,6 +35,10 @@
       </div>
       <button class="primary wide" id="practice"><i data-icon="doc"></i>打开练习文档</button>
       <button class="secondary wide" id="choose"><i data-icon="window"></i>选择其他窗口</button>
+      <label class="detailChoice" title="仅放大送入视觉模型的小窗口截图，最长边须不超过 1024 像素。可能增加耗时。">
+        <input id="detail" type="checkbox" role="switch"><span class="switch"></span>
+        <span>小窗口放大 1.25 倍</span><small>增加视觉计算量</small>
+      </label>
       <p class="privacy"><i data-icon="lock"></i>仅在本机处理，麦克风默认关闭</p>
     </div>
     <div id="windows" hidden>
@@ -52,7 +56,7 @@
       <button id="retry" class="secondary wide">重新连接后端</button>
     </div>
     <div id="active" hidden>
-      <div class="row target"><i data-icon="window"></i><b id="source"></b><button id="disconnect" class="link">断开</button></div>
+      <div class="row target"><i data-icon="window"></i><b id="source"></b><span id="magnification" title="视觉模型输入已放大，蓝圈仍按原窗口标记" hidden>1.25×</span><button id="disconnect" class="link">断开</button></div>
       <div id="preview"><img id="frame" alt="当前窗口预览" hidden><span id="waiting">等待读取画面</span></div>
       <div class="meta"><span id="counts"></span><span id="safety">逐次确认</span></div>
       <div class="compose">

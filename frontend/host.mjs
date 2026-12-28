@@ -194,6 +194,9 @@ function paint(){
   $('runtime').textContent=!state?'启动中':s.loaded?'双卡就绪':s.loading?'加载中':fail?'未连接':'本地模型'
   document.querySelector('.stamp').classList.toggle('ready',Boolean(s.loaded))
   $('console').disabled=!state||fail
+  $('detail').checked=Boolean(s.enlarge)
+  $('detail').disabled=Boolean(!state||s.loading||s.connected||s.attached||fail)
+  visible('magnification',Boolean(s.scaled))
   if(fail)$('failMessage').textContent=s.failure
   if(s.loading){
     $('loadingText').textContent=s.detail||'正在加载双卡模型'
@@ -231,6 +234,7 @@ $('theme').onclick=()=>{theme=theme==='dark'?'light':'dark';setTheme();paint()}
 $('quit').onclick=()=>send('close')
 $('console').onclick=()=>send('console')
 $('practice').onclick=()=>send('practice')
+$('detail').onchange=()=>send('detail',$('detail').checked)
 $('choose').onclick=()=>{choosing=true;send('list');paint()}
 $('refresh').onclick=()=>send('list')
 $('back').onclick=()=>{choosing=false;$('options').replaceChildren();lastList=-1;send('expanded',false);send('expanded',true);paint()}

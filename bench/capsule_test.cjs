@@ -75,6 +75,7 @@ async function setup(){
  await until(visible('#practice'),10)
  assert.equal(latest.connected,false)
  assert.equal(latest.mic,false)
+ assert.equal(latest.enlarge,false)
  assert.equal(latest.choices.length,0)
  assert.equal(latest.streamId,0)
  log('Ready, sandbox',await run('typeof require'),latest.mode,latest.samples?Object.keys(latest.samples).length:'none')
@@ -82,6 +83,11 @@ async function setup(){
 }
 async function quick(){
  await click('#theme');await record('theme')
+ await click('#detail')
+ await until(()=>latest.enlarge)
+ await record('detail')
+ await click('#detail')
+ await until(()=>!latest.enlarge)
  await click('#theme')
  await click('.skydive-capsule-root [aria-label="收起面板"]')
  await until('document.querySelector("#sheet").hidden')
@@ -112,12 +118,21 @@ async function review(){
  return latest.review.id
 }
 async function flow(){
+ if(kind==='detail'){
+  await click('#detail')
+  await until(()=>latest.enlarge)
+  await record('detail')
+ }
  await click('#practice')
  await until(()=>latest.loading||latest.connected,15)
  await record('loading')
  await until(()=>latest.connected&&latest.practice,185)
  await until('document.querySelector("#frame").naturalWidth>0')
  assert.equal(latest.automatic,false)
+ assert.equal(latest.scaled,kind==='detail')
+ await run("window.livecu.send('detail',"+String(!latest.enlarge)+")")
+ await sleep(160)
+ assert.equal(latest.enlarge,kind==='detail')
  await record('practice')
  await click('[data-sample="find"]')
  const first=await review();await record('review')
@@ -262,7 +277,7 @@ async function go(){
  try{
   await setup()
   if(kind==='quick')await quick()
-  else if(kind==='flow')await flow()
+  else if(kind==='flow'||kind==='detail')await flow()
   else if(kind==='external')await external()
   else if(kind==='controls')await controls()
   else throw Error('unrecognized QA mode')
