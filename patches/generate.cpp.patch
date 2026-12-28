@@ -1,0 +1,134 @@
+--- a/engine/src/program/generate.cpp
++++ b/engine/src/program/generate.cpp
+@@ -21656,9 +21656,20 @@
+         if (ram_adapt2.on && ram_adapt2.prompt_w > 0.0f) {
+             ram_adapt2.seed.assign((size_t) (g.n_layers * g.n_expert), 0.0f);
+         }
+-        if ((ram_adapt2.on && ram_adapt2.prompt_w > 0.0f) || prompt_warm_on) {
++        std::FILE* lab_routes=nullptr;
++        if (const char* logfile=std::getenv("Q4PD_RECORD_ROUTES")) {
++            lab_routes=std::fopen(logfile,"wb");
++            if(!lab_routes || g.n_expert!=256 || g.n_layers!=40) {std::fprintf(stderr,"invalid lab route target");return 1;}
++        }
++        if (lab_routes || (ram_adapt2.on && ram_adapt2.prompt_w > 0.0f) || prompt_warm_on) {
+             sp.on_routes = [&](int64_t l, const int32_t* ids, int64_t n) {
+                 if (l < 0 || l >= g.n_layers || n <= 0) return;
++                if(lab_routes) {
++                    uint32_t rec[258]={}; rec[0]=(uint32_t)l; rec[1]=(uint32_t)n;
++                    for(int64_t j=0;j<n;++j)if(ids[j]>=0 && ids[j]<256)++rec[2+ids[j]];
++                    if(std::fwrite(rec,sizeof(rec),1,lab_routes)!=1) std::abort();
++                    if (l==39) std::fflush(lab_routes);
++                }
+                 if (ram_adapt2.on && ram_adapt2.prompt_w > 0.0f && !ram_adapt2.seed.empty()) {
+                     const float per = ram_adapt2.prompt_w * 20.0f * (float) g.n_expert_used / (float) n;   // = w x 20 / tokens
+                     float* sd = ram_adapt2.seed.data() + l * g.n_expert;
+@@ -27072,6 +27083,7 @@
+                     refuse(std::string("session identity: ") + e.what(), strata::core::SessionError::io);
+                     continue;
+                 }
++                #include "pd.inc"
+                 if (save) {
+                     if (!live_ok || live.empty()) { refuse("no complete session to save"); continue; }
+                     size_t bytes = 0, kept = 0;
+@@ -27525,7 +27537,7 @@
+                 S_mtp = (n >= o.spec_long_ctx && S_mtp_uncapped > 2) ? 2 : S_mtp_uncapped;
+                 mtp.set_max_drafts(S_mtp - 1);
+             }
+-            if (req_prefill_only && (geni || o.batch > 0 || n < 2)) {
++            if (req_prefill_only && ((geni && !std::getenv("Q4PD_VISION")) || o.batch > 0 || n < 2)) {
+                 std::printf("ERR prefill=1 needs a text prompt of at least 2 tokens and no --batch\n");
+                 continue;
+             }
+@@ -27554,7 +27566,7 @@
+                 if (!geni) {
+                     for (int64_t c = 0; c < cells; ++c) put(c, c, c, c);
+                 } else {
+-                    struct Img { int64_t n, nx, ny; size_t off; };
++                    struct Img { int64_t n, nx, ny; size_t off; std::vector<int32_t> cells; bool audio; };
+                     std::vector<Img> imgs;
+                     img_rows.clear();
+                     std::FILE* f = std::fopen(emb_path.c_str(), "rb");
+@@ -27563,47 +27575,65 @@
+                         int32_t hdr[5];
+                         const size_t got = std::fread(hdr, sizeof(int32_t), 5, f);
+                         if (got == 0) break;
+-                        if (got != 5 || hdr[0] != 0x31455653 || hdr[1] < 1 || hdr[2] < 1 || hdr[3] < 1 ||
+-                            (int64_t) hdr[2] * hdr[3] != hdr[1] || hdr[4] != (int32_t) g.n_embd) {
++                        const bool sparse = got==5 && hdr[0]==0x32455653 && std::getenv("Q4PD_VISION");
++                        const bool audio=got==5 && hdr[0]==0x31415543 && std::getenv("LIVE_AUDIO");
++                        if (got != 5 || (!sparse && !audio && hdr[0] != 0x31455653) ||
++                            (audio && (hdr[1]!=hdr[2] || hdr[3]!=1)) || hdr[1]<1 || hdr[1]>n || hdr[2]<1 || hdr[3]<1 ||
++                            img_rows.size()/g.n_embd > (size_t)(n-hdr[1]) ||
++                            (sparse ? ((int64_t)hdr[2]*hdr[3] < hdr[1] || (int64_t)hdr[2]*hdr[3] > 8192)
++                                    : ((int64_t) hdr[2] * hdr[3] != hdr[1])) || hdr[4] != (int32_t) g.n_embd) {
+                             ve = "bad embeddings file (expected strata-vision records of width " +
+                                  std::to_string((long long) g.n_embd) + ")";
+                             break;
+                         }
++                        std::vector<int32_t> cells_kept;
++                        if(sparse) {
++                            cells_kept.resize(hdr[1]);
++                            if(std::fread(cells_kept.data(),sizeof(int32_t),hdr[1],f)!=(size_t)hdr[1]) {ve="truncated SVE2 position index";break;}
++                            int last=-1;
++                            for(int v:cells_kept){if(v<=last || v>=hdr[2]*hdr[3]){ve="bad SVE2 cell";break;} last=v;}
++                            if(!ve.empty())break;
++                        }
+                         const size_t off = img_rows.size(), cnt = (size_t) hdr[1] * (size_t) hdr[4];
+                         img_rows.resize(off + cnt);
+                         if (std::fread(img_rows.data() + off, sizeof(float), cnt, f) != cnt) { ve = "short embeddings file"; break; }
+-                        imgs.push_back({hdr[1], hdr[2], hdr[3], off});
++                        if (audio && !std::all_of(img_rows.begin()+off,img_rows.end(),[](float v){return std::isfinite(v);})) {ve="non-finite audio";break;}
++                        imgs.push_back({hdr[1], hdr[2], hdr[3], off, std::move(cells_kept),audio});
+                     }
+                     if (f) std::fclose(f);
+                     int64_t p = 0, i = 0;
+                     size_t k = 0;
+                     while (ve.empty() && i < n) {
+-                        if (ids[(size_t) i] != kImagePad) { put(i, p, p, p); ++p; ++i; continue; }
++                        const int64_t visual_id = ids[(size_t) i];
++                        if (visual_id != kImagePad && !(visual_id == 248057 && std::getenv("Q4PD_VISION")) && !(visual_id == 248076 && std::getenv("LIVE_AUDIO"))) { put(i, p, p, p); ++p; ++i; continue; }
+                         if (k >= imgs.size()) { ve = "the prompt has more images than the embeddings file"; break; }
+                         const Img& im = imgs[k++];
++                        if (im.audio!=(visual_id==248076)) {ve="audio record and audio pad do not match";break;}
+                         {   // what the conversation cache compares: a picture is its grid and its embeddings
+                             const int64_t grid[3] = {im.n, im.nx, im.ny};
+                             uint64_t h = fnv1a(grid, sizeof grid);
+-                            if (req_img_keys.size() == imgs.size())   // #2228: the server's key for picture k
++                            if (!im.audio && req_img_keys.size() == imgs.size())   // Never identify audio by a caller-supplied key
+                                 h = fnv1a(&req_img_keys[k - 1], sizeof(uint64_t), h);
+                             else
+                                 h = fnv1a(img_rows.data() + im.off, (size_t) im.n * (size_t) g.n_embd * sizeof(float), h);
++                            if(!im.cells.empty())h=fnv1a(im.cells.data(),im.cells.size()*sizeof(int32_t),h);
+                             req_imgs.push_back({i, h});
+                         }
+                         for (int64_t j = 0; j < im.n && ve.empty(); ++j)
+-                            if (i + j >= n || ids[(size_t) (i + j)] != kImagePad)
++                            if (i + j >= n || ids[(size_t) (i + j)] != visual_id)
+                                 ve = "image " + std::to_string(k) + " has " + std::to_string((long long) im.n) +
+                                      " rows but fewer <|image_pad|> tokens";
+                         for (int64_t j = 0; j < im.n && ve.empty(); ++j) {
+-                            const int64_t y = j / im.nx, x = j % im.nx;
+-                            put(i + j, p, p + y, p + x);
++                            const int64_t original = im.cells.empty()?j:im.cells[j], y = original/im.nx, x = original%im.nx;
++                            if(im.audio) put(i+j,p+j,p+j,p+j);
++                            else put(i + j, p, p + y, p + x);
+                             row_ptr[(size_t) (i + j)] = img_rows.data() + im.off + (size_t) j * (size_t) g.n_embd;
+                         }
+                         i += im.n;
+                         p += std::max(im.nx, im.ny);
+                     }
+                     if (ve.empty() && k != imgs.size()) ve = "the embeddings file has more images than the prompt";
+-                    if (ve.empty() && n > 0 && ids[(size_t) (n - 1)] == kImagePad) ve = "the prompt cannot end in an image";
++                    if (ve.empty() && n > 0 && (ids[(size_t) (n - 1)] == kImagePad || ids[(size_t) (n - 1)] == 248057 || ids[(size_t) (n - 1)] == 248076)) ve = "the prompt cannot end in a modality pad";
+                     for (int64_t c = n; ve.empty() && c < cells; ++c) put(c, p + (c - n), p + (c - n), p + (c - n));
+                 }
+                 tr("positions built", (long long) img_rows.size());
+@@ -31976,7 +32006,7 @@
+             // (PR #65, code-martin.)  Only for a system prompt of --prompt-cache-root tokens or more: a small one
+             // is cheaper to read again than the extra part costs (~0.3 s).
+             const int64_t last_turn = turn_at;   // ckpt=0 drops the split there, the root is still looked for before it
+-            if (!req_ckpt) turn_at = -1;
++            if (!req_ckpt || std::getenv("Q4PD_LINEAR")) turn_at = -1;
+             int64_t root_at = -1;
+             if (o.prompt_cache > 0 && o.turn_token >= 0 && o.prompt_cache_root > 0 && (read_from == 0 || resumed_from0))
+                 for (int64_t i = 1; i < last_turn; ++i)

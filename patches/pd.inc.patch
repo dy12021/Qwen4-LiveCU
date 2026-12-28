@@ -1,0 +1,136 @@
+--- /dev/null
++++ b/engine/src/program/pd.inc
+@@ -0,0 +1,133 @@
++// Local lab, strictly alternating, single writer at a time. No sockets or general session API.
++// Both children are started by lab.py. A unique, non-persistent pagefile mapping is owned by the parent.
++if (const char *bus = std::getenv("Q4PD_BUS"); bus && *bus && path.find(".exchange")!=std::string::npos) {
++    constexpr size_t cap = 192ull<<20;
++    struct Header {
++        uint64_t magic, model, config, epoch, from, ack, bytes, n, base, images, fingerprint;
++        int32_t ids[8192];
++        strata::core::ConversationImageKey imgs[128];
++    };
++    static Header *h = nullptr;
++    static cudaStream_t st = nullptr;
++    static uint64_t seen = 0;
++    static bool locked = false;
++    const uint64_t tag=0x504451344d454d32ull;
++    try {
++        auto check = [](bool ok, const char* why){if (!ok) throw std::runtime_error(why);};
++        auto cu = [&](cudaError_t status){ if(status!=cudaSuccess) throw std::runtime_error(cudaGetErrorString(status)); };
++        check(!use_mtp && !ss.shared_kv, "unsupported MTP/shared KV");
++        check(ss.qsa_alloc==10 && ss.gdn_alloc==30,"unexpected layer geometry");
++        check(!ss.gdn_defer && !nan_flush,"deferred GDN or poisoned state");
++        check(o.cvec_files.empty() && cvec_cached, "control vector modes unsupported");
++        if(!h) {
++            HANDLE f=OpenFileMappingA(FILE_MAP_ALL_ACCESS,FALSE,bus);
++            check(f!=nullptr,"missing mapping");
++            h=(Header*)MapViewOfFile(f,FILE_MAP_ALL_ACCESS,0,0,cap);
++            CloseHandle(f);
++            check(h!=nullptr,"mapping failed");
++            // The OS reclaims the mapping when the experiment's two child processes exit.
++            locked=(cudaHostRegister(h,cap,cudaHostRegisterDefault)==cudaSuccess);
++            if(!locked)(void)cudaGetLastError();
++            cu(cudaStreamCreateWithFlags(&st,cudaStreamNonBlocking));
++            std::fprintf(stderr,"PD private exchange: page-locked=%d\n",int(locked));
++        }
++        cu(cudaDeviceSynchronize());
++        const uint64_t pid=GetCurrentProcessId();
++        const uint64_t n=save?live.size():h->n;
++        check(n>=1 && n<=8192 && n<=(uint64_t)ss.max_cells,"invalid length");
++        strata::core::ConversationStateSizes sz;
++        check(strata::core::conversation_session_sizes(g,ss,sz,err),"geometry failed");
++        uint64_t base=0;
++        const bool replay=std::getenv("Q4PD_REPLAY")!=nullptr;
++        if(save) {
++            check(live_ok && live_imgs.size()<=128,"no live session");
++            // Only a confirmed, identical prefix known by both engines is eligible for delta transfer.
++            const bool accepted = replay ? (h->ack && h->ack!=pid && h->from==pid) : (h->ack==pid && h->from!=pid);
++            if(h->magic==tag && h->epoch==seen && accepted &&
++                h->model==id.model && h->config==id.config && h->n<=n &&
++                h->images<=live_imgs.size() && std::equal(h->ids,h->ids+h->n,live.begin()) &&
++                std::equal(h->imgs,h->imgs+h->images,live_imgs.begin()) && !std::getenv("Q4PD_FULL"))
++                base=h->n;
++            h->magic=0;
++            h->model=id.model; h->config=id.config; h->from=pid; h->ack=0;
++            ++h->epoch; h->n=n; h->base=base; h->images=live_imgs.size();
++            std::copy(live.begin(),live.end(),h->ids); std::copy(live_imgs.begin(),live_imgs.end(),h->imgs);
++        } else {
++            check(h->magic==tag && h->epoch>seen && h->from!=pid && !h->ack,"wrong epoch");
++            check(h->model==id.model && h->config==id.config && h->images<=128,"model/config mismatch");
++            base=h->base;
++            check(base<=n && (!base || (live_ok && (replay ? base<=live.size() : base==live.size()) && live_imgs.size()<=h->images &&
++                 std::equal(live.begin(),live.begin()+base,h->ids) && std::equal(live_imgs.begin(),live_imgs.end(),h->imgs))),"wrong resident prefix");
++            live_ok=false;
++        }
++        size_t pos=(sizeof(Header)+255)&~size_t(255);
++        auto move=[&](void* gpu,size_t len){
++            if(!len)return;
++            check(gpu && len<=cap-pos,"bad span");
++            void* host=(uint8_t*)h+pos;
++            cu(cudaMemcpyAsync(save?host:gpu,save?gpu:host,len,save?cudaMemcpyDeviceToHost:cudaMemcpyHostToDevice,st));
++            pos+=(len+63)&~size_t(63);
++        };
++        move(ss.gdn_state,sz.gdn);
++        move(ss.ple_hist,sz.ple);
++        const size_t ps=strata::kernels::qsa_real_shapes().page_size;
++        const size_t ib=strata::kernels::qsa_real_shapes().idx_block;
++        const size_t cellstart=(base/ps)*ps, end=((n+ps-1)/ps)*ps;
++        const size_t cols=size_t(g.head_dim)*size_t(g.n_head_kv);
++        const size_t r0=base/ib, r1=n/ib+1;
++        for(int j=0;j<ss.qsa_alloc;++j) {
++            auto &a=ss.qsa_states[j];
++            check(a.kv_int8 && !a.kv_hybrid && !a.kv_q4 && a.kv_mode==0 && !a.idx_pooled_q8 &&
++                !a.idx_pooled_f16 && !a.idx_pooled_shared && a.kv_elastic<0 &&
++                end<=size_t(a.n_pages)*ps && r1<=size_t(a.idx_pooled_rows),"unsupported KV layout");
++            move(a.idx_tail,sz.tail); move(a.idx_dead,sz.dead); move(a.idx_block_pos,sz.block_pos);
++            move(a.idx_pooled+r0*g.idx_key_dim,(r1-r0)*g.idx_key_dim*sizeof(float));
++            move(a.k_q+cellstart*cols,(end-cellstart)*cols);
++            move(a.v_q+cellstart*cols,(end-cellstart)*cols);
++            move(a.k_scale+cellstart*cols/64,(end-cellstart)*cols/64*2);
++            move(a.v_scale+cellstart*cols/64,(end-cellstart)*cols/64*2);
++        }
++        cu(cudaStreamSynchronize(st));
++        if (std::getenv("Q4PD_VERIFY")) {
++            // Diagnostic only: re-read the entire logical state, including resident KV pages
++            // which were intentionally left out of the transfer, from EACH GPU independently.
++            std::vector<uint8_t> host;
++            uint64_t fingerprint = 1469598103934665603ull;
++            auto add_span=[&](const void* dev, size_t len) {
++                if(!len)return;
++                host.resize(len);
++                cu(cudaMemcpy(host.data(),dev,len,cudaMemcpyDeviceToHost));
++                fingerprint=fnv1a(host.data(),len,fingerprint);
++            };
++            add_span(ss.gdn_state,sz.gdn); add_span(ss.ple_hist,sz.ple);
++            for(int j=0;j<ss.qsa_alloc;++j) {
++                auto &a=ss.qsa_states[j];
++                add_span(a.idx_tail,sz.tail);add_span(a.idx_dead,sz.dead);add_span(a.idx_block_pos,sz.block_pos);
++                add_span(a.idx_pooled,r1*g.idx_key_dim*sizeof(float));
++                add_span(a.k_q,n*cols);add_span(a.v_q,n*cols);
++                add_span(a.k_scale,n*cols/64*2);add_span(a.v_scale,n*cols/64*2);
++            }
++            if(save)h->fingerprint=fingerprint;
++            else check(h->fingerprint==fingerprint,"full GPU state fingerprint mismatch");
++            std::fprintf(stderr,"PD full verification %s epoch %llu n %llu fingerprint %016llx\n",
++               save?"send":"receive",(unsigned long long)h->epoch,(unsigned long long)n,(unsigned long long)fingerprint);
++        }
++        if(save) {
++            h->bytes=pos;
++            std::atomic_thread_fence(std::memory_order_release);
++            h->magic=tag;
++        } else {
++            check(pos==h->bytes,"state length mismatch");
++            ss.ple_prev[0]=n<2?-1:h->ids[n-2];ss.ple_prev[1]=h->ids[n-1];
++            live.assign(h->ids,h->ids+n);live_imgs.assign(h->imgs,h->imgs+h->images);
++            checks.clear();tail_ckpt_len=-1;
++            live_ok=true; h->ack=pid;
++        }
++        seen=h->epoch;
++        std::printf("%s %zu %zu %.3f base=%zu pin=%d epoch=%zu\n",save?"SAVED":"RESTORED",(size_t)n,pos,ms(),(size_t)base,int(locked),(size_t)seen);
++        std::fflush(stdout);
++    } catch(const std::exception& ex){
++        std::fprintf(stderr,"PD failure: %s\n",ex.what());std::printf("ERR PD failure: %s\n",ex.what());std::fflush(stdout);return 1;
++    }
++    continue;
++}

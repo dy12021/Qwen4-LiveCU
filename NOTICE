@@ -1,0 +1,32 @@
+Qwen4 LiveCU 1.0.0
+Copyright 2026 dy12021
+
+The projection and domain networks were trained for this project. The target
+tables and the bank buffers are derived from a quantized Qwen4-35B-A3B
+embedding matrix. Changes include row selection, dequantization and conversion
+to float32 arrays for command supervision and confidence estimation.
+Qwen Team, Alibaba Cloud. https://huggingface.co/Qwen/Qwen4-35B-A3B
+Apache License, Version 2.0. See LICENSE.
+
+Runtime dependency (downloaded separately)
+Qwen Team, Qwen3-Omni-30B-A3B-Instruct, audio tower only.
+https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct
+
+The Chinese command corpora use locally generated Windows speech.
+The word adapter also uses the Mini Speech Commands excerpt from
+Pete Warden's Speech Commands dataset, Google, Creative Commons Attribution 4.0.
+https://www.tensorflow.org/datasets/catalog/speech_commands
+https://creativecommons.org/licenses/by/4.0/
+Audio was trimmed, converted to features and grouped by speaker.
+No raw speech examples or third-party model runtimes are distributed here.
+The files under patches/ describe modifications to Strata (Niko1221 and
+contributors). They include code from Strata and retain its MIT license.
+See patches/LICENSE-Strata and patches/strata.json for the pinned revision.
+
+The benchmark includes measurements from HSK recordings by Yue Tan,
+Nicolas Vion and Hugo Pierre Lopez, Audio-CMN, 2015, CC BY-SA 4.0.
+https://github.com/hugolpz/audio-cmn
+https://creativecommons.org/licenses/by-sa/4.0/
+Recordings were trimmed and resampled for evaluation. Audio is not included.
+Notepad++ and Microsoft Windows interface screenshots in results/ show the
+test environment. Rights to third-party interfaces remain with their owners.

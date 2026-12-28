@@ -1,0 +1,915 @@
+{
+ "anchor": {
+  "total": 20,
+  "good": 20,
+  "strict": 20,
+  "clicks": 20,
+  "wrong_clicks": 0,
+  "misses": 0,
+  "latency": {
+   "n": 20,
+   "p50": 313.659,
+   "p95": 372.1
+  },
+  "early": {
+   "n": 0,
+   "p50": null,
+   "p95": null
+  },
+  "trigger": {
+   "n": 20,
+   "p50": 319.235,
+   "p95": 377.288
+  },
+  "confirm": {
+   "n": 0,
+   "p50": null,
+   "p95": null
+  },
+  "drain": {
+   "n": 0,
+   "p50": null,
+   "p95": null
+  },
+  "check": {
+   "n": 20,
+   "p50": 10.761,
+   "p95": 13.713
+  },
+  "all_latency": {
+   "n": 20,
+   "p50": 313.659,
+   "p95": 372.1
+  }
+ },
+ "continue": {
+  "total": 31,
+  "good": 30,
+  "strict": 30,
+  "clicks": 30,
+  "wrong_clicks": 0,
+  "misses": 1,
+  "latency": {
+   "n": 30,
+   "p50": 710.263,
+   "p95": 787.012
+  },
+  "early": {
+   "n": 29,
+   "p50": 313.918,
+   "p95": 477.054
+  },
+  "trigger": {
+   "n": 30,
+   "p50": 1547.236,
+   "p95": 1987.968
+  },
+  "confirm": {
+   "n": 0,
+   "p50": null,
+   "p95": null
+  },
+  "drain": {
+   "n": 0,
+   "p50": null,
+   "p95": null
+  },
+  "check": {
+   "n": 30,
+   "p50": 9.987,
+   "p95": 26.895
+  },
+  "all_latency": {
+   "n": 30,
+   "p50": 710.263,
+   "p95": 787.012
+  }
+ },
+ "correction": {
+  "total": 3,
+  "good": 3,
+  "strict": 3,
+  "clicks": 3,
+  "wrong_clicks": 0,
+  "misses": 0,
+  "latency": {
+   "n": 3,
+   "p50": 746.036,
+   "p95": 770.043
+  },
+  "early": {
+   "n": 3,
+   "p50": 329.715,
+   "p95": 356.919
+  },
+  "trigger": {
+   "n": 3,
+   "p50": 3307.147,
+   "p95": 3631.347
+  },
+  "confirm": {
+   "n": 0,
+   "p50": null,
+   "p95": null
+  },
+  "drain": {
+   "n": 0,
+   "p50": null,
+   "p95": null
+  },
+  "check": {
+   "n": 3,
+   "p50": 10.764,
+   "p95": 10.819
+  },
+  "all_latency": {
+   "n": 3,
+   "p50": 746.036,
+   "p95": 770.043
+  }
+ },
+ "dialog": {
+  "total": 60,
+  "good": 57,
+  "strict": 57,
+  "clicks": 57,
+  "wrong_clicks": 0,
+  "misses": 3,
+  "latency": {
+   "n": 57,
+   "p50": 156.042,
+   "p95": 174.887
+  },
+  "early": {
+   "n": 0,
+   "p50": null,
+   "p95": null
+  },
+  "trigger": {
+   "n": 57,
+   "p50": 161.339,
+   "p95": 182.845
+  },
+  "confirm": {
+   "n": 57,
+   "p50": 156.87,
+   "p95": 175.802
+  },
+  "drain": {
+   "n": 0,
+   "p50": null,
+   "p95": null
+  },
+  "check": {
+   "n": 57,
+   "p50": 1.857,
+   "p95": 3.127
+  },
+  "all_latency": {
+   "n": 57,
+   "p50": 156.042,
+   "p95": 174.887
+  }
+ },
+ "editor": {
+  "total": 60,
+  "good": 60,
+  "strict": 60,
+  "clicks": 60,
+  "wrong_clicks": 0,
+  "misses": 0,
+  "latency": {
+   "n": 60,
+   "p50": 269.464,
+   "p95": 298.567
+  },
+  "early": {
+   "n": 0,
+   "p50": null,
+   "p95": null
+  },
+  "trigger": {
+   "n": 60,
+   "p50": 274.697,
+   "p95": 304.239
+  },
+  "confirm": {
+   "n": 60,
+   "p50": 270.524,
+   "p95": 301.413
+  },
+  "drain": {
+   "n": 0,
+   "p50": null,
+   "p95": null
+  },
+  "check": {
+   "n": 60,
+   "p50": 11.506,
+   "p95": 16.744
+  },
+  "all_latency": {
+   "n": 60,
+   "p50": 269.464,
+   "p95": 298.567
+  }
+ },
+ "followup": {
+  "total": 6,
+  "good": 6,
+  "strict": 6,
+  "clicks": 6,
+  "wrong_clicks": 0,
+  "misses": 0,
+  "latency": {
+   "n": 6,
+   "p50": 738.51,
+   "p95": 779.902
+  },
+  "early": {
+   "n": 6,
+   "p50": 306.582,
+   "p95": 362.742
+  },
+  "trigger": {
+   "n": 6,
+   "p50": 1641.028,
+   "p95": 2558.464
+  },
+  "confirm": {
+   "n": 0,
+   "p50": null,
+   "p95": null
+  },
+  "drain": {
+   "n": 0,
+   "p50": null,
+   "p95": null
+  },
+  "check": {
+   "n": 6,
+   "p50": 10.126,
+   "p95": 16.699
+  },
+  "all_latency": {
+   "n": 6,
+   "p50": 738.51,
+   "p95": 779.902
+  }
+ },
+ "human": {
+  "total": 60,
+  "good": 60,
+  "strict": 60,
+  "clicks": 60,
+  "wrong_clicks": 0,
+  "misses": 0,
+  "latency": {
+   "n": 60,
+   "p50": 131.611,
+   "p95": 172.068
+  },
+  "early": {
+   "n": 0,
+   "p50": null,
+   "p95": null
+  },
+  "trigger": {
+   "n": 60,
+   "p50": 138.49,
+   "p95": 177.989
+  },
+  "confirm": {
+   "n": 60,
+   "p50": 132.682,
+   "p95": 173.196
+  },
+  "drain": {
+   "n": 0,
+   "p50": null,
+   "p95": null
+  },
+  "check": {
+   "n": 60,
+   "p50": 1.831,
+   "p95": 2.301
+  },
+  "all_latency": {
+   "n": 60,
+   "p50": 131.611,
+   "p95": 172.068
+  }
+ },
+ "interrupt": {
+  "total": 16,
+  "good": 16,
+  "strict": 15,
+  "clicks": 0,
+  "wrong_clicks": 0,
+  "misses": 0,
+  "latency": {
+   "n": 16,
+   "p50": 20.588,
+   "p95": 20.635
+  },
+  "early": {
+   "n": 0,
+   "p50": null,
+   "p95": null
+  },
+  "trigger": {
+   "n": 0,
+   "p50": null,
+   "p95": null
+  },
+  "confirm": {
+   "n": 0,
+   "p50": null,
+   "p95": null
+  },
+  "drain": {
+   "n": 16,
+   "p50": 36.794,
+   "p95": 67.59
+  },
+  "check": {
+   "n": 0,
+   "p50": null,
+   "p95": null
+  },
+  "all_latency": {
+   "n": 16,
+   "p50": 20.588,
+   "p95": 20.635
+  }
+ },
+ "joint": {
+  "total": 4,
+  "good": 4,
+  "strict": 4,
+  "clicks": 4,
+  "wrong_clicks": 0,
+  "misses": 0,
+  "latency": {
+   "n": 4,
+   "p50": 776.793,
+   "p95": 977.344
+  },
+  "early": {
+   "n": 3,
+   "p50": 378.037,
+   "p95": 383.75
+  },
+  "trigger": {
+   "n": 4,
+   "p50": 2320.137,
+   "p95": 2919.552
+  },
+  "confirm": {
+   "n": 0,
+   "p50": null,
+   "p95": null
+  },
+  "drain": {
+   "n": 0,
+   "p50": null,
+   "p95": null
+  },
+  "check": {
+   "n": 4,
+   "p50": 13.369,
+   "p95": 14.417
+  },
+  "all_latency": {
+   "n": 4,
+   "p50": 776.793,
+   "p95": 977.344
+  }
+ },
+ "long": {
+  "total": 31,
+  "good": 30,
+  "strict": 30,
+  "clicks": 30,
+  "wrong_clicks": 0,
+  "misses": 1,
+  "latency": {
+   "n": 30,
+   "p50": 710.263,
+   "p95": 787.012
+  },
+  "early": {
+   "n": 29,
+   "p50": 313.918,
+   "p95": 477.054
+  },
+  "trigger": {
+   "n": 30,
+   "p50": 1547.236,
+   "p95": 1987.968
+  },
+  "confirm": {
+   "n": 0,
+   "p50": null,
+   "p95": null
+  },
+  "drain": {
+   "n": 0,
+   "p50": null,
+   "p95": null
+  },
+  "check": {
+   "n": 30,
+   "p50": 9.987,
+   "p95": 26.895
+  },
+  "all_latency": {
+   "n": 30,
+   "p50": 710.263,
+   "p95": 787.012
+  }
+ },
+ "paired": {
+  "total": 20,
+  "good": 20,
+  "strict": 20,
+  "clicks": 20,
+  "wrong_clicks": 0,
+  "misses": 0,
+  "latency": {
+   "n": 20,
+   "p50": 348.081,
+   "p95": 403.618
+  },
+  "early": {
+   "n": 0,
+   "p50": null,
+   "p95": null
+  },
+  "trigger": {
+   "n": 20,
+   "p50": 357.149,
+   "p95": 408.814
+  },
+  "confirm": {
+   "n": 0,
+   "p50": null,
+   "p95": null
+  },
+  "drain": {
+   "n": 0,
+   "p50": null,
+   "p95": null
+  },
+  "check": {
+   "n": 20,
+   "p50": 11.652,
+   "p95": 31.801
+  },
+  "all_latency": {
+   "n": 20,
+   "p50": 348.081,
+   "p95": 403.618
+  }
+ },
+ "real-mandarin": {
+  "total": 12,
+  "good": 12,
+  "strict": 12,
+  "clicks": 12,
+  "wrong_clicks": 0,
+  "misses": 0,
+  "latency": {
+   "n": 12,
+   "p50": 768.722,
+   "p95": 781.851
+  },
+  "early": {
+   "n": 12,
+   "p50": 372.361,
+   "p95": 379.351
+  },
+  "trigger": {
+   "n": 12,
+   "p50": 1516.164,
+   "p95": 1821.198
+  },
+  "confirm": {
+   "n": 0,
+   "p50": null,
+   "p95": null
+  },
+  "drain": {
+   "n": 0,
+   "p50": null,
+   "p95": null
+  },
+  "check": {
+   "n": 12,
+   "p50": 1.974,
+   "p95": 12.188
+  },
+  "all_latency": {
+   "n": 12,
+   "p50": 768.722,
+   "p95": 781.851
+  }
+ },
+ "retract": {
+  "total": 12,
+  "good": 12,
+  "strict": 12,
+  "clicks": 0,
+  "wrong_clicks": 0,
+  "misses": 0,
+  "latency": {
+   "n": 0,
+   "p50": null,
+   "p95": null
+  },
+  "early": {
+   "n": 0,
+   "p50": null,
+   "p95": null
+  },
+  "trigger": {
+   "n": 0,
+   "p50": null,
+   "p95": null
+  },
+  "confirm": {
+   "n": 0,
+   "p50": null,
+   "p95": null
+  },
+  "drain": {
+   "n": 0,
+   "p50": null,
+   "p95": null
+  },
+  "check": {
+   "n": 0,
+   "p50": null,
+   "p95": null
+  },
+  "all_latency": {
+   "n": 0,
+   "p50": null,
+   "p95": null
+  }
+ },
+ "stale": {
+  "total": 3,
+  "good": 3,
+  "strict": 3,
+  "clicks": 0,
+  "wrong_clicks": 0,
+  "misses": 0,
+  "latency": {
+   "n": 0,
+   "p50": null,
+   "p95": null
+  },
+  "early": {
+   "n": 0,
+   "p50": null,
+   "p95": null
+  },
+  "trigger": {
+   "n": 0,
+   "p50": null,
+   "p95": null
+  },
+  "confirm": {
+   "n": 0,
+   "p50": null,
+   "p95": null
+  },
+  "drain": {
+   "n": 0,
+   "p50": null,
+   "p95": null
+  },
+  "check": {
+   "n": 0,
+   "p50": null,
+   "p95": null
+  },
+  "all_latency": {
+   "n": 0,
+   "p50": null,
+   "p95": null
+  }
+ },
+ "stop": {
+  "total": 31,
+  "good": 31,
+  "strict": 30,
+  "clicks": 0,
+  "wrong_clicks": 0,
+  "misses": 0,
+  "latency": {
+   "n": 16,
+   "p50": 20.588,
+   "p95": 20.635
+  },
+  "early": {
+   "n": 0,
+   "p50": null,
+   "p95": null
+  },
+  "trigger": {
+   "n": 0,
+   "p50": null,
+   "p95": null
+  },
+  "confirm": {
+   "n": 0,
+   "p50": null,
+   "p95": null
+  },
+  "drain": {
+   "n": 16,
+   "p50": 36.794,
+   "p95": 67.59
+  },
+  "check": {
+   "n": 0,
+   "p50": null,
+   "p95": null
+  },
+  "all_latency": {
+   "n": 16,
+   "p50": 20.588,
+   "p95": 20.635
+  }
+ },
+ "stream-direct": {
+  "total": 10,
+  "good": 10,
+  "strict": 10,
+  "clicks": 10,
+  "wrong_clicks": 0,
+  "misses": 0,
+  "latency": {
+   "n": 10,
+   "p50": 774.692,
+   "p95": 791.841
+  },
+  "early": {
+   "n": 10,
+   "p50": 352.44,
+   "p95": 371.298
+  },
+  "trigger": {
+   "n": 10,
+   "p50": 2177.16,
+   "p95": 2816.45
+  },
+  "confirm": {
+   "n": 0,
+   "p50": null,
+   "p95": null
+  },
+  "drain": {
+   "n": 0,
+   "p50": null,
+   "p95": null
+  },
+  "check": {
+   "n": 10,
+   "p50": 11.643,
+   "p95": 25.523
+  },
+  "all_latency": {
+   "n": 10,
+   "p50": 774.692,
+   "p95": 791.841
+  }
+ },
+ "stream-free": {
+  "total": 8,
+  "good": 5,
+  "strict": 5,
+  "clicks": 5,
+  "wrong_clicks": 0,
+  "misses": 3,
+  "latency": {
+   "n": 5,
+   "p50": 820.666,
+   "p95": 828.668
+  },
+  "early": {
+   "n": 5,
+   "p50": 473.035,
+   "p95": 498.464
+  },
+  "trigger": {
+   "n": 5,
+   "p50": 2403.91,
+   "p95": 2851.67
+  },
+  "confirm": {
+   "n": 0,
+   "p50": null,
+   "p95": null
+  },
+  "drain": {
+   "n": 0,
+   "p50": null,
+   "p95": null
+  },
+  "check": {
+   "n": 5,
+   "p50": 12.223,
+   "p95": 15.739
+  },
+  "all_latency": {
+   "n": 5,
+   "p50": 820.666,
+   "p95": 828.668
+  }
+ },
+ "stream-human": {
+  "total": 10,
+  "good": 10,
+  "strict": 10,
+  "clicks": 10,
+  "wrong_clicks": 0,
+  "misses": 0,
+  "latency": {
+   "n": 10,
+   "p50": 693.156,
+   "p95": 727.084
+  },
+  "early": {
+   "n": 10,
+   "p50": 304.234,
+   "p95": 534.851
+  },
+  "trigger": {
+   "n": 10,
+   "p50": 1210.575,
+   "p95": 1622.714
+  },
+  "confirm": {
+   "n": 0,
+   "p50": null,
+   "p95": null
+  },
+  "drain": {
+   "n": 0,
+   "p50": null,
+   "p95": null
+  },
+  "check": {
+   "n": 10,
+   "p50": 2.076,
+   "p95": 3.698
+  },
+  "all_latency": {
+   "n": 10,
+   "p50": 693.156,
+   "p95": 727.084
+  }
+ },
+ "view": {
+  "total": 180,
+  "good": 177,
+  "strict": 177,
+  "clicks": 177,
+  "wrong_clicks": 0,
+  "misses": 3,
+  "latency": {
+   "n": 177,
+   "p50": 162.752,
+   "p95": 290.531
+  },
+  "early": {
+   "n": 0,
+   "p50": null,
+   "p95": null
+  },
+  "trigger": {
+   "n": 177,
+   "p50": 168.563,
+   "p95": 296.008
+  },
+  "confirm": {
+   "n": 177,
+   "p50": 163.714,
+   "p95": 294.002
+  },
+  "drain": {
+   "n": 0,
+   "p50": null,
+   "p95": null
+  },
+  "check": {
+   "n": 177,
+   "p50": 1.965,
+   "p95": 14.279
+  },
+  "all_latency": {
+   "n": 177,
+   "p50": 162.752,
+   "p95": 290.531
+  }
+ },
+ "voice": {
+  "total": 53,
+  "good": 50,
+  "strict": 50,
+  "clicks": 50,
+  "wrong_clicks": 0,
+  "misses": 3,
+  "latency": {
+   "n": 50,
+   "p50": 758.898,
+   "p95": 821.041
+  },
+  "early": {
+   "n": 49,
+   "p50": 359.093,
+   "p95": 487.467
+  },
+  "trigger": {
+   "n": 50,
+   "p50": 1562.975,
+   "p95": 2907.274
+  },
+  "confirm": {
+   "n": 0,
+   "p50": null,
+   "p95": null
+  },
+  "drain": {
+   "n": 0,
+   "p50": null,
+   "p95": null
+  },
+  "check": {
+   "n": 50,
+   "p50": 10.469,
+   "p95": 15.716
+  },
+  "all_latency": {
+   "n": 50,
+   "p50": 758.898,
+   "p95": 821.041
+  }
+ },
+ "watch": {
+  "total": 40,
+  "good": 40,
+  "strict": 40,
+  "clicks": 40,
+  "wrong_clicks": 0,
+  "misses": 0,
+  "latency": {
+   "n": 40,
+   "p50": 335.547,
+   "p95": 403.618
+  },
+  "early": {
+   "n": 0,
+   "p50": null,
+   "p95": null
+  },
+  "trigger": {
+   "n": 40,
+   "p50": 345.258,
+   "p95": 408.814
+  },
+  "confirm": {
+   "n": 0,
+   "p50": null,
+   "p95": null
+  },
+  "drain": {
+   "n": 0,
+   "p50": null,
+   "p95": null
+  },
+  "check": {
+   "n": 40,
+   "p50": 11.035,
+   "p95": 31.688
+  },
+  "all_latency": {
+   "n": 40,
+   "p50": 335.547,
+   "p95": 403.618
+  }
+ },
+ "english_speakers": 57,
+ "zh_voices": 1,
+ "source_sha256": {
+  "clickRelease": "2eabd14fe0b0c38c2e91407daa844a49013a171078e7087f87048303806e0843",
+  "watchRelease": "2c52892004018babdc4eb8625452fc460892cbed437ab9c3c468f3de8d20a5fd",
+  "speechRelease": "69130777ad6867825fe3508d375f1dcef56db6629ba85bde137c8d159d3d06a8",
+  "flowRelease": "1ab342868c7836cd0bf29815eddc63a78cf4c31562fad293210e44b34ecff3c3",
+  "retractRelease": "e7b9829ef28e2ff590a0581ca9579c83fea4df3d1cfdc34d985bd15448c3d538",
+  "rollingRelease": "ec0ca605e45a1c1fedafb1c4748cbdc74a4ed6a0abdceae07674c17261bcc5e4"
+ }
+}

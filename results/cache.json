@@ -1,0 +1,1697 @@
+[
+ {
+  "enabled": false,
+  "frame": 0,
+  "step": 0,
+  "label": "Find Next",
+  "tag": 1,
+  "point": [
+   513,
+   44
+  ],
+  "partial": true,
+  "decision_ms": 233.07,
+  "sequence": 1,
+  "current_tokens": 190,
+  "joint_tokens": 0,
+  "output": "831,139",
+  "tokens": [
+   23,
+   18,
+   16,
+   11,
+   16,
+   18,
+   24,
+   248046
+  ],
+  "finish": "stop",
+  "ms": 232.216,
+  "first_ms": 182.788,
+  "n": 266,
+  "reused": 0,
+  "read": 266,
+  "pp_ms": 154.5,
+  "decode_ms": 70.8,
+  "audio_tokens": 2,
+  "vision_tokens": 190,
+  "audio_keys": [
+   "d811c90f33cac9"
+  ],
+  "image_keys": [
+   "f2c24a2513bccb"
+  ],
+  "pin": 0,
+  "prior_turns": 0
+ },
+ {
+  "enabled": false,
+  "frame": 0,
+  "step": 1,
+  "label": "Replace",
+  "tag": 2,
+  "point": [
+   514,
+   72
+  ],
+  "partial": true,
+  "decision_ms": 226.468,
+  "sequence": 1,
+  "current_tokens": 190,
+  "joint_tokens": 0,
+  "output": "x:833,y:227",
+  "tokens": [
+   87,
+   25,
+   23,
+   18,
+   18,
+   7127,
+   25,
+   17,
+   17,
+   22,
+   248046
+  ],
+  "finish": "stop",
+  "ms": 225.58,
+  "first_ms": 157.539,
+  "n": 265,
+  "reused": 0,
+  "read": 265,
+  "pp_ms": 148.0,
+  "decode_ms": 74.9,
+  "audio_tokens": 1,
+  "vision_tokens": 190,
+  "audio_keys": [
+   "670b731452fbb1"
+  ],
+  "image_keys": [
+   "f2c24a2513bccb"
+  ],
+  "pin": 0,
+  "prior_turns": 0
+ },
+ {
+  "enabled": false,
+  "frame": 0,
+  "step": 2,
+  "label": "Close",
+  "tag": 3,
+  "point": [
+   513,
+   168
+  ],
+  "partial": true,
+  "decision_ms": 196.024,
+  "sequence": 1,
+  "current_tokens": 190,
+  "joint_tokens": 0,
+  "output": "831,528",
+  "tokens": [
+   23,
+   18,
+   16,
+   11,
+   20,
+   17,
+   23,
+   248046
+  ],
+  "finish": "stop",
+  "ms": 195.157,
+  "first_ms": 147.103,
+  "n": 265,
+  "reused": 0,
+  "read": 265,
+  "pp_ms": 137.4,
+  "decode_ms": 55.1,
+  "audio_tokens": 1,
+  "vision_tokens": 190,
+  "audio_keys": [
+   "a658f0a88a2b37"
+  ],
+  "image_keys": [
+   "f2c24a2513bccb"
+  ],
+  "pin": 0,
+  "prior_turns": 0
+ },
+ {
+  "enabled": false,
+  "frame": 0,
+  "step": 3,
+  "label": "Replace All",
+  "tag": 4,
+  "point": [
+   514,
+   74
+  ],
+  "partial": true,
+  "decision_ms": 194.163,
+  "sequence": 1,
+  "current_tokens": 190,
+  "joint_tokens": 0,
+  "output": "833,231",
+  "tokens": [
+   23,
+   18,
+   18,
+   11,
+   17,
+   18,
+   16,
+   248046
+  ],
+  "finish": "stop",
+  "ms": 193.457,
+  "first_ms": 145.92,
+  "n": 266,
+  "reused": 0,
+  "read": 266,
+  "pp_ms": 136.8,
+  "decode_ms": 54.0,
+  "audio_tokens": 2,
+  "vision_tokens": 190,
+  "audio_keys": [
+   "d23a0ee964fbf3"
+  ],
+  "image_keys": [
+   "f2c24a2513bccb"
+  ],
+  "pin": 0,
+  "prior_turns": 0
+ },
+ {
+  "enabled": false,
+  "frame": 0,
+  "step": 4,
+  "label": "Find Next",
+  "tag": 5,
+  "point": [
+   513,
+   44
+  ],
+  "partial": true,
+  "decision_ms": 195.889,
+  "sequence": 1,
+  "current_tokens": 190,
+  "joint_tokens": 0,
+  "output": "831,139",
+  "tokens": [
+   23,
+   18,
+   16,
+   11,
+   16,
+   18,
+   24,
+   248046
+  ],
+  "finish": "stop",
+  "ms": 195.145,
+  "first_ms": 147.509,
+  "n": 266,
+  "reused": 0,
+  "read": 266,
+  "pp_ms": 137.7,
+  "decode_ms": 54.1,
+  "audio_tokens": 2,
+  "vision_tokens": 190,
+  "audio_keys": [
+   "d811c90f33cac9"
+  ],
+  "image_keys": [
+   "f2c24a2513bccb"
+  ],
+  "pin": 0,
+  "prior_turns": 0
+ },
+ {
+  "enabled": false,
+  "frame": 0,
+  "step": 5,
+  "label": "Close",
+  "tag": 6,
+  "point": [
+   513,
+   168
+  ],
+  "partial": true,
+  "decision_ms": 194.76,
+  "sequence": 1,
+  "current_tokens": 190,
+  "joint_tokens": 0,
+  "output": "831,528",
+  "tokens": [
+   23,
+   18,
+   16,
+   11,
+   20,
+   17,
+   23,
+   248046
+  ],
+  "finish": "stop",
+  "ms": 194.071,
+  "first_ms": 147.359,
+  "n": 265,
+  "reused": 0,
+  "read": 265,
+  "pp_ms": 138.3,
+  "decode_ms": 53.2,
+  "audio_tokens": 1,
+  "vision_tokens": 190,
+  "audio_keys": [
+   "a658f0a88a2b37"
+  ],
+  "image_keys": [
+   "f2c24a2513bccb"
+  ],
+  "pin": 0,
+  "prior_turns": 0
+ },
+ {
+  "enabled": false,
+  "frame": 1,
+  "step": 0,
+  "label": "Find Next",
+  "tag": 7,
+  "point": [
+   607,
+   44
+  ],
+  "partial": true,
+  "decision_ms": 194.168,
+  "sequence": 1,
+  "current_tokens": 220,
+  "joint_tokens": 0,
+  "output": "859,137",
+  "tokens": [
+   23,
+   20,
+   24,
+   11,
+   16,
+   18,
+   22,
+   248046
+  ],
+  "finish": "stop",
+  "ms": 192.734,
+  "first_ms": 131.202,
+  "n": 521,
+  "reused": 272,
+  "read": 249,
+  "pp_ms": 119.4,
+  "decode_ms": 67.8,
+  "audio_tokens": 3,
+  "vision_tokens": 410,
+  "audio_keys": [
+   "a658f0a88a2b37",
+   "d811c90f33cac9"
+  ],
+  "image_keys": [
+   "f2c24a2513bccb",
+   "66cfe2f7b23e71"
+  ],
+  "pin": 0,
+  "prior_turns": 1
+ },
+ {
+  "enabled": false,
+  "frame": 1,
+  "step": 1,
+  "label": "Replace",
+  "tag": 8,
+  "point": [
+   604,
+   70
+  ],
+  "partial": true,
+  "decision_ms": 264.333,
+  "sequence": 1,
+  "current_tokens": 220,
+  "joint_tokens": 0,
+  "output": "854,219",
+  "tokens": [
+   23,
+   20,
+   19,
+   11,
+   17,
+   16,
+   24,
+   248046
+  ],
+  "finish": "stop",
+  "ms": 262.959,
+  "first_ms": 209.703,
+  "n": 520,
+  "reused": 0,
+  "read": 520,
+  "pp_ms": 198.5,
+  "decode_ms": 59.6,
+  "audio_tokens": 2,
+  "vision_tokens": 410,
+  "audio_keys": [
+   "a658f0a88a2b37",
+   "670b731452fbb1"
+  ],
+  "image_keys": [
+   "f2c24a2513bccb",
+   "66cfe2f7b23e71"
+  ],
+  "pin": 0,
+  "prior_turns": 1
+ },
+ {
+  "enabled": false,
+  "frame": 1,
+  "step": 2,
+  "label": "Close",
+  "tag": 9,
+  "point": [
+   588,
+   168
+  ],
+  "partial": true,
+  "decision_ms": 257.529,
+  "sequence": 1,
+  "current_tokens": 220,
+  "joint_tokens": 0,
+  "output": "831,528",
+  "tokens": [
+   23,
+   18,
+   16,
+   11,
+   20,
+   17,
+   23,
+   248046
+  ],
+  "finish": "stop",
+  "ms": 256.132,
+  "first_ms": 208.236,
+  "n": 520,
+  "reused": 0,
+  "read": 520,
+  "pp_ms": 197.1,
+  "decode_ms": 54.3,
+  "audio_tokens": 2,
+  "vision_tokens": 410,
+  "audio_keys": [
+   "a658f0a88a2b37",
+   "a658f0a88a2b37"
+  ],
+  "image_keys": [
+   "f2c24a2513bccb",
+   "66cfe2f7b23e71"
+  ],
+  "pin": 0,
+  "prior_turns": 1
+ },
+ {
+  "enabled": false,
+  "frame": 1,
+  "step": 3,
+  "label": "Replace All",
+  "tag": 10,
+  "point": [
+   604,
+   101
+  ],
+  "partial": true,
+  "decision_ms": 259.066,
+  "sequence": 1,
+  "current_tokens": 220,
+  "joint_tokens": 0,
+  "output": "854,317",
+  "tokens": [
+   23,
+   20,
+   19,
+   11,
+   18,
+   16,
+   22,
+   248046
+  ],
+  "finish": "stop",
+  "ms": 257.693,
+  "first_ms": 209.017,
+  "n": 521,
+  "reused": 0,
+  "read": 521,
+  "pp_ms": 197.9,
+  "decode_ms": 55.1,
+  "audio_tokens": 3,
+  "vision_tokens": 410,
+  "audio_keys": [
+   "a658f0a88a2b37",
+   "d23a0ee964fbf3"
+  ],
+  "image_keys": [
+   "f2c24a2513bccb",
+   "66cfe2f7b23e71"
+  ],
+  "pin": 0,
+  "prior_turns": 1
+ },
+ {
+  "enabled": false,
+  "frame": 1,
+  "step": 4,
+  "label": "Find Next",
+  "tag": 11,
+  "point": [
+   607,
+   42
+  ],
+  "partial": true,
+  "decision_ms": 259.727,
+  "sequence": 1,
+  "current_tokens": 220,
+  "joint_tokens": 0,
+  "output": "858,132",
+  "tokens": [
+   23,
+   20,
+   23,
+   11,
+   16,
+   18,
+   17,
+   248046
+  ],
+  "finish": "stop",
+  "ms": 258.312,
+  "first_ms": 209.575,
+  "n": 521,
+  "reused": 0,
+  "read": 521,
+  "pp_ms": 196.9,
+  "decode_ms": 55.6,
+  "audio_tokens": 3,
+  "vision_tokens": 410,
+  "audio_keys": [
+   "a658f0a88a2b37",
+   "d811c90f33cac9"
+  ],
+  "image_keys": [
+   "f2c24a2513bccb",
+   "66cfe2f7b23e71"
+  ],
+  "pin": 0,
+  "prior_turns": 1
+ },
+ {
+  "enabled": false,
+  "frame": 1,
+  "step": 5,
+  "label": "Close",
+  "tag": 12,
+  "point": [
+   588,
+   168
+  ],
+  "partial": true,
+  "decision_ms": 230.968,
+  "sequence": 1,
+  "current_tokens": 220,
+  "joint_tokens": 0,
+  "output": "831,528",
+  "tokens": [
+   23,
+   18,
+   16,
+   11,
+   20,
+   17,
+   23,
+   248046
+  ],
+  "finish": "stop",
+  "ms": 229.562,
+  "first_ms": 209.428,
+  "n": 520,
+  "reused": 0,
+  "read": 520,
+  "pp_ms": 197.3,
+  "decode_ms": 27.3,
+  "audio_tokens": 2,
+  "vision_tokens": 410,
+  "audio_keys": [
+   "a658f0a88a2b37",
+   "a658f0a88a2b37"
+  ],
+  "image_keys": [
+   "f2c24a2513bccb",
+   "66cfe2f7b23e71"
+  ],
+  "pin": 0,
+  "prior_turns": 1
+ },
+ {
+  "enabled": false,
+  "frame": 2,
+  "step": 0,
+  "label": "Find Next",
+  "tag": 13,
+  "point": [
+   699,
+   42
+  ],
+  "partial": true,
+  "decision_ms": 208.587,
+  "sequence": 1,
+  "current_tokens": 250,
+  "joint_tokens": 0,
+  "output": "873,132",
+  "tokens": [
+   23,
+   22,
+   18,
+   11,
+   16,
+   18,
+   17,
+   248046
+  ],
+  "finish": "stop",
+  "ms": 206.387,
+  "first_ms": 155.384,
+  "n": 806,
+  "reused": 527,
+  "read": 279,
+  "pp_ms": 139.5,
+  "decode_ms": 57.3,
+  "audio_tokens": 4,
+  "vision_tokens": 660,
+  "audio_keys": [
+   "a658f0a88a2b37",
+   "a658f0a88a2b37",
+   "d811c90f33cac9"
+  ],
+  "image_keys": [
+   "f2c24a2513bccb",
+   "66cfe2f7b23e71",
+   "89676a84cc0206"
+  ],
+  "pin": 0,
+  "prior_turns": 2
+ },
+ {
+  "enabled": false,
+  "frame": 2,
+  "step": 1,
+  "label": "Replace",
+  "tag": 14,
+  "point": [
+   701,
+   71
+  ],
+  "partial": true,
+  "decision_ms": 310.238,
+  "sequence": 1,
+  "current_tokens": 250,
+  "joint_tokens": 0,
+  "output": "875,222",
+  "tokens": [
+   23,
+   22,
+   20,
+   11,
+   17,
+   17,
+   17,
+   248046
+  ],
+  "finish": "stop",
+  "ms": 308.055,
+  "first_ms": 257.021,
+  "n": 805,
+  "reused": 0,
+  "read": 805,
+  "pp_ms": 243.7,
+  "decode_ms": 57.3,
+  "audio_tokens": 3,
+  "vision_tokens": 660,
+  "audio_keys": [
+   "a658f0a88a2b37",
+   "a658f0a88a2b37",
+   "670b731452fbb1"
+  ],
+  "image_keys": [
+   "f2c24a2513bccb",
+   "66cfe2f7b23e71",
+   "89676a84cc0206"
+  ],
+  "pin": 0,
+  "prior_turns": 2
+ },
+ {
+  "enabled": false,
+  "frame": 2,
+  "step": 2,
+  "label": "Close",
+  "tag": 15,
+  "point": [
+   666,
+   168
+  ],
+  "partial": true,
+  "decision_ms": 280.616,
+  "sequence": 1,
+  "current_tokens": 250,
+  "joint_tokens": 0,
+  "output": "831,528",
+  "tokens": [
+   23,
+   18,
+   16,
+   11,
+   20,
+   17,
+   23,
+   248046
+  ],
+  "finish": "stop",
+  "ms": 278.415,
+  "first_ms": 258.6,
+  "n": 805,
+  "reused": 0,
+  "read": 805,
+  "pp_ms": 245.3,
+  "decode_ms": 26.1,
+  "audio_tokens": 3,
+  "vision_tokens": 660,
+  "audio_keys": [
+   "a658f0a88a2b37",
+   "a658f0a88a2b37",
+   "a658f0a88a2b37"
+  ],
+  "image_keys": [
+   "f2c24a2513bccb",
+   "66cfe2f7b23e71",
+   "89676a84cc0206"
+  ],
+  "pin": 0,
+  "prior_turns": 2
+ },
+ {
+  "enabled": false,
+  "frame": 2,
+  "step": 3,
+  "label": "Replace All",
+  "tag": 16,
+  "point": [
+   701,
+   100
+  ],
+  "partial": true,
+  "decision_ms": 311.46,
+  "sequence": 1,
+  "current_tokens": 250,
+  "joint_tokens": 0,
+  "output": "875,312",
+  "tokens": [
+   23,
+   22,
+   20,
+   11,
+   18,
+   16,
+   17,
+   248046
+  ],
+  "finish": "stop",
+  "ms": 309.283,
+  "first_ms": 257.355,
+  "n": 806,
+  "reused": 0,
+  "read": 806,
+  "pp_ms": 244.0,
+  "decode_ms": 58.2,
+  "audio_tokens": 4,
+  "vision_tokens": 660,
+  "audio_keys": [
+   "a658f0a88a2b37",
+   "a658f0a88a2b37",
+   "d23a0ee964fbf3"
+  ],
+  "image_keys": [
+   "f2c24a2513bccb",
+   "66cfe2f7b23e71",
+   "89676a84cc0206"
+  ],
+  "pin": 0,
+  "prior_turns": 2
+ },
+ {
+  "enabled": false,
+  "frame": 2,
+  "step": 4,
+  "label": "Find Next",
+  "tag": 17,
+  "point": [
+   699,
+   42
+  ],
+  "partial": true,
+  "decision_ms": 313.696,
+  "sequence": 1,
+  "current_tokens": 250,
+  "joint_tokens": 0,
+  "output": "873,131",
+  "tokens": [
+   23,
+   22,
+   18,
+   11,
+   16,
+   18,
+   16,
+   248046
+  ],
+  "finish": "stop",
+  "ms": 311.547,
+  "first_ms": 259.957,
+  "n": 806,
+  "reused": 0,
+  "read": 806,
+  "pp_ms": 246.5,
+  "decode_ms": 57.8,
+  "audio_tokens": 4,
+  "vision_tokens": 660,
+  "audio_keys": [
+   "a658f0a88a2b37",
+   "a658f0a88a2b37",
+   "d811c90f33cac9"
+  ],
+  "image_keys": [
+   "f2c24a2513bccb",
+   "66cfe2f7b23e71",
+   "89676a84cc0206"
+  ],
+  "pin": 0,
+  "prior_turns": 2
+ },
+ {
+  "enabled": false,
+  "frame": 2,
+  "step": 5,
+  "label": "Close",
+  "tag": 18,
+  "point": [
+   666,
+   168
+  ],
+  "partial": true,
+  "decision_ms": 280.914,
+  "sequence": 1,
+  "current_tokens": 250,
+  "joint_tokens": 0,
+  "output": "831,528",
+  "tokens": [
+   23,
+   18,
+   16,
+   11,
+   20,
+   17,
+   23,
+   248046
+  ],
+  "finish": "stop",
+  "ms": 278.65,
+  "first_ms": 258.596,
+  "n": 805,
+  "reused": 0,
+  "read": 805,
+  "pp_ms": 244.9,
+  "decode_ms": 26.3,
+  "audio_tokens": 3,
+  "vision_tokens": 660,
+  "audio_keys": [
+   "a658f0a88a2b37",
+   "a658f0a88a2b37",
+   "a658f0a88a2b37"
+  ],
+  "image_keys": [
+   "f2c24a2513bccb",
+   "66cfe2f7b23e71",
+   "89676a84cc0206"
+  ],
+  "pin": 0,
+  "prior_turns": 2
+ },
+ {
+  "enabled": true,
+  "frame": 0,
+  "step": 0,
+  "label": "Find Next",
+  "tag": 1,
+  "point": [
+   513,
+   44
+  ],
+  "partial": true,
+  "decision_ms": 254.919,
+  "sequence": 1,
+  "current_tokens": 190,
+  "joint_tokens": 0,
+  "output": "831,139",
+  "tokens": [
+   23,
+   18,
+   16,
+   11,
+   16,
+   18,
+   24,
+   248046
+  ],
+  "finish": "stop",
+  "ms": 254.176,
+  "first_ms": 206.578,
+  "n": 266,
+  "reused": 0,
+  "read": 266,
+  "pp_ms": 197.1,
+  "decode_ms": 54.1,
+  "audio_tokens": 2,
+  "vision_tokens": 190,
+  "audio_keys": [
+   "d811c90f33cac9"
+  ],
+  "image_keys": [
+   "f2c24a2513bccb"
+  ],
+  "pin": 248,
+  "prior_turns": 0
+ },
+ {
+  "enabled": true,
+  "frame": 0,
+  "step": 1,
+  "label": "Replace",
+  "tag": 2,
+  "point": [
+   513,
+   72
+  ],
+  "partial": true,
+  "decision_ms": 117.757,
+  "sequence": 1,
+  "current_tokens": 190,
+  "joint_tokens": 0,
+  "output": "832,226",
+  "tokens": [
+   23,
+   18,
+   17,
+   11,
+   17,
+   17,
+   21,
+   248046
+  ],
+  "finish": "stop",
+  "ms": 117.033,
+  "first_ms": 68.591,
+  "n": 265,
+  "reused": 248,
+  "read": 17,
+  "pp_ms": 59.3,
+  "decode_ms": 55.1,
+  "audio_tokens": 1,
+  "vision_tokens": 190,
+  "audio_keys": [
+   "670b731452fbb1"
+  ],
+  "image_keys": [
+   "f2c24a2513bccb"
+  ],
+  "pin": 248,
+  "prior_turns": 0
+ },
+ {
+  "enabled": true,
+  "frame": 0,
+  "step": 2,
+  "label": "Close",
+  "tag": 3,
+  "point": [
+   514,
+   170
+  ],
+  "partial": true,
+  "decision_ms": 117.541,
+  "sequence": 1,
+  "current_tokens": 190,
+  "joint_tokens": 0,
+  "output": "833,533",
+  "tokens": [
+   23,
+   18,
+   18,
+   11,
+   20,
+   18,
+   18,
+   248046
+  ],
+  "finish": "stop",
+  "ms": 116.816,
+  "first_ms": 68.299,
+  "n": 265,
+  "reused": 248,
+  "read": 17,
+  "pp_ms": 58.4,
+  "decode_ms": 55.8,
+  "audio_tokens": 1,
+  "vision_tokens": 190,
+  "audio_keys": [
+   "a658f0a88a2b37"
+  ],
+  "image_keys": [
+   "f2c24a2513bccb"
+  ],
+  "pin": 248,
+  "prior_turns": 0
+ },
+ {
+  "enabled": true,
+  "frame": 0,
+  "step": 3,
+  "label": "Replace All",
+  "tag": 4,
+  "point": [
+   513,
+   74
+  ],
+  "partial": true,
+  "decision_ms": 114.243,
+  "sequence": 1,
+  "current_tokens": 190,
+  "joint_tokens": 0,
+  "output": "831,231",
+  "tokens": [
+   23,
+   18,
+   16,
+   11,
+   17,
+   18,
+   16,
+   248046
+  ],
+  "finish": "stop",
+  "ms": 113.558,
+  "first_ms": 66.447,
+  "n": 266,
+  "reused": 248,
+  "read": 18,
+  "pp_ms": 57.4,
+  "decode_ms": 53.5,
+  "audio_tokens": 2,
+  "vision_tokens": 190,
+  "audio_keys": [
+   "d23a0ee964fbf3"
+  ],
+  "image_keys": [
+   "f2c24a2513bccb"
+  ],
+  "pin": 248,
+  "prior_turns": 0
+ },
+ {
+  "enabled": true,
+  "frame": 0,
+  "step": 4,
+  "label": "Find Next",
+  "tag": 5,
+  "point": [
+   513,
+   44
+  ],
+  "partial": true,
+  "decision_ms": 114.552,
+  "sequence": 1,
+  "current_tokens": 190,
+  "joint_tokens": 0,
+  "output": "831,139",
+  "tokens": [
+   23,
+   18,
+   16,
+   11,
+   16,
+   18,
+   24,
+   248046
+  ],
+  "finish": "stop",
+  "ms": 113.867,
+  "first_ms": 66.718,
+  "n": 266,
+  "reused": 248,
+  "read": 18,
+  "pp_ms": 57.4,
+  "decode_ms": 53.8,
+  "audio_tokens": 2,
+  "vision_tokens": 190,
+  "audio_keys": [
+   "d811c90f33cac9"
+  ],
+  "image_keys": [
+   "f2c24a2513bccb"
+  ],
+  "pin": 248,
+  "prior_turns": 0
+ },
+ {
+  "enabled": true,
+  "frame": 0,
+  "step": 5,
+  "label": "Close",
+  "tag": 6,
+  "point": [
+   514,
+   170
+  ],
+  "partial": true,
+  "decision_ms": 118.319,
+  "sequence": 1,
+  "current_tokens": 190,
+  "joint_tokens": 0,
+  "output": "833,533",
+  "tokens": [
+   23,
+   18,
+   18,
+   11,
+   20,
+   18,
+   18,
+   248046
+  ],
+  "finish": "stop",
+  "ms": 117.614,
+  "first_ms": 69.987,
+  "n": 265,
+  "reused": 248,
+  "read": 17,
+  "pp_ms": 59.1,
+  "decode_ms": 54.4,
+  "audio_tokens": 1,
+  "vision_tokens": 190,
+  "audio_keys": [
+   "a658f0a88a2b37"
+  ],
+  "image_keys": [
+   "f2c24a2513bccb"
+  ],
+  "pin": 248,
+  "prior_turns": 0
+ },
+ {
+  "enabled": true,
+  "frame": 1,
+  "step": 0,
+  "label": "Find Next",
+  "tag": 7,
+  "point": [
+   608,
+   44
+  ],
+  "partial": true,
+  "decision_ms": 248.976,
+  "sequence": 1,
+  "current_tokens": 220,
+  "joint_tokens": 0,
+  "output": "860,137",
+  "tokens": [
+   23,
+   21,
+   15,
+   11,
+   16,
+   18,
+   22,
+   248046
+  ],
+  "finish": "stop",
+  "ms": 247.538,
+  "first_ms": 197.122,
+  "n": 521,
+  "reused": 272,
+  "read": 249,
+  "pp_ms": 186.2,
+  "decode_ms": 56.8,
+  "audio_tokens": 3,
+  "vision_tokens": 410,
+  "audio_keys": [
+   "a658f0a88a2b37",
+   "d811c90f33cac9"
+  ],
+  "image_keys": [
+   "f2c24a2513bccb",
+   "66cfe2f7b23e71"
+  ],
+  "pin": 503,
+  "prior_turns": 1
+ },
+ {
+  "enabled": true,
+  "frame": 1,
+  "step": 1,
+  "label": "Replace",
+  "tag": 8,
+  "point": [
+   604,
+   71
+  ],
+  "partial": true,
+  "decision_ms": 120.537,
+  "sequence": 1,
+  "current_tokens": 220,
+  "joint_tokens": 0,
+  "output": "854,222",
+  "tokens": [
+   23,
+   20,
+   19,
+   11,
+   17,
+   17,
+   17,
+   248046
+  ],
+  "finish": "stop",
+  "ms": 119.001,
+  "first_ms": 68.59,
+  "n": 520,
+  "reused": 503,
+  "read": 17,
+  "pp_ms": 57.1,
+  "decode_ms": 57.3,
+  "audio_tokens": 2,
+  "vision_tokens": 410,
+  "audio_keys": [
+   "a658f0a88a2b37",
+   "670b731452fbb1"
+  ],
+  "image_keys": [
+   "f2c24a2513bccb",
+   "66cfe2f7b23e71"
+  ],
+  "pin": 503,
+  "prior_turns": 1
+ },
+ {
+  "enabled": true,
+  "frame": 1,
+  "step": 2,
+  "label": "Close",
+  "tag": 9,
+  "point": [
+   589,
+   170
+  ],
+  "partial": true,
+  "decision_ms": 92.363,
+  "sequence": 1,
+  "current_tokens": 220,
+  "joint_tokens": 0,
+  "output": "833,533",
+  "tokens": [
+   23,
+   18,
+   18,
+   11,
+   20,
+   18,
+   18,
+   248046
+  ],
+  "finish": "stop",
+  "ms": 90.916,
+  "first_ms": 70.564,
+  "n": 520,
+  "reused": 503,
+  "read": 17,
+  "pp_ms": 59.1,
+  "decode_ms": 27.0,
+  "audio_tokens": 2,
+  "vision_tokens": 410,
+  "audio_keys": [
+   "a658f0a88a2b37",
+   "a658f0a88a2b37"
+  ],
+  "image_keys": [
+   "f2c24a2513bccb",
+   "66cfe2f7b23e71"
+  ],
+  "pin": 503,
+  "prior_turns": 1
+ },
+ {
+  "enabled": true,
+  "frame": 1,
+  "step": 3,
+  "label": "Replace All",
+  "tag": 10,
+  "point": [
+   604,
+   101
+  ],
+  "partial": true,
+  "decision_ms": 120.902,
+  "sequence": 1,
+  "current_tokens": 220,
+  "joint_tokens": 0,
+  "output": "854,317",
+  "tokens": [
+   23,
+   20,
+   19,
+   11,
+   18,
+   16,
+   22,
+   248046
+  ],
+  "finish": "stop",
+  "ms": 119.485,
+  "first_ms": 69.244,
+  "n": 521,
+  "reused": 503,
+  "read": 18,
+  "pp_ms": 57.1,
+  "decode_ms": 57.3,
+  "audio_tokens": 3,
+  "vision_tokens": 410,
+  "audio_keys": [
+   "a658f0a88a2b37",
+   "d23a0ee964fbf3"
+  ],
+  "image_keys": [
+   "f2c24a2513bccb",
+   "66cfe2f7b23e71"
+  ],
+  "pin": 503,
+  "prior_turns": 1
+ },
+ {
+  "enabled": true,
+  "frame": 1,
+  "step": 4,
+  "label": "Find Next",
+  "tag": 11,
+  "point": [
+   608,
+   44
+  ],
+  "partial": true,
+  "decision_ms": 120.052,
+  "sequence": 1,
+  "current_tokens": 220,
+  "joint_tokens": 0,
+  "output": "860,137",
+  "tokens": [
+   23,
+   21,
+   15,
+   11,
+   16,
+   18,
+   22,
+   248046
+  ],
+  "finish": "stop",
+  "ms": 118.649,
+  "first_ms": 67.967,
+  "n": 521,
+  "reused": 503,
+  "read": 18,
+  "pp_ms": 56.9,
+  "decode_ms": 57.1,
+  "audio_tokens": 3,
+  "vision_tokens": 410,
+  "audio_keys": [
+   "a658f0a88a2b37",
+   "d811c90f33cac9"
+  ],
+  "image_keys": [
+   "f2c24a2513bccb",
+   "66cfe2f7b23e71"
+  ],
+  "pin": 503,
+  "prior_turns": 1
+ },
+ {
+  "enabled": true,
+  "frame": 1,
+  "step": 5,
+  "label": "Close",
+  "tag": 12,
+  "point": [
+   589,
+   170
+  ],
+  "partial": true,
+  "decision_ms": 92.372,
+  "sequence": 1,
+  "current_tokens": 220,
+  "joint_tokens": 0,
+  "output": "833,533",
+  "tokens": [
+   23,
+   18,
+   18,
+   11,
+   20,
+   18,
+   18,
+   248046
+  ],
+  "finish": "stop",
+  "ms": 90.839,
+  "first_ms": 71.118,
+  "n": 520,
+  "reused": 503,
+  "read": 17,
+  "pp_ms": 59.3,
+  "decode_ms": 26.9,
+  "audio_tokens": 2,
+  "vision_tokens": 410,
+  "audio_keys": [
+   "a658f0a88a2b37",
+   "a658f0a88a2b37"
+  ],
+  "image_keys": [
+   "f2c24a2513bccb",
+   "66cfe2f7b23e71"
+  ],
+  "pin": 503,
+  "prior_turns": 1
+ },
+ {
+  "enabled": true,
+  "frame": 2,
+  "step": 0,
+  "label": "Find Next",
+  "tag": 13,
+  "point": [
+   699,
+   42
+  ],
+  "partial": true,
+  "decision_ms": 278.064,
+  "sequence": 1,
+  "current_tokens": 250,
+  "joint_tokens": 0,
+  "output": "873,133",
+  "tokens": [
+   23,
+   22,
+   18,
+   11,
+   16,
+   18,
+   18,
+   248046
+  ],
+  "finish": "stop",
+  "ms": 275.866,
+  "first_ms": 224.913,
+  "n": 806,
+  "reused": 527,
+  "read": 279,
+  "pp_ms": 208.5,
+  "decode_ms": 58.1,
+  "audio_tokens": 4,
+  "vision_tokens": 660,
+  "audio_keys": [
+   "a658f0a88a2b37",
+   "a658f0a88a2b37",
+   "d811c90f33cac9"
+  ],
+  "image_keys": [
+   "f2c24a2513bccb",
+   "66cfe2f7b23e71",
+   "89676a84cc0206"
+  ],
+  "pin": 788,
+  "prior_turns": 2
+ },
+ {
+  "enabled": true,
+  "frame": 2,
+  "step": 1,
+  "label": "Replace",
+  "tag": 14,
+  "point": [
+   701,
+   71
+  ],
+  "partial": true,
+  "decision_ms": 126.576,
+  "sequence": 1,
+  "current_tokens": 250,
+  "joint_tokens": 0,
+  "output": "875,222",
+  "tokens": [
+   23,
+   22,
+   20,
+   11,
+   17,
+   17,
+   17,
+   248046
+  ],
+  "finish": "stop",
+  "ms": 124.426,
+  "first_ms": 74.136,
+  "n": 805,
+  "reused": 788,
+  "read": 17,
+  "pp_ms": 58.3,
+  "decode_ms": 57.4,
+  "audio_tokens": 3,
+  "vision_tokens": 660,
+  "audio_keys": [
+   "a658f0a88a2b37",
+   "a658f0a88a2b37",
+   "670b731452fbb1"
+  ],
+  "image_keys": [
+   "f2c24a2513bccb",
+   "66cfe2f7b23e71",
+   "89676a84cc0206"
+  ],
+  "pin": 788,
+  "prior_turns": 2
+ },
+ {
+  "enabled": true,
+  "frame": 2,
+  "step": 2,
+  "label": "Close",
+  "tag": 15,
+  "point": [
+   667,
+   170
+  ],
+  "partial": true,
+  "decision_ms": 94.04,
+  "sequence": 1,
+  "current_tokens": 250,
+  "joint_tokens": 0,
+  "output": "833,533",
+  "tokens": [
+   23,
+   18,
+   18,
+   11,
+   20,
+   18,
+   18,
+   248046
+  ],
+  "finish": "stop",
+  "ms": 91.892,
+  "first_ms": 71.998,
+  "n": 805,
+  "reused": 788,
+  "read": 17,
+  "pp_ms": 58.2,
+  "decode_ms": 26.7,
+  "audio_tokens": 3,
+  "vision_tokens": 660,
+  "audio_keys": [
+   "a658f0a88a2b37",
+   "a658f0a88a2b37",
+   "a658f0a88a2b37"
+  ],
+  "image_keys": [
+   "f2c24a2513bccb",
+   "66cfe2f7b23e71",
+   "89676a84cc0206"
+  ],
+  "pin": 788,
+  "prior_turns": 2
+ },
+ {
+  "enabled": true,
+  "frame": 2,
+  "step": 3,
+  "label": "Replace All",
+  "tag": 16,
+  "point": [
+   701,
+   100
+  ],
+  "partial": true,
+  "decision_ms": 124.453,
+  "sequence": 1,
+  "current_tokens": 250,
+  "joint_tokens": 0,
+  "output": "875,313",
+  "tokens": [
+   23,
+   22,
+   20,
+   11,
+   18,
+   16,
+   18,
+   248046
+  ],
+  "finish": "stop",
+  "ms": 122.27,
+  "first_ms": 70.258,
+  "n": 806,
+  "reused": 788,
+  "read": 18,
+  "pp_ms": 56.4,
+  "decode_ms": 58.6,
+  "audio_tokens": 4,
+  "vision_tokens": 660,
+  "audio_keys": [
+   "a658f0a88a2b37",
+   "a658f0a88a2b37",
+   "d23a0ee964fbf3"
+  ],
+  "image_keys": [
+   "f2c24a2513bccb",
+   "66cfe2f7b23e71",
+   "89676a84cc0206"
+  ],
+  "pin": 788,
+  "prior_turns": 2
+ },
+ {
+  "enabled": true,
+  "frame": 2,
+  "step": 4,
+  "label": "Find Next",
+  "tag": 17,
+  "point": [
+   699,
+   42
+  ],
+  "partial": true,
+  "decision_ms": 124.871,
+  "sequence": 1,
+  "current_tokens": 250,
+  "joint_tokens": 0,
+  "output": "873,133",
+  "tokens": [
+   23,
+   22,
+   18,
+   11,
+   16,
+   18,
+   18,
+   248046
+  ],
+  "finish": "stop",
+  "ms": 122.576,
+  "first_ms": 71.038,
+  "n": 806,
+  "reused": 788,
+  "read": 18,
+  "pp_ms": 57.6,
+  "decode_ms": 57.8,
+  "audio_tokens": 4,
+  "vision_tokens": 660,
+  "audio_keys": [
+   "a658f0a88a2b37",
+   "a658f0a88a2b37",
+   "d811c90f33cac9"
+  ],
+  "image_keys": [
+   "f2c24a2513bccb",
+   "66cfe2f7b23e71",
+   "89676a84cc0206"
+  ],
+  "pin": 788,
+  "prior_turns": 2
+ },
+ {
+  "enabled": true,
+  "frame": 2,
+  "step": 5,
+  "label": "Close",
+  "tag": 18,
+  "point": [
+   667,
+   170
+  ],
+  "partial": true,
+  "decision_ms": 95.032,
+  "sequence": 1,
+  "current_tokens": 250,
+  "joint_tokens": 0,
+  "output": "833,533",
+  "tokens": [
+   23,
+   18,
+   18,
+   11,
+   20,
+   18,
+   18,
+   248046
+  ],
+  "finish": "stop",
+  "ms": 92.879,
+  "first_ms": 72.121,
+  "n": 805,
+  "reused": 788,
+  "read": 17,
+  "pp_ms": 58.5,
+  "decode_ms": 27.2,
+  "audio_tokens": 3,
+  "vision_tokens": 660,
+  "audio_keys": [
+   "a658f0a88a2b37",
+   "a658f0a88a2b37",
+   "a658f0a88a2b37"
+  ],
+  "image_keys": [
+   "f2c24a2513bccb",
+   "66cfe2f7b23e71",
+   "89676a84cc0206"
+  ],
+  "pin": 788,
+  "prior_turns": 2
+ }
+]

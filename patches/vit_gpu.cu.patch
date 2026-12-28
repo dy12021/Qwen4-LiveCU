@@ -1,0 +1,75 @@
+--- a/terminal/tools/vision/own/vit_gpu.cu
++++ b/terminal/tools/vision/own/vit_gpu.cu
+@@ -460,7 +460,7 @@
+     std::vector<void*> work;        // the work buffers (a prefix of allocs is weights, the rest are these)
+     size_t n_weight_allocs = 0;
+ 
+-    float *patch_w = nullptr, *patch_b = nullptr, *pos = nullptr, *post_w = nullptr, *post_b = nullptr, *mm0_b = nullptr, *mm2_b = nullptr;
++    float *patch_time0 = nullptr, *patch_w = nullptr, *patch_b = nullptr, *pos = nullptr, *post_w = nullptr, *post_b = nullptr, *mm0_b = nullptr, *mm2_b = nullptr;
+     DevW mm0, mm2;
+     std::vector<DevLayer> layers;
+     bool q8_expand = false;           // STRATA_VIT_Q8_EXPAND=1: opt out of compact Q8_0 weight storage (#6470)
+@@ -775,8 +775,8 @@
+     static cudaDataType_t dtype(Kind k) { return k == K_F32 ? CUDA_R_32F : (k == K_F16 || k == K_BH || k == K_HF) ? CUDA_R_16F : CUDA_R_16BF; }
+ 
+     // y[M][N] (float32) = A[M][K] (kind of w) * w^T
+-    bool gemm(const DevW& w, const void* A, int M, void* y, cudaDataType_t kind_a, std::string& err) {
+-        const float alpha = 1.0f, beta = 0.0f;
++    bool gemm(const DevW& w, const void* A, int M, void* y, cudaDataType_t kind_a, std::string& err, float beta = 0.0f) {
++        const float alpha = 1.0f;
+         const void* wp = w.p;
+         if (w.is_q8) {
+             const size_t n = (size_t) w.rows * (size_t) w.cols;
+@@ -987,6 +987,8 @@
+             const GgufTensorInfo* t1 = gg.tensor("v.patch_embd.weight.1");
+             w1.resize(w0.size());
+             if (!t1 || !gg.read_f32(*t1, w1.data(), err)) { if (err.empty()) err = "the mmproj file lacks v.patch_embd.weight.1"; return false; }
++            if (!m.alloc(m.patch_time0, w0.size(), err, true)) return false;
++            if (cudaMemcpy(m.patch_time0, w0.data(), w0.size()*sizeof(float), cudaMemcpyHostToDevice) != cudaSuccess) { err="tap0 upload";return false; }
+             for (size_t i = 0; i < w0.size(); ++i) w0[i] += w1[i];
+         }
+         if (!m.alloc(m.patch_w, w0.size(), err, true)) return false;
+@@ -1033,7 +1035,8 @@
+     return m.size_buffers(std::max(max_patches, 16), err);
+ }
+ 
+-bool VitGpu::encode(const PreparedImage& img, std::vector<float>& rows, int& nx, int& ny, std::string& err) {
++bool VitGpu::encode(const PreparedImage& img, std::vector<float>& rows, int& nx, int& ny, std::string& err, const PreparedImage* older) {
++    if (older && (!impl_->patch_time0 || img.w!=older->w || img.h!=older->h || img.chw.size()!=older->chw.size())) { err="temporal tap/shape mismatch"; return false; }
+     VitGpuImpl& m = *impl_;
+     const VitGeometry& g = m.g;
+     if (m.layers.empty()) { err = "the tower is not loaded"; return false; }
+@@ -1063,7 +1066,7 @@
+         pmark = now;
+     };
+     const int K0 = 3 * P * P;
+-    {   // the patch matrix [N][K0], channel-major per patch, tokens in 2x2-merge order, built on the host; it lives in the context buffer (free until the first attention)
++    auto upload_patches = [&](const PreparedImage& img) -> bool {   // the patch matrix [N][K0], channel-major per patch, tokens in 2x2-merge order, built on the host; it lives in the context buffer (free until the first attention)
+         std::vector<float> pm((size_t) N * K0);
+         const size_t plane = (size_t) img.w * img.h;
+         for (int t = 0; t < N; ++t) {
+@@ -1074,12 +1077,23 @@
+                     std::memcpy(a + (size_t) c * P * P + (size_t) ky * P, &img.chw[c * plane + (size_t) (py * P + ky) * img.w + (size_t) px * P], (size_t) P * sizeof(float));
+         }
+         if (cudaMemcpy(m.d_ctx, pm.data(), pm.size() * 4, cudaMemcpyHostToDevice) != cudaSuccess) { err = "GPU copy failed"; return false; }
+-    }
++        return true;
++    };
++    if(!upload_patches(img)) return false;
+     stage(0);
+     // patch embedding (float32 GEMM), then bias + position
+     DevW pw_w;
+     pw_w.p = m.patch_w; pw_w.kind = K_F32; pw_w.rows = D; pw_w.cols = K0;
+     if (!m.gemm(pw_w, m.d_ctx, N, m.d_x, CUDA_R_32F, err)) return false;
++    // One visual grid for the pair. Equivalent to W0*old + W1*new, with one bias and position.
++    // The zero delta case uses the identical single-image GEMM output.
++    if (older) {
++        PreparedImage delta; delta.w=img.w; delta.h=img.h; delta.chw.resize(img.chw.size());
++        for (size_t k=0;k<delta.chw.size();++k) delta.chw[k]=older->chw[k]-img.chw[k];
++        if (!upload_patches(delta)) return false;
++        pw_w.p=m.patch_time0;
++        if(!m.gemm(pw_w, m.d_ctx, N, m.d_x, CUDA_R_32F, err, 1.0f)) return false;
++    }
+     k_patch_post<<<N, 256>>>(m.d_x, m.patch_b, m.pos, g.pos_grid, pw, ph, nbx, D);
+     if (!sync_err("patch embedding")) return false;
+     stage(1);

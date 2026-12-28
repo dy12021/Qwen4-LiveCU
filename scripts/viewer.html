@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Qwen4 LiveCU · 逐次实测</title>
+<style>
+:root{--ink:#112e39;--dim:#5b7079;--paper:#fff;--bg:#f1f4f4;--line:#dbe3e4;--sea:#006d5f;--mint:#dff4ea;--accent:#c85136;--peach:#ffece6;--navy:#102f39;color-scheme:light}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.6 "Segoe UI","Microsoft YaHei UI",system-ui,sans-serif;font-variant-numeric:tabular-nums}button,select{font:inherit;color:inherit;cursor:pointer;background:transparent;border:0}button,select,a{outline-offset:3px}button:hover{background:#e4edeb}button:disabled{opacity:.38;cursor:default}a{color:var(--sea);text-decoration:none}a:hover{text-decoration:underline}h1,h2,h3,p{margin:0}header{background:var(--navy);color:white}.wrap{width:min(1284px,95%);margin:auto}header .wrap,.brand,.links,.row,.tools,.tabs,.toggles,.spread,.legend,.statline,.jump{display:flex;align-items:center;gap:12px}.spread,header .wrap{justify-content:space-between}.brand{font-size:21px;letter-spacing:-.5px;font-weight:670;height:68px}.brand svg{width:37px}.brand small{color:#c1d5d8;font-size:13px;margin-left:10px;font-weight:500;letter-spacing:0}.links a{font-size:13px;color:#e0f1f1;padding:3px 5px}.links{gap:16px}.status{margin-right:14px;color:#a2dfcd;font-size:12px;letter-spacing:.04em}.status:before{content:'';width:7px;height:7px;background:#6addb4;display:inline-block;border-radius:9px;margin-right:6px}
+main{padding-top:24px;padding-bottom:35px}.intro h1{font-size:30px;letter-spacing:-.8px;font-weight:690}.intro p{font-size:13px;color:var(--dim);margin-top:3px}.tabs{gap:3px;flex-wrap:wrap}.tabs button,.buttons button,.toggles button,.jump button{border-radius:6px;padding:7px 14px;font-weight:550}.tabs button{color:var(--dim);font-size:14px;padding:9px 14px}.tabs [aria-selected=true]{color:white;background:var(--sea)}.tabs{border-radius:10px;border:1px solid var(--line);background:white;padding:4px}.metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:19px 0 14px}.card{background:white;border:1px solid var(--line);border-radius:12px;min-width:0}.metric{padding:15px 20px}.label{font-size:13px;color:var(--dim)}.big{font-size:34px;line-height:1.35;font-weight:670;letter-spacing:-1.2px}.big small{font-size:14px;font-weight:500;color:var(--dim);letter-spacing:0;margin-left:5px}.metric:first-child .big{color:var(--sea)}.metric p{font-size:12px;color:var(--dim);margin-top:2px}.ribbon{padding:15px 20px 14px}.tools{gap:10px}.tools select,.jump select{border:1px solid #cbd8d9;border-radius:7px;background:white;font-size:13px;height:33px;padding:0 26px 0 10px;max-width:100%}.ribbon h2,.panel h2{font-size:16px;font-weight:680}.ribbon h2 small{font-weight:400;color:var(--dim);font-size:12px;margin-left:12px}.toggle{height:33px;border-radius:7px;border:1px solid #d1dede;padding:0 12px;font-size:13px}.toggle.active{background:var(--peach);border-color:#f0b49f;color:#983c27}.graphContainer{display:flex;width:100%;margin:16px 0 8px;gap:9px;height:68px;position:relative}.axis{font:11px/1.5 Consolas,monospace;color:var(--dim);display:flex;flex-direction:column;justify-content:space-between;text-align:right;width:38px}.graph{flex:1;position:relative;background:repeating-linear-gradient(to top,#e8eff0 0 1px,transparent 1px 50%);min-width:0;touch-action:pan-y}.graph svg{display:block;width:100%;height:100%;overflow:visible}.tip{display:none;position:absolute;background:var(--navy);color:white;pointer-events:none;font-size:12px;padding:5px 10px;border-radius:6px;bottom:60px;white-space:nowrap}.graph:hover .tip.visible{display:block}.legend{font-size:12px;justify-content:space-between;color:var(--dim);flex-wrap:wrap;gap:5px}.legend span{display:inline-flex;align-items:center;gap:5px}.dot{display:inline-block;width:9px;height:9px;border-radius:2px;background:#4da894;margin:0 1px 0 10px}.dot.bad{background:var(--accent)}.dot.focus{background:var(--navy)}.legend .guide{margin-left:46px}.content{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(350px,1fr);gap:14px;margin:14px 0}.panel{padding:17px 19px}.panel .top{margin-bottom:13px}.badge{display:inline-block;background:var(--mint);color:#006758;padding:3px 9px;border-radius:5px;font-size:12px;font-weight:650;white-space:nowrap}.badge.bad{background:var(--peach);color:#9a3d25}.jump{gap:5px}.jump button{border:1px solid var(--line);padding:4px 10px;height:33px;font-size:18px;line-height:20px}.jump select{max-width:230px;padding-right:10px}.stage{background-color:#e9eff1;background-image:radial-gradient(#d5dee1 1px,transparent 1px);background-size:12px 12px;border:1px solid #d6e2e4;border-radius:9px;display:flex;align-items:center;justify-content:center;padding:18px;min-height:286px;height:clamp(285px,35vh,400px);position:relative}.photo{position:relative;display:none;box-shadow:0 1px 4px #13353e24;max-width:100%}.photo img{display:block;width:100%;height:100%}.photo svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}.empty{padding:18px;text-align:center;color:var(--dim);max-width:390px;line-height:2}.photo svg *{vector-effect:non-scaling-stroke}.caption{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:11px;flex-wrap:wrap}.toggles{gap:3px}.toggles button{font-size:12px;padding:4px 10px;color:var(--dim)}.toggles .on{background:#e5f3ed;color:var(--sea)}.caption span{display:flex;gap:6px;align-items:center;color:var(--dim);font-size:12px}.outline{display:inline-block;width:16px;height:10px;border:2px solid #008a75}.target{display:inline-block;border:2px solid #e54e28;border-radius:50%;width:12px;height:12px;margin-left:9px}.infohead{font-size:12px;color:var(--dim)}.action{font-size:20px;font-weight:640;margin:6px 0;line-height:1.4;overflow-wrap:anywhere}.detail{font:13px/1.8 Consolas,"Microsoft YaHei UI",monospace;white-space:pre-wrap;overflow-wrap:anywhere;color:var(--dim)}.why{background:#f2f6f5;border-radius:6px;padding:9px 12px;margin:12px 0;color:#35525a;font-size:13px}.why.bad{background:#fff0ea;color:#9b3c20}.segbar{height:10px;display:flex;border-radius:3px;overflow:hidden;margin:10px 0 8px}.segbar b{display:block;min-width:1px}.pair{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:13px;margin:5px 0}.pair i{margin:0 8px 0 0}.pair b{font-size:13px;font-weight:610;white-space:nowrap}.measure{padding:9px 0 2px;margin-top:7px;border-top:1px solid var(--line)}.measure h3{font-size:13px;font-weight:630}.measure strong{font-size:17px;color:var(--sea)}.wave{height:43px;width:100%;display:block;margin:6px 0}.notes{border-top:1px solid var(--line);color:var(--dim);font-size:12.5px;margin-top:10px;padding-top:9px}.notes a{display:inline-block;margin-right:14px}.fine{margin-top:9px;font-size:13px;color:var(--dim)}details{border-top:1px solid var(--line);margin-top:12px;padding-top:10px}summary{font-size:13px;cursor:pointer;font-weight:600}pre{overflow:auto;white-space:pre-wrap;font-size:12px}.trow{display:grid;grid-template-columns:66px 82px 1fr;font-size:12px;gap:5px;color:var(--dim);padding:2px 0;overflow-wrap:anywhere}footer{font-size:12px;color:var(--dim);padding:6px 0 16px}footer b{color:var(--ink)}[hidden]{display:none!important}
+@media(max-width:1090px){.intro{align-items:flex-start;flex-direction:column}.jump select{max-width:151px}.metric{padding:12px}.links{gap:9px}.metric .big{font-size:29px}.status{display:none}.panel{padding:14px}.legend .guide{margin-left:0}.ribbon h2 small{display:none}}
+@media(max-width:880px){.content{grid-template-columns:1fr}.metrics{grid-template-columns:repeat(2,1fr);gap:9px}.brand small{display:none}.links a{font-size:12px;padding:1px}.brand{font-size:18px;height:58px;gap:6px}.brand svg{width:27px}.intro h1{font-size:25px}.wrap{width:94%}main{padding-top:15px}.ribbon{padding:13px}.ribbon .spread{align-items:flex-start;flex-direction:column}.tools{width:100%}.tabs{gap:3px}.tabs button{padding:6px 10px;font-size:13px}.metrics{margin-top:13px}.graphContainer{height:56px}.metric p{font-size:11px}.stage{padding:10px;min-height:175px;height:clamp(180px,48vw,340px)}.caption{gap:6px}.panel .top{flex-wrap:wrap}.jump select{max-width:188px}.legend{font-size:11px}}
+@media(max-width:480px){.brand{font-size:15px}.links a:first-of-type{display:none}.intro h1{font-size:22px}.intro p{font-size:12px}.metric{padding:10px}.metric .big{font-size:25px}.metric .big small{font-size:12px}.tabs{width:100%;justify-content:space-between}.tabs button{padding:6px 7px;flex-grow:1}.tools{flex-wrap:wrap;gap:5px}.graphContainer{gap:3px}.axis{width:30px}.panel{padding:12px}.jump select{max-width:161px}.row{gap:7px}.legend span.guide{font-size:11px}.tools select{max-width:65%}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><div class="brand"><svg viewBox="0 0 40 34" aria-hidden="true"><path d="M3 15v5M10 10v14M17 3v28M24 8v18M31 13v8M38 16v3" stroke="#71e2bd" stroke-width="3.5" stroke-linecap="round"/></svg>Qwen4 LiveCU <small>本机实测记录</small></div><nav class="links"><span class="status">离线报告</span><a href="MODEL.md">模型说明</a><a href="REPORT.md">完整报告</a><a href="results/trials@@SUFFIX@@.csv" download>↓ 逐条 CSV</a></nav></div></header>
+<main class="wrap">
+<section class="spread intro"><div><h1 id="title"></h1><p id="subtitle"></p></div><nav class="tabs" id="tabs" aria-label="实验类别"></nav></section>
+<section class="metrics" id="metrics" aria-live="polite"></section>
+<section class="card ribbon"><div class="spread"><h2>逐次结果 <small id="explain"></small></h2><div class="tools"><select aria-label="场景筛选" id="filter"></select><button id="failed" class="toggle">只看失败</button></div></div>
+<div class="graphContainer"><div class="axis"><span id="max"></span><span>0</span></div><div class="graph" id="graph" tabindex="0" role="slider" aria-label="选择试次"><svg id="bars" viewBox="0 0 1000 68" preserveAspectRatio="none"></svg><div id="tip" class="tip"></div></div></div>
+<div class="legend"><span class="guide" id="guide"></span><span><i class="dot"></i>通过<i class="dot bad"></i>失败<i class="dot focus"></i>选中</span></div></section>
+<div class="content" id="case">
+<section class="card panel"><div class="spread top"><div class="row"><h2 id="shotTitle">模型输入</h2><span class="badge" id="badge"></span></div>
+<div class="jump"><button title="上一次" id="prev" aria-label="上一次">‹</button><select id="trial" aria-label="选择样本"></select><button title="下一次" id="next" aria-label="下一次">›</button></div></div>
+<div class="stage" id="stage"><div id="photo" class="photo"><img id="image" alt="测试窗口截图"><svg id="overlay" aria-hidden="true"></svg></div><div id="empty" class="empty"></div></div>
+<div class="caption"><div class="toggles" id="pictures"></div><span id="marks"><i class="outline"></i>评分框<i class="target"></i>模型落点</span></div>
+<div class="notes" id="foot"></div></section>
+<section class="card panel" id="details" aria-live="polite"></section>
+</div>
+<section class="card panel" id="nothing" hidden>这个分组没有失败样本。取消“只看失败”即可查看全部记录。</section>
+<footer><b>实验条件</b>　Windows 隔离桌面 · 双 RTX 3080 20 GB · 层切分 20 + 20 · 已预热 · 原生窗口消息。测量截止到应用处理完按键松开消息。未计实体显示器、真实麦克风、系统指针移动或用户确认时间。各行延迟独立计算，失败样本保留在分母中。</footer>
+</main>
+<script>
+'use strict';
+const rows=@@RECORDS@@;
+const $=id=>document.getElementById(id),esc=x=>String(x??'').replace(/[&<>"']/g,s=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[s]));
+const pages={
+ view:['窗口出现','画面出现后，多久点中？','语音意图已准备好。计时从观察器第一次读到窗口像素，到应用处理完点击。'],
+ watch:['持续看屏','窗口切换时，旧画面有用吗？','Notepad++ 在 15 Hz 采集中切换标签页。每组使用相同的窗口宽度、目标与音频。'],
+ voice:['原速语音','说完一句指令后，还要等多久？','按原速分帧输入音频。可选真人普通话、真人英语、合成语音和识别辅助路径。'],
+ stop:['打断与撤回','还能不能取消旧动作？','按下前撤销才算成功。图中耗时仅统计推理中插入 stop 的试次。'],
+ long:['长会话','上下文滚动后，还能接着点吗？','保持同一个编辑器窗口和模型会话。每七次重申目标，其余使用“再点一次”等指代。']
+};
+let current='view',group='*',bad=false,all=[],list=[],idx=0,currentPic='screen',imRev=0;
+function fmt(n,p=1){return Number.isFinite(n)?n.toFixed(p):'—'}
+function ms(n){return Number.isFinite(n)?fmt(n)+' ms':'—'}
+function pct(a,n){return n?fmt(a*100/n)+'%':'—'}
+function quant(arr,p=.5){
+ const a=arr.filter(Number.isFinite).sort((x,y)=>x-y);if(!a.length)return null;
+ let i=(a.length-1)*p,l=Math.floor(i);return a[l]+(i-l)*(a[Math.ceil(i)]-a[l])
+}
+function badge(k,v,u,s){return `<div class="card metric"><div class="label">${k}</div><div class="big">${v}<small>${u}</small></div><p>${s}</p></div>`}
+function cell(k,v,color=''){return `<div class="pair"><span>${color?'<i class="dot" style="background:'+color+'"></i>':''}${esc(k)}</span><b>${esc(v)}</b></div>`}
+function jump(n){if(!list.length)return;idx=Math.max(0,Math.min(list.length-1,n));$('trial').value=String(idx);draw();inspect()}
+function change(k,filter='*'){
+ current=k;group=filter;bad=false;
+ $('tabs').innerHTML=Object.entries(pages).filter(([id])=>rows.some(r=>r.tab===id)).map(([id,[name]])=>`<button data-tab="${id}" role="tab" aria-selected="${id===current}">${name}</button>`).join('');
+ for(let t of $('tabs').children)t.onclick=()=>change(t.dataset.tab);
+ $('title').textContent=pages[k][1];$('subtitle').textContent=pages[k][2];
+ const kinds=[...new Set(rows.filter(v=>v.tab===k).map(r=>r.group))];
+ if(!kinds.includes(group))group='*';
+ const opts=kinds.map(g=>{
+   let a=rows.filter(r=>r.group===g);return `<option value="${g}">${a[0].groupName} · ${a.filter(v=>v.ok).length}/${a.length}</option>`
+ });
+ $('filter').innerHTML='<option value="*">全部场景</option>'+opts.join('');
+ $('filter').value=group;
+ update();
+}
+function update(){
+ all=rows.filter(r=>r.tab===current&&(group==='*'||group===r.group));
+ let ok=all.filter(r=>r.ok),n=all.length,failed=n-ok.length,a=ok.map(x=>x.latency),measured=a.filter(Number.isFinite).length;
+ let isVoice=['voice','long'].includes(current),isStop=current==='stop',prefix=isStop?'撤销':isVoice?'语音末尾至点击':'画面变化至点击';
+ let early=ok.map(r=>r.early).filter(Number.isFinite);
+ let c=badge(isStop?'阻止旧动作':'实际操作成功率',pct(ok.length,n),ok.length+' / '+n,isStop?'按下前成功撤销':all.filter(v=>v.clicked&&!v.ok).length+' 次误点或未生效，'+all.filter(v=>!v.clicked&&!v.ok).length+' 次未点击');
+ c+=badge(prefix+' · 中位数',fmt(quant(a)),measured?'ms':'',measured?measured+' 次成功试次有时钟记录':'该组只计拦截结果');
+ c+=badge(prefix+' · P95',fmt(quant(a,.95)),measured?'ms':'',isStop?'仅推理中打断，按 PCM 送入计时':'按成功样本线性插值');
+ if(isVoice&&current!=='long')c+=badge('语音末尾至暂定位置',fmt(quant(early)),early.length?'ms':'',early.length+' 次复用相同落点的中位数');
+ else if(current==='long')c+=badge('上下文裁剪次数',Math.max(...all.map(r=>r.rollovers||0)),'次','峰值 '+Math.max(...all.map(r=>r.tokens||0))+' token');
+ else if(isStop)c+=badge('仍发出点击',all.filter(r=>r.clicked).length,'次','包括已撤回的指令和过期预览');
+ else c+=badge('触发显示至点击',fmt(quant(ok.map(r=>r.trigger))),'ms','含应用绘制时间的中位数');
+ $('metrics').innerHTML=c;
+ list=bad?all.filter(r=>!r.ok):all;idx=0;
+ $('failed').textContent=bad?'显示全部 '+n:'只看失败 '+failed;
+ $('failed').classList.toggle('active',bad);$('failed').setAttribute('aria-pressed',String(bad));
+ $('guide').textContent=list.length?'选择柱条查看证据，可用 ← → 切换':'无失败试次';
+ $('explain').textContent=bad?'仅筛选下方样本，上方指标保留全组分母':'高度为毫秒数，无耗时记录用短柱表示';
+ $('case').hidden=$('graph').parentNode.hidden=!list.length;$('nothing').hidden=!!list.length;
+ $('trial').innerHTML=list.map((r,i)=>`<option value="${i}">${r.ok?'':'× '}${String(r.row).padStart(3,'0')} · ${esc(r.tab==='stop'?r.groupName:r.spoken.length>8?r.spoken.slice(0,7)+'…':r.spoken)}</option>`).join('');
+ jump(0)
+}
+function draw(){
+ let max=Math.max(5,...list.map(x=>x.latency||0));let step=max<100?5:max>500?100:50;
+ max=Math.ceil(max/step)*step;$('max').textContent=max;
+ let w=1000/list.length,gap=Math.min(2,w*.24);
+ $('bars').innerHTML=list.map((r,i)=>{
+  let y=(r.latency?Math.max(5,65*r.latency/max):7),fill=r.ok?'#4ca591':'#ca5034';
+  let ww=Math.min(w-gap,70),left=w*i+(w-ww)/2;
+  return `<rect x="${left}" y="${68-y}" width="${ww}" height="${y}" rx="${Math.min(2,ww*.16)}" fill="${i===idx?'#112e39':fill}"/>`+(i===idx?`<circle cx="${w*(i+.5)}" cy="${62-y}" r="3.2" fill="${r.ok?'#112e39':'#cb4b2c'}"/>`:'')
+ }).join('');
+ let g=$('graph');g.setAttribute('aria-valuemin','1');g.setAttribute('aria-valuenow',idx+1);g.setAttribute('aria-valuemax',list.length);
+}
+function locate(){
+ let w=$('stage').clientWidth-30,h=$('stage').clientHeight-30,img=$('image');
+ if(!img.naturalWidth)return;
+ let s=Math.min(w/img.naturalWidth,h/img.naturalHeight,1.46);
+ $('photo').style.width=img.naturalWidth*s+'px';$('photo').style.height=img.naturalHeight*s+'px';
+}
+function showPhoto(which){
+ const r=list[idx],src=r[which],image=$('image'),photo=$('photo'),overlay=$('overlay'),rev=++imRev;
+ currentPic=which;photo.style.display='none';$('empty').hidden=false;$('empty').textContent='这次动作在点击前已被取消。右侧保留了原始事件时间。';
+ overlay.innerHTML='';$('marks').style.visibility=which==='screen'&&src&&r.box?'visible':'hidden';
+ $('marks').innerHTML='<i class="outline"></i>评分框'+(r.point?'<i class="target"></i>模型落点':'');
+ for(let t of $('pictures').children)t.classList.toggle('on',t.dataset.which===which);
+ if(!src)return;
+ $('empty').textContent='正在读取本地截图…';
+ image.onload=()=>{
+   if(imRev!==rev)return;
+   let w=image.naturalWidth,h=image.naturalHeight;
+   overlay.setAttribute('viewBox',`0 0 ${w} ${h}`);
+   let svg='';
+   if(which==='screen'){
+     if(r.box){
+       let [l,t,x,y]=r.box;
+       svg+=`<rect x="${l+1}" y="${t+1}" width="${Math.max(1,x-l-2)}" height="${Math.max(1,y-t-2)}" rx="3" fill="#18c99c" fill-opacity=".1" stroke="#008569" stroke-width="2"/>`
+     }
+     if(r.point){
+       let [x,y]=r.point;
+       svg+=`<circle cx="${x}" cy="${y}" r="9" fill="none" stroke="white" stroke-width="4"/><circle cx="${x}" cy="${y}" r="9" fill="none" stroke="#ee4828" stroke-width="2.5"/><circle cx="${x}" cy="${y}" r="2.5" fill="#ef4924"/>`;
+     }
+   }
+   overlay.innerHTML=svg;$('empty').hidden=true;photo.style.display='block';locate()
+ };
+ image.onerror=()=>{if(imRev===rev)$('empty').textContent='找不到对应图片。请保持 results 目录与本页同级。'};
+ image.src='results/'+encodeURIComponent(src);image.alt=r.groupName+' 第 '+r.row+' 次截图';
+}
+function outcome(r){
+ if(r.group==='interrupt')return r.ok?(r.strict?'旧指令已撤销，收到停止信号，编辑器保持原状。':'声音触发撤销，编辑器保持原状。未得到完整的停止词判定。'):'未同时满足推理中断、窗口未变和零点击。';
+ if(r.group==='stale'&&r.ok)return '预览后标签页已切换，旧坐标被拒绝。';
+ if(r.group==='retract'&&r.ok)return '后半句撤销前半句。窗口保持原状，没有点击。';
+ if(!r.ok)return ({'Speech declined: out of scope':'语音过滤器拒绝了这条指令，没有发出点击。','Screen changed before click':'复查时画面有变化，已拦截原动作。','Window still painting':'窗口重绘未稳定，已取消点击。','wrong point':'实际点击位置没有命中目标控件。','effect not verified':'未确认预期效果。','no target':'模型没有返回可用坐标。','No visible target':'模型没有返回可用坐标。','out of scope':'语音未通过操作范围检查。','uncertain':'语音置信度不足，未点击。'})[r.error]||r.error;
+ let out=r.effect||{};
+ if(out.expected!==undefined)return '系统对话框返回 '+out.result+'，与预期按钮编号一致。';
+ let a=out.after||{},b=out.before||{};
+ if(a.changed_status_pixels!==undefined)return '计数状态栏变化 '+a.changed_status_pixels+' 个像素，点击命中目标。';
+ if(a.visible===false)return '目标对话框已关闭。';
+ if(b.length!==a.length)return '文档长度由 '+b.length+' 变为 '+a.length+'，符合预期。';
+ if(a.selection)return '编辑器选区从 ['+b.selection.join(', ')+'] 移至 ['+a.selection.join(', ')+']。';
+ return '目标控件和操作效果均通过检查。'
+}
+function inspect(){
+ let r=list[idx];
+ $('prev').disabled=idx===0;$('next').disabled=idx===list.length-1;
+ $('badge').className=r.ok?'badge':'badge bad';$('badge').textContent=r.ok?(r.tab==='stop'?'已拦截':'成功'):(r.clicked?'未命中':'未执行');
+ $('shotTitle').textContent=r.groupName;
+ let available=Object.entries({screen:r.group==='stale'?'换页后':'模型视图',before:r.tab==='view'?'首个可见画面':'变化前',mismatch:'复查画面'}).filter(([k])=>r[k]);
+ $('pictures').innerHTML=available.map(([k,v])=>`<button data-which="${k}">${v}</button>`).join('');
+ for(let t of $('pictures').children)t.onclick=()=>showPhoto(t.dataset.which);
+ showPhoto(available[0]?.[0]||'screen');
+ $('foot').innerHTML=`<div>${r.box?'青框由独立评分器提供，不参与模型定位。':''}${r.point?' 坐标 ('+r.point.join(', ')+')。':' 本次未得到可用落点。'}</div><a href="results/${r.file}.json">查看原始记录 ↗</a>${r.screen?'<a href="results/'+encodeURIComponent(r.screen)+'">打开原图 ↗</a>':''}${r.dims?r.dims.join(' × ')+' px':''}`;
+ let html=`<div class="spread infohead"><span>试次 ${String(r.row).padStart(3,'0')} · ${esc(r.groupName)}</span><span>${esc(r.speaker)}</span></div>`;
+ html+=`<div class="action">${esc(r.spoken)}</div>`;
+ if(r.group!=='retract')html+=`<div class="detail">目标 ${esc(r.action)}　${r.output?'输出 '+esc(r.output).replace(/[\r\n]+/g,' '):'未输出坐标'}</div>`;
+ html+=`<div class="why ${r.ok?'':'bad'}">${esc(outcome(r))}</div>`;
+ if(r.latency!=null)html+=`<div class="spread measure"><h3>${r.group==='interrupt'?'首包至撤销':r.tab==='voice'||r.tab==='long'?'语音末尾至点击':'画面变化至点击'}</h3><strong>${ms(r.latency)}</strong></div>`;
+ if(r.stages.length){
+   const names=['观察、采样与复读','视觉编码与传输','Qwen4 决策','动作复核与分发','按下至松开返回'],colors=['#61aeba','#277a87','#0b614d','#db9e4b','#d56c4e'];
+   html+='<div class="segbar">'+r.stages.map((v,i)=>`<b style="width:${Math.max(0,v*100/r.latency)}%;background:${colors[i]}"></b>`).join('')+'</div>';
+   html+=r.stages.map((v,i)=>cell(names[i],ms(v),colors[i])).join('');
+ }else if(r.voice){
+   html+='<svg class="wave" viewBox="0 0 400 50" preserveAspectRatio="none" aria-label="输入音频波峰">'+r.voice.map((a,j)=>{let size=Math.max(1,Math.min(46,Math.sqrt(a)*48));return `<rect fill="#277c72" x="${j*4.16}" width="2.6" y="${25-size/2}" height="${size}"/>`}).join('')+'</svg>';
+   if(r.early!=null)html+=cell('语音末尾至暂定位置',ms(r.early));
+   if(r.trigger!=null)html+=cell('首段有效语音至点击',ms(r.trigger));
+   if(r.group==='retract')html+=cell('拼接静音间隔',ms(r.wait));
+ }else if(r.group==='interrupt'){
+   html+=cell('推理开始后送入语音',ms(r.wait))+cell('首包至旧推理退出',ms(r.drain))+cell('完整停止词判定',r.strict?'通过':'未通过')
+ }
+ if(r.tokens!=null){
+   html+='<div class="measure">'+cell('输入 token · 复用 / 总数',r.reused+' / '+r.tokens);
+   html+=cell('本轮视觉 · 当前帧 / 联合帧',r.visual+' / '+r.joint);
+   html+=cell('历史轮次 · 累计音频 token',r.history+' 轮 · '+r.audio+' token');
+   if(r.rollovers!=null)html+=cell('已裁剪历史',r.rollovers+' 次');html+='</div>'
+ }
+ if(r.trace.length)html+='<details><summary>事件时间线 · 毫秒</summary>'+r.trace.map(([t,k,v])=>`<div class="trow"><span>${fmt(t)}</span><b>${esc(k)}</b><span>${esc(v)}</span></div>`).join('')+'</details>';
+ if(Object.keys(r.effect).length)html+='<details><summary>应用结果原始记录</summary><pre>'+esc(JSON.stringify(r.effect,null,2))+'</pre></details>';
+ $('details').innerHTML=html;
+}
+function at(e){let rect=$('graph').getBoundingClientRect();return Math.max(0,Math.min(list.length-1,Math.floor((e.clientX-rect.left)/rect.width*list.length)))}
+$('graph').onclick=e=>jump(at(e));
+$('graph').onpointermove=e=>{
+ if(!list.length)return;
+ let i=at(e),r=list[i],t=$('tip');
+ t.textContent=`第 ${i+1} 次 · ${r.ok?'通过':'失败'} · ${ms(r.latency)}`;
+ t.classList.add('visible');t.style.left=Math.max(0,Math.min($('graph').clientWidth-t.offsetWidth,(i+.5)*$('graph').clientWidth/list.length-t.offsetWidth/2))+'px'
+};
+$('graph').onpointerleave=()=>$('tip').classList.remove('visible');
+$('filter').onchange=e=>{group=e.target.value;bad=false;update()};
+$('failed').onclick=()=>{bad=!bad;update()};
+$('trial').onchange=e=>jump(Number(e.target.value));
+$('prev').onclick=()=>jump(idx-1);$('next').onclick=()=>jump(idx+1);
+document.addEventListener('keydown',e=>{if(e.target.tagName==='SELECT'||e.ctrlKey||e.altKey||e.metaKey)return;if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();jump(idx+(e.key==='ArrowLeft'?-1:1))}});
+window.addEventListener('resize',locate);
+new ResizeObserver(locate).observe($('stage'));
+change('view');
+</script></body></html>

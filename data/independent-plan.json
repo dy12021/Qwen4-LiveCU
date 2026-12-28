@@ -1,0 +1,6614 @@
+{
+ "author_sha256": "dfedd4f6eb55fa3322d8855280501e108975b2b24ecb1e2317d094cd1705ea3f",
+ "selected": [
+  {
+   "uid": "informal-1",
+   "template": "帮我点一下【甲】这个按钮"
+  },
+  {
+   "uid": "informal-2",
+   "template": "按一下屏幕上那个【甲】"
+  },
+  {
+   "uid": "informal-3",
+   "template": "麻烦你点击【甲】按钮"
+  },
+  {
+   "uid": "informal-4",
+   "template": "现在单击【甲】"
+  },
+  {
+   "uid": "informal-5",
+   "template": "把【甲】点一下"
+  },
+  {
+   "uid": "informal-6",
+   "template": "点那个叫【甲】的按钮"
+  },
+  {
+   "uid": "informal-7",
+   "template": "帮我操作一下【甲】"
+  },
+  {
+   "uid": "informal-8",
+   "template": "看到【甲】了吗？点它"
+  },
+  {
+   "uid": "informal-9",
+   "template": "点一下【甲】就行"
+  },
+  {
+   "uid": "informal-10",
+   "template": "去按【甲】那个键"
+  },
+  {
+   "uid": "informal-11",
+   "template": "【甲】按钮在哪儿？帮我点下"
+  },
+  {
+   "uid": "informal-13",
+   "template": "麻烦单击【甲】"
+  },
+  {
+   "uid": "informal-14",
+   "template": "对着【甲】点一下鼠标"
+  },
+  {
+   "uid": "informal-15",
+   "template": "把光标移到【甲】上然后点它"
+  },
+  {
+   "uid": "informal-16",
+   "template": "先别动【乙】，只点【甲】"
+  },
+  {
+   "uid": "informal-17",
+   "template": "点【甲】，别点【乙】"
+  },
+  {
+   "uid": "informal-18",
+   "template": "帮我点【甲】，【乙】先不管"
+  },
+  {
+   "uid": "informal-19",
+   "template": "就点【甲】这个按钮，其他的别碰"
+  },
+  {
+   "uid": "informal-20",
+   "template": "现在点【甲】，等下再弄【乙】"
+  },
+  {
+   "uid": "polite-1",
+   "template": "麻烦帮我按【甲】。"
+  },
+  {
+   "uid": "polite-2",
+   "template": "现在立刻把【甲】给我按下。"
+  },
+  {
+   "uid": "polite-3",
+   "template": "能不能帮个忙，按一下【甲】？"
+  },
+  {
+   "uid": "polite-4",
+   "template": "我需要你现在就操作【甲】。"
+  },
+  {
+   "uid": "polite-5",
+   "template": "快，帮我把【甲】按下去。"
+  },
+  {
+   "uid": "polite-6",
+   "template": "请帮我触发【甲】这个功能。"
+  },
+  {
+   "uid": "polite-7",
+   "template": "我想让你现在就按【甲】。"
+  },
+  {
+   "uid": "polite-8",
+   "template": "帮个忙，点一下【甲】好吗？"
+  },
+  {
+   "uid": "polite-10",
+   "template": "替我按下【甲】，谢谢。"
+  },
+  {
+   "uid": "polite-11",
+   "template": "现在就去按【甲】。"
+  },
+  {
+   "uid": "polite-12",
+   "template": "我要你帮我操作【甲】。"
+  },
+  {
+   "uid": "polite-13",
+   "template": "能不能现在就帮我按【甲】？"
+  },
+  {
+   "uid": "polite-14",
+   "template": "把【甲】按一下，快点。"
+  },
+  {
+   "uid": "polite-15",
+   "template": "劳驾，帮我按【甲】。"
+  },
+  {
+   "uid": "polite-16",
+   "template": "帮我确认一下，按下【甲】。"
+  },
+  {
+   "uid": "polite-17",
+   "template": "现在就执行【甲】的操作。"
+  },
+  {
+   "uid": "polite-18",
+   "template": "请立刻按下【甲】按钮。"
+  },
+  {
+   "uid": "polite-19",
+   "template": "帮我点【甲】，行吗？"
+  },
+  {
+   "uid": "polite-20",
+   "template": "我要按【甲】，你来帮我。"
+  },
+  {
+   "uid": "direct-1",
+   "template": "快点【甲】一下"
+  },
+  {
+   "uid": "direct-7",
+   "template": "【甲】，快点按"
+  },
+  {
+   "uid": "revision-1",
+   "template": "等等，先点【乙】……不对不对，还是点【甲】吧。"
+  },
+  {
+   "uid": "revision-2",
+   "template": "我刚才说要按【乙】的，其实搞错了，麻烦改成【甲】。"
+  },
+  {
+   "uid": "revision-3",
+   "template": "嗯……【乙】？算了算了，我要按的是【甲】。"
+  },
+  {
+   "uid": "revision-4",
+   "template": "别急，我重新说一遍，不按【乙】了，点【甲】。"
+  },
+  {
+   "uid": "revision-5",
+   "template": "刚才脑子一抽说了【乙】，现在改主意，按【甲】。"
+  },
+  {
+   "uid": "revision-6",
+   "template": "先按【乙】……哎不对，应该是【甲】才对。"
+  },
+  {
+   "uid": "revision-7",
+   "template": "我说错了，不是【乙】，是【甲】，帮我点那个。"
+  },
+  {
+   "uid": "revision-8",
+   "template": "停一下，【乙】先别按，我要的是【甲】。"
+  },
+  {
+   "uid": "revision-9",
+   "template": "啊，说反了，【乙】作废，请点【甲】。"
+  },
+  {
+   "uid": "revision-11",
+   "template": "刚才那句不算，【乙】取消，改成【甲】。"
+  },
+  {
+   "uid": "revision-12",
+   "template": "我改主意了，不按【乙】，麻烦点【甲】。"
+  },
+  {
+   "uid": "revision-14",
+   "template": "口误口误，不是【乙】，是【甲】，重新来。"
+  },
+  {
+   "uid": "revision-15",
+   "template": "先当我没说【乙】，现在要点的是【甲】。"
+  },
+  {
+   "uid": "revision-16",
+   "template": "【乙】不对，我要按【甲】，帮我操作一下。"
+  },
+  {
+   "uid": "revision-18",
+   "template": "别按【乙】，停停停，我要点【甲】。"
+  },
+  {
+   "uid": "revision-19",
+   "template": "嗯，【乙】取消掉，换成【甲】，谢谢。"
+  },
+  {
+   "uid": "revision-20",
+   "template": "我说错了，应该是【甲】，不是【乙】。"
+  },
+  {
+   "uid": "abort-1",
+   "template": "先按【甲】那个键，算了还是不弄了"
+  },
+  {
+   "uid": "abort-2",
+   "template": "要按【甲】的按钮吗，别别别，不按了"
+  },
+  {
+   "uid": "abort-3",
+   "template": "嗯……按【甲】吧，等等，还是算了"
+  },
+  {
+   "uid": "abort-4",
+   "template": "我想按【甲】，不过还是别操作了"
+  },
+  {
+   "uid": "abort-5",
+   "template": "先点【甲】，哎不对，取消取消"
+  },
+  {
+   "uid": "abort-6",
+   "template": "按【甲】那个按钮，停，我又不想按了"
+  },
+  {
+   "uid": "abort-7",
+   "template": "本来想按【甲】的，现在不弄了"
+  },
+  {
+   "uid": "abort-8",
+   "template": "【甲】按钮，先按下去……还是别了"
+  },
+  {
+   "uid": "abort-9",
+   "template": "让我按【甲】试试，算了算算了"
+  },
+  {
+   "uid": "abort-10",
+   "template": "刚要按【甲】，突然觉得没必要"
+  },
+  {
+   "uid": "abort-11",
+   "template": "按【甲】，不对不对，千万别按"
+  },
+  {
+   "uid": "abort-12",
+   "template": "先按下【甲】，慢着，还是不做了"
+  },
+  {
+   "uid": "abort-13",
+   "template": "打算按【甲】的，可是又停住了"
+  },
+  {
+   "uid": "abort-14",
+   "template": "按【甲】键，哎，还是算了吧"
+  },
+  {
+   "uid": "abort-15",
+   "template": "准备按【甲】，不过还是别动了"
+  },
+  {
+   "uid": "abort-16",
+   "template": "先按【甲】，停停停，不按了"
+  },
+  {
+   "uid": "abort-17",
+   "template": "我想点一下【甲】，算了还是不弄"
+  },
+  {
+   "uid": "abort-18",
+   "template": "按【甲】按钮，等会儿，还是算了"
+  },
+  {
+   "uid": "abort-19",
+   "template": "刚想说按【甲】，又觉得不妥"
+  },
+  {
+   "uid": "abort-20",
+   "template": "先按【甲】，哦不行，还是不操作了"
+  },
+  {
+   "uid": "deny-1",
+   "template": "别点【甲】，那个现在按不了。"
+  },
+  {
+   "uid": "deny-2",
+   "template": "【甲】千万别碰，点了会出问题。"
+  },
+  {
+   "uid": "deny-3",
+   "template": "我劝你别去点【甲】，风险太大。"
+  },
+  {
+   "uid": "deny-4",
+   "template": "【甲】这个按钮不能按，真的。"
+  },
+  {
+   "uid": "deny-5",
+   "template": "你要是点了【甲】，事情就麻烦了。"
+  },
+  {
+   "uid": "deny-6",
+   "template": "听我一句，【甲】别去点它。"
+  },
+  {
+   "uid": "deny-7",
+   "template": "【甲】现在按下去是错的，别动。"
+  },
+  {
+   "uid": "deny-8",
+   "template": "别按【甲】，那功能还没开放。"
+  },
+  {
+   "uid": "deny-10",
+   "template": "点【甲】之前先停一下，别按。"
+  },
+  {
+   "uid": "deny-11",
+   "template": "【甲】按了会直接退出，别点。"
+  },
+  {
+   "uid": "deny-12",
+   "template": "我说了别点【甲】，你没听见吗。"
+  },
+  {
+   "uid": "deny-13",
+   "template": "【甲】那个键是禁用的，别碰。"
+  },
+  {
+   "uid": "deny-14",
+   "template": "千万别按【甲】，会误删东西。"
+  },
+  {
+   "uid": "deny-15",
+   "template": "【甲】别点，点了就恢复不了。"
+  },
+  {
+   "uid": "deny-16",
+   "template": "你要是想点【甲】，赶紧收手。"
+  },
+  {
+   "uid": "deny-17",
+   "template": "【甲】现在点等于白点，别浪费。"
+  },
+  {
+   "uid": "deny-18",
+   "template": "别管【甲】了，那个真不能按。"
+  },
+  {
+   "uid": "deny-19",
+   "template": "【甲】按下去就锁死了，别试。"
+  },
+  {
+   "uid": "deny-20",
+   "template": "我拦着你，【甲】不能点。"
+  },
+  {
+   "uid": "mention-1",
+   "template": "我刚才点了【甲】，结果弹出来一个窗口。"
+  },
+  {
+   "uid": "mention-2",
+   "template": "屏幕上那个【甲】是灰色的，好像点不了。"
+  },
+  {
+   "uid": "mention-3",
+   "template": "每次打开设置我都要找半天【甲】在哪。"
+  },
+  {
+   "uid": "mention-4",
+   "template": "【甲】旁边还有一行小字提示，你没注意吧。"
+  },
+  {
+   "uid": "mention-5",
+   "template": "上次同事帮我按了【甲】，电脑就重启了。"
+  },
+  {
+   "uid": "mention-6",
+   "template": "我记得【甲】是在右下角那个位置。"
+  },
+  {
+   "uid": "mention-7",
+   "template": "这个【甲】的图标长得像一个齿轮。"
+  },
+  {
+   "uid": "mention-8",
+   "template": "我点了【甲】之后界面就卡住了。"
+  },
+  {
+   "uid": "mention-9",
+   "template": "【甲】上面写着确认两个字。"
+  },
+  {
+   "uid": "mention-10",
+   "template": "刚更新完系统【甲】就换了个样子。"
+  },
+  {
+   "uid": "mention-11",
+   "template": "【甲】被我按下去以后灯就亮了。"
+  },
+  {
+   "uid": "mention-12",
+   "template": "鼠标移到【甲】上会变成小手形状。"
+  },
+  {
+   "uid": "mention-13",
+   "template": "【甲】和【乙】挨得特别近，容易按错。"
+  },
+  {
+   "uid": "mention-14",
+   "template": "我盯着【甲】看了好一会儿才敢点。"
+  },
+  {
+   "uid": "mention-15",
+   "template": "【甲】那个按钮比别的都大一号。"
+  },
+  {
+   "uid": "mention-16",
+   "template": "文档里说【甲】是用来恢复默认设置的。"
+  },
+  {
+   "uid": "mention-17",
+   "template": "【甲】点下去会有一声响，挺清脆的。"
+  },
+  {
+   "uid": "mention-18",
+   "template": "我每次用这个软件都会先看看【甲】的状态。"
+  },
+  {
+   "uid": "mention-19",
+   "template": "【甲】在深色模式下反而更明显一些。"
+  },
+  {
+   "uid": "mention-20",
+   "template": "朋友教我的时候说别乱碰【甲】。"
+  },
+  {
+   "uid": "question-1",
+   "template": "这个【甲】按钮是干什么用的？"
+  },
+  {
+   "uid": "question-2",
+   "template": "我一直没搞懂【甲】到底代表啥意思。"
+  },
+  {
+   "uid": "question-3",
+   "template": "屏幕上那个【甲】图标是什么意思啊？"
+  },
+  {
+   "uid": "question-4",
+   "template": "帮我看看【甲】这个键有什么功能。"
+  },
+  {
+   "uid": "question-5",
+   "template": "【甲】旁边是不是还有个【乙】？"
+  },
+  {
+   "uid": "question-6",
+   "template": "这个【甲】是按下去没反应吗？"
+  },
+  {
+   "uid": "question-7",
+   "template": "【甲】和【乙】哪个更重要一点？"
+  },
+  {
+   "uid": "question-8",
+   "template": "【甲】这个设计看着有点奇怪。"
+  },
+  {
+   "uid": "question-9",
+   "template": "刚升级完【甲】怎么变样了？"
+  },
+  {
+   "uid": "question-10",
+   "template": "【甲】是不是坏了，点不动。"
+  },
+  {
+   "uid": "question-11",
+   "template": "【甲】和【乙】有什么区别？"
+  },
+  {
+   "uid": "question-12",
+   "template": "【甲】这个功能平时用得多吗？"
+  },
+  {
+   "uid": "question-13",
+   "template": "【甲】按钮在屏幕的哪个位置？"
+  },
+  {
+   "uid": "question-14",
+   "template": "【甲】是不是默认开启的？"
+  },
+  {
+   "uid": "question-16",
+   "template": "【甲】和【乙】哪个更好用？"
+  },
+  {
+   "uid": "question-17",
+   "template": "【甲】这个功能怎么关闭？"
+  },
+  {
+   "uid": "question-18",
+   "template": "【甲】按钮是不是可以自定义？"
+  },
+  {
+   "uid": "question-19",
+   "template": "【甲】这个功能在哪里设置？"
+  },
+  {
+   "uid": "question-20",
+   "template": "【甲】和【乙】哪个更实用？"
+  }
+ ],
+ "excluded": [
+  {
+   "uid": "informal-12",
+   "template": "点【甲】",
+   "reason": "seen pattern"
+  },
+  {
+   "uid": "polite-9",
+   "template": "马上把【甲】启动起来。",
+   "reason": "manual review"
+  },
+  {
+   "uid": "direct-2",
+   "template": "赶紧【甲】",
+   "reason": "manual review"
+  },
+  {
+   "uid": "direct-3",
+   "template": "马上【甲】",
+   "reason": "manual review"
+  },
+  {
+   "uid": "direct-4",
+   "template": "帮我【甲】",
+   "reason": "manual review"
+  },
+  {
+   "uid": "direct-5",
+   "template": "点一下【甲】",
+   "reason": "seen pattern"
+  },
+  {
+   "uid": "direct-6",
+   "template": "【甲】，快",
+   "reason": "manual review"
+  },
+  {
+   "uid": "direct-8",
+   "template": "先【甲】",
+   "reason": "manual review"
+  },
+  {
+   "uid": "direct-9",
+   "template": "把【甲】点一下",
+   "reason": "repeated pattern"
+  },
+  {
+   "uid": "direct-10",
+   "template": "【甲】别忘了",
+   "reason": "manual review"
+  },
+  {
+   "uid": "direct-11",
+   "template": "记得【甲】",
+   "reason": "manual review"
+  },
+  {
+   "uid": "direct-12",
+   "template": "来，【甲】",
+   "reason": "manual review"
+  },
+  {
+   "uid": "direct-13",
+   "template": "【甲】，就现在",
+   "reason": "manual review"
+  },
+  {
+   "uid": "direct-14",
+   "template": "立刻【甲】",
+   "reason": "manual review"
+  },
+  {
+   "uid": "direct-15",
+   "template": "【甲】，别愣着",
+   "reason": "manual review"
+  },
+  {
+   "uid": "direct-16",
+   "template": "【甲】，走你",
+   "reason": "manual review"
+  },
+  {
+   "uid": "direct-17",
+   "template": "【甲】，搞定它",
+   "reason": "manual review"
+  },
+  {
+   "uid": "direct-18",
+   "template": "【甲】，别等了",
+   "reason": "manual review"
+  },
+  {
+   "uid": "direct-19",
+   "template": "【甲】，快行动",
+   "reason": "manual review"
+  },
+  {
+   "uid": "direct-20",
+   "template": "【甲】，别停",
+   "reason": "manual review"
+  },
+  {
+   "uid": "revision-10",
+   "template": "嗯……【乙】吧……不行，还是【甲】合适。",
+   "reason": "manual review"
+  },
+  {
+   "uid": "revision-13",
+   "template": "【乙】……算了，还是【甲】，你点【甲】。",
+   "reason": "manual review"
+  },
+  {
+   "uid": "revision-17",
+   "template": "刚才手滑说成【乙】了，正确的是【甲】。",
+   "reason": "manual review"
+  },
+  {
+   "uid": "deny-9",
+   "template": "【甲】不能点，你换个别的试试。",
+   "reason": "manual review"
+  },
+  {
+   "uid": "question-15",
+   "template": "【甲】这个选项能不能关掉？",
+   "reason": "manual review"
+  }
+ ],
+ "utterances": [
+  {
+   "id": 0,
+   "file": "data/independent/00000.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "帮我点一下新建这个按钮",
+   "target": "New",
+   "group": "informal",
+   "split": "independent",
+   "uid": "informal-1"
+  },
+  {
+   "id": 1,
+   "file": "data/independent/00001.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "帮我点一下地址栏这个按钮",
+   "target": "address bar",
+   "group": "informal",
+   "split": "independent",
+   "uid": "informal-1"
+  },
+  {
+   "id": 2,
+   "file": "data/independent/00002.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "帮我点一下选项这个按钮",
+   "target": "Options",
+   "group": "informal",
+   "split": "independent",
+   "uid": "informal-1"
+  },
+  {
+   "id": 3,
+   "file": "data/independent/00003.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "帮我点一下允许这个按钮",
+   "target": "Allow",
+   "group": "informal",
+   "split": "independent",
+   "uid": "informal-1"
+  },
+  {
+   "id": 4,
+   "file": "data/independent/00004.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "按一下屏幕上那个宽度",
+   "target": "Width",
+   "group": "informal",
+   "split": "independent",
+   "uid": "informal-2"
+  },
+  {
+   "id": 5,
+   "file": "data/independent/00005.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "按一下屏幕上那个下面",
+   "target": "Down",
+   "group": "informal",
+   "split": "independent",
+   "uid": "informal-2"
+  },
+  {
+   "id": 6,
+   "file": "data/independent/00006.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "按一下屏幕上那个高度",
+   "target": "Height",
+   "group": "informal",
+   "split": "independent",
+   "uid": "informal-2"
+  },
+  {
+   "id": 7,
+   "file": "data/independent/00007.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "按一下屏幕上那个下一个",
+   "target": "Next",
+   "group": "informal",
+   "split": "independent",
+   "uid": "informal-2"
+  },
+  {
+   "id": 8,
+   "file": "data/independent/00008.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "麻烦你点击跳过按钮",
+   "target": "Skip",
+   "group": "informal",
+   "split": "independent",
+   "uid": "informal-3"
+  },
+  {
+   "id": 9,
+   "file": "data/independent/00009.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "麻烦你点击计数按钮",
+   "target": "Count",
+   "group": "informal",
+   "split": "independent",
+   "uid": "informal-3"
+  },
+  {
+   "id": 10,
+   "file": "data/independent/00010.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "麻烦你点击收藏按钮",
+   "target": "Favorites",
+   "group": "informal",
+   "split": "independent",
+   "uid": "informal-3"
+  },
+  {
+   "id": 11,
+   "file": "data/independent/00011.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "麻烦你点击下一页按钮",
+   "target": "Next page",
+   "group": "informal",
+   "split": "independent",
+   "uid": "informal-3"
+  },
+  {
+   "id": 12,
+   "file": "data/independent/00012.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "现在单击颜色",
+   "target": "Color",
+   "group": "informal",
+   "split": "independent",
+   "uid": "informal-4"
+  },
+  {
+   "id": 13,
+   "file": "data/independent/00013.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "现在单击视频",
+   "target": "Video",
+   "group": "informal",
+   "split": "independent",
+   "uid": "informal-4"
+  },
+  {
+   "id": 14,
+   "file": "data/independent/00014.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "现在单击重新打开",
+   "target": "Reopen",
+   "group": "informal",
+   "split": "independent",
+   "uid": "informal-4"
+  },
+  {
+   "id": 15,
+   "file": "data/independent/00015.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "现在单击搜索框",
+   "target": "search box",
+   "group": "informal",
+   "split": "independent",
+   "uid": "informal-4"
+  },
+  {
+   "id": 16,
+   "file": "data/independent/00016.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "把粘贴点一下",
+   "target": "Paste",
+   "group": "informal",
+   "split": "independent",
+   "uid": "informal-5"
+  },
+  {
+   "id": 17,
+   "file": "data/independent/00017.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "把搜索点一下",
+   "target": "Search",
+   "group": "informal",
+   "split": "independent",
+   "uid": "informal-5"
+  },
+  {
+   "id": 18,
+   "file": "data/independent/00018.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "把上一页点一下",
+   "target": "Previous page",
+   "group": "informal",
+   "split": "independent",
+   "uid": "informal-5"
+  },
+  {
+   "id": 19,
+   "file": "data/independent/00019.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "把前进点一下",
+   "target": "Forward",
+   "group": "informal",
+   "split": "independent",
+   "uid": "informal-5"
+  },
+  {
+   "id": 20,
+   "file": "data/independent/00020.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "点那个叫退出的按钮",
+   "target": "Exit",
+   "group": "informal",
+   "split": "independent",
+   "uid": "informal-6"
+  },
+  {
+   "id": 21,
+   "file": "data/independent/00021.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "点那个叫稍后的按钮",
+   "target": "Later",
+   "group": "informal",
+   "split": "independent",
+   "uid": "informal-6"
+  },
+  {
+   "id": 22,
+   "file": "data/independent/00022.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "点那个叫颜色的按钮",
+   "target": "Color",
+   "group": "informal",
+   "split": "independent",
+   "uid": "informal-6"
+  },
+  {
+   "id": 23,
+   "file": "data/independent/00023.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "点那个叫更多选项的按钮",
+   "target": "More Options",
+   "group": "informal",
+   "split": "independent",
+   "uid": "informal-6"
+  },
+  {
+   "id": 24,
+   "file": "data/independent/00024.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "帮我操作一下编辑",
+   "target": "Edit",
+   "group": "informal",
+   "split": "independent",
+   "uid": "informal-7"
+  },
+  {
+   "id": 25,
+   "file": "data/independent/00025.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "帮我操作一下对齐",
+   "target": "Align",
+   "group": "informal",
+   "split": "independent",
+   "uid": "informal-7"
+  },
+  {
+   "id": 26,
+   "file": "data/independent/00026.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "帮我操作一下工具",
+   "target": "Tools",
+   "group": "informal",
+   "split": "independent",
+   "uid": "informal-7"
+  },
+  {
+   "id": 27,
+   "file": "data/independent/00027.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "帮我操作一下重新打开",
+   "target": "Reopen",
+   "group": "informal",
+   "split": "independent",
+   "uid": "informal-7"
+  },
+  {
+   "id": 28,
+   "file": "data/independent/00028.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "看到清除了吗？点它",
+   "target": "Clear",
+   "group": "informal",
+   "split": "independent",
+   "uid": "informal-8"
+  },
+  {
+   "id": 29,
+   "file": "data/independent/00029.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "看到编辑了吗？点它",
+   "target": "Edit",
+   "group": "informal",
+   "split": "independent",
+   "uid": "informal-8"
+  },
+  {
+   "id": 30,
+   "file": "data/independent/00030.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "看到全字匹配了吗？点它",
+   "target": "Match whole word only",
+   "group": "informal",
+   "split": "independent",
+   "uid": "informal-8"
+  },
+  {
+   "id": 31,
+   "file": "data/independent/00031.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "看到绿色了吗？点它",
+   "target": "Green",
+   "group": "informal",
+   "split": "independent",
+   "uid": "informal-8"
+  },
+  {
+   "id": 32,
+   "file": "data/independent/00032.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "点一下查找就行",
+   "target": "Find",
+   "group": "informal",
+   "split": "independent",
+   "uid": "informal-9"
+  },
+  {
+   "id": 33,
+   "file": "data/independent/00033.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "点一下选择就行",
+   "target": "Select",
+   "group": "informal",
+   "split": "independent",
+   "uid": "informal-9"
+  },
+  {
+   "id": 34,
+   "file": "data/independent/00034.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "点一下文件夹就行",
+   "target": "Folder",
+   "group": "informal",
+   "split": "independent",
+   "uid": "informal-9"
+  },
+  {
+   "id": 35,
+   "file": "data/independent/00035.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "点一下新建窗口就行",
+   "target": "New Window",
+   "group": "informal",
+   "split": "independent",
+   "uid": "informal-9"
+  },
+  {
+   "id": 36,
+   "file": "data/independent/00036.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "去按剪切那个键",
+   "target": "Cut",
+   "group": "informal",
+   "split": "independent",
+   "uid": "informal-10"
+  },
+  {
+   "id": 37,
+   "file": "data/independent/00037.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "去按旋转那个键",
+   "target": "Rotate",
+   "group": "informal",
+   "split": "independent",
+   "uid": "informal-10"
+  },
+  {
+   "id": 38,
+   "file": "data/independent/00038.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "去按开始那个键",
+   "target": "Start",
+   "group": "informal",
+   "split": "independent",
+   "uid": "informal-10"
+  },
+  {
+   "id": 39,
+   "file": "data/independent/00039.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "去按重新加载那个键",
+   "target": "Reload",
+   "group": "informal",
+   "split": "independent",
+   "uid": "informal-10"
+  },
+  {
+   "id": 40,
+   "file": "data/independent/00040.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "设置按钮在哪儿？帮我点下",
+   "target": "Settings",
+   "group": "informal",
+   "split": "independent",
+   "uid": "informal-11"
+  },
+  {
+   "id": 41,
+   "file": "data/independent/00041.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "编辑按钮在哪儿？帮我点下",
+   "target": "Edit",
+   "group": "informal",
+   "split": "independent",
+   "uid": "informal-11"
+  },
+  {
+   "id": 42,
+   "file": "data/independent/00042.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "橡皮按钮在哪儿？帮我点下",
+   "target": "Eraser",
+   "group": "informal",
+   "split": "independent",
+   "uid": "informal-11"
+  },
+  {
+   "id": 43,
+   "file": "data/independent/00043.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "全屏按钮在哪儿？帮我点下",
+   "target": "Full Screen",
+   "group": "informal",
+   "split": "independent",
+   "uid": "informal-11"
+  },
+  {
+   "id": 44,
+   "file": "data/independent/00044.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "麻烦单击查看",
+   "target": "View",
+   "group": "informal",
+   "split": "independent",
+   "uid": "informal-13"
+  },
+  {
+   "id": 45,
+   "file": "data/independent/00045.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "麻烦单击查找框",
+   "target": "Find what",
+   "group": "informal",
+   "split": "independent",
+   "uid": "informal-13"
+  },
+  {
+   "id": 46,
+   "file": "data/independent/00046.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "麻烦单击后退",
+   "target": "Back",
+   "group": "informal",
+   "split": "independent",
+   "uid": "informal-13"
+  },
+  {
+   "id": 47,
+   "file": "data/independent/00047.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "麻烦单击另存为",
+   "target": "Save As",
+   "group": "informal",
+   "split": "independent",
+   "uid": "informal-13"
+  },
+  {
+   "id": 48,
+   "file": "data/independent/00048.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "对着查找框点一下鼠标",
+   "target": "Find what",
+   "group": "informal",
+   "split": "independent",
+   "uid": "informal-14"
+  },
+  {
+   "id": 49,
+   "file": "data/independent/00049.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "对着音量点一下鼠标",
+   "target": "Volume",
+   "group": "informal",
+   "split": "independent",
+   "uid": "informal-14"
+  },
+  {
+   "id": 50,
+   "file": "data/independent/00050.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "对着正则表达式点一下鼠标",
+   "target": "Regular expression",
+   "group": "informal",
+   "split": "independent",
+   "uid": "informal-14"
+  },
+  {
+   "id": 51,
+   "file": "data/independent/00051.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "对着接受点一下鼠标",
+   "target": "Accept",
+   "group": "informal",
+   "split": "independent",
+   "uid": "informal-14"
+  },
+  {
+   "id": 52,
+   "file": "data/independent/00052.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "把光标移到搜索框上然后点它",
+   "target": "search box",
+   "group": "informal",
+   "split": "independent",
+   "uid": "informal-15"
+  },
+  {
+   "id": 53,
+   "file": "data/independent/00053.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "把光标移到查看上然后点它",
+   "target": "View",
+   "group": "informal",
+   "split": "independent",
+   "uid": "informal-15"
+  },
+  {
+   "id": 54,
+   "file": "data/independent/00054.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "把光标移到查找全部上然后点它",
+   "target": "Find All",
+   "group": "informal",
+   "split": "independent",
+   "uid": "informal-15"
+  },
+  {
+   "id": 55,
+   "file": "data/independent/00055.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "把光标移到工具上然后点它",
+   "target": "Tools",
+   "group": "informal",
+   "split": "independent",
+   "uid": "informal-15"
+  },
+  {
+   "id": 56,
+   "file": "data/independent/00056.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "先别动橡皮，只点字体颜色",
+   "target": "Font Color",
+   "group": "informal",
+   "split": "independent",
+   "uid": "informal-16"
+  },
+  {
+   "id": 57,
+   "file": "data/independent/00057.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "先别动确定，只点大小",
+   "target": "Size",
+   "group": "informal",
+   "split": "independent",
+   "uid": "informal-16"
+  },
+  {
+   "id": 58,
+   "file": "data/independent/00058.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "先别动表格，只点运行",
+   "target": "Run",
+   "group": "informal",
+   "split": "independent",
+   "uid": "informal-16"
+  },
+  {
+   "id": 59,
+   "file": "data/independent/00059.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "先别动设置，只点全屏",
+   "target": "Full Screen",
+   "group": "informal",
+   "split": "independent",
+   "uid": "informal-16"
+  },
+  {
+   "id": 60,
+   "file": "data/independent/00060.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "点更新，别点标记",
+   "target": "Update",
+   "group": "informal",
+   "split": "independent",
+   "uid": "informal-17"
+  },
+  {
+   "id": 61,
+   "file": "data/independent/00061.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "点另存为，别点字体颜色",
+   "target": "Save As",
+   "group": "informal",
+   "split": "independent",
+   "uid": "informal-17"
+  },
+  {
+   "id": 62,
+   "file": "data/independent/00062.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "点音频，别点字体颜色",
+   "target": "Audio",
+   "group": "informal",
+   "split": "independent",
+   "uid": "informal-17"
+  },
+  {
+   "id": 63,
+   "file": "data/independent/00063.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "点绿色，别点拒绝",
+   "target": "Green",
+   "group": "informal",
+   "split": "independent",
+   "uid": "informal-17"
+  },
+  {
+   "id": 64,
+   "file": "data/independent/00064.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "帮我点字体颜色，音量先不管",
+   "target": "Font Color",
+   "group": "informal",
+   "split": "independent",
+   "uid": "informal-18"
+  },
+  {
+   "id": 65,
+   "file": "data/independent/00065.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "帮我点开始，选择先不管",
+   "target": "Start",
+   "group": "informal",
+   "split": "independent",
+   "uid": "informal-18"
+  },
+  {
+   "id": 66,
+   "file": "data/independent/00066.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "帮我点循环查找，解压先不管",
+   "target": "Wrap around",
+   "group": "informal",
+   "split": "independent",
+   "uid": "informal-18"
+  },
+  {
+   "id": 67,
+   "file": "data/independent/00067.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "帮我点下一页，静音先不管",
+   "target": "Next page",
+   "group": "informal",
+   "split": "independent",
+   "uid": "informal-18"
+  },
+  {
+   "id": 68,
+   "file": "data/independent/00068.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "就点裁剪这个按钮，其他的别碰",
+   "target": "Crop",
+   "group": "informal",
+   "split": "independent",
+   "uid": "informal-19"
+  },
+  {
+   "id": 69,
+   "file": "data/independent/00069.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "就点表单这个按钮，其他的别碰",
+   "target": "Form",
+   "group": "informal",
+   "split": "independent",
+   "uid": "informal-19"
+  },
+  {
+   "id": 70,
+   "file": "data/independent/00070.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "就点居中这个按钮，其他的别碰",
+   "target": "Center",
+   "group": "informal",
+   "split": "independent",
+   "uid": "informal-19"
+  },
+  {
+   "id": 71,
+   "file": "data/independent/00071.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "就点字体颜色这个按钮，其他的别碰",
+   "target": "Font Color",
+   "group": "informal",
+   "split": "independent",
+   "uid": "informal-19"
+  },
+  {
+   "id": 72,
+   "file": "data/independent/00072.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "现在点暂停，等下再弄循环查找",
+   "target": "Pause",
+   "group": "informal",
+   "split": "independent",
+   "uid": "informal-20"
+  },
+  {
+   "id": 73,
+   "file": "data/independent/00073.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "现在点打开方式，等下再弄居中",
+   "target": "Open With",
+   "group": "informal",
+   "split": "independent",
+   "uid": "informal-20"
+  },
+  {
+   "id": 74,
+   "file": "data/independent/00074.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "现在点加粗，等下再弄重来",
+   "target": "Bold",
+   "group": "informal",
+   "split": "independent",
+   "uid": "informal-20"
+  },
+  {
+   "id": 75,
+   "file": "data/independent/00075.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "现在点字体，等下再弄跳过",
+   "target": "Font",
+   "group": "informal",
+   "split": "independent",
+   "uid": "informal-20"
+  },
+  {
+   "id": 76,
+   "file": "data/independent/00076.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "麻烦帮我按对齐",
+   "target": "Align",
+   "group": "polite",
+   "split": "independent",
+   "uid": "polite-1"
+  },
+  {
+   "id": 77,
+   "file": "data/independent/00077.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "麻烦帮我按继续",
+   "target": "Resume",
+   "group": "polite",
+   "split": "independent",
+   "uid": "polite-1"
+  },
+  {
+   "id": 78,
+   "file": "data/independent/00078.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "麻烦帮我按刷新",
+   "target": "Refresh",
+   "group": "polite",
+   "split": "independent",
+   "uid": "polite-1"
+  },
+  {
+   "id": 79,
+   "file": "data/independent/00079.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "麻烦帮我按裁剪",
+   "target": "Crop",
+   "group": "polite",
+   "split": "independent",
+   "uid": "polite-1"
+  },
+  {
+   "id": 80,
+   "file": "data/independent/00080.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "现在立刻把裁剪给我按下",
+   "target": "Crop",
+   "group": "polite",
+   "split": "independent",
+   "uid": "polite-2"
+  },
+  {
+   "id": 81,
+   "file": "data/independent/00081.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "现在立刻把刷新给我按下",
+   "target": "Refresh",
+   "group": "polite",
+   "split": "independent",
+   "uid": "polite-2"
+  },
+  {
+   "id": 82,
+   "file": "data/independent/00082.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "现在立刻把打开给我按下",
+   "target": "Open",
+   "group": "polite",
+   "split": "independent",
+   "uid": "polite-2"
+  },
+  {
+   "id": 83,
+   "file": "data/independent/00083.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "现在立刻把工具给我按下",
+   "target": "Tools",
+   "group": "polite",
+   "split": "independent",
+   "uid": "polite-2"
+  },
+  {
+   "id": 84,
+   "file": "data/independent/00084.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "能不能帮个忙，按一下关闭？",
+   "target": "Close",
+   "group": "polite",
+   "split": "independent",
+   "uid": "polite-3"
+  },
+  {
+   "id": 85,
+   "file": "data/independent/00085.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "能不能帮个忙，按一下接受？",
+   "target": "Accept",
+   "group": "polite",
+   "split": "independent",
+   "uid": "polite-3"
+  },
+  {
+   "id": 86,
+   "file": "data/independent/00086.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "能不能帮个忙，按一下大小？",
+   "target": "Size",
+   "group": "polite",
+   "split": "independent",
+   "uid": "polite-3"
+  },
+  {
+   "id": 87,
+   "file": "data/independent/00087.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "能不能帮个忙，按一下播放？",
+   "target": "Play",
+   "group": "polite",
+   "split": "independent",
+   "uid": "polite-3"
+  },
+  {
+   "id": 88,
+   "file": "data/independent/00088.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "我需要你现在就操作布局",
+   "target": "Layout",
+   "group": "polite",
+   "split": "independent",
+   "uid": "polite-4"
+  },
+  {
+   "id": 89,
+   "file": "data/independent/00089.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "我需要你现在就操作替换全部",
+   "target": "Replace All",
+   "group": "polite",
+   "split": "independent",
+   "uid": "polite-4"
+  },
+  {
+   "id": 90,
+   "file": "data/independent/00090.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "我需要你现在就操作下划线",
+   "target": "Underline",
+   "group": "polite",
+   "split": "independent",
+   "uid": "polite-4"
+  },
+  {
+   "id": 91,
+   "file": "data/independent/00091.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "我需要你现在就操作收藏",
+   "target": "Favorites",
+   "group": "polite",
+   "split": "independent",
+   "uid": "polite-4"
+  },
+  {
+   "id": 92,
+   "file": "data/independent/00092.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "快，帮我把对齐按下去",
+   "target": "Align",
+   "group": "polite",
+   "split": "independent",
+   "uid": "polite-5"
+  },
+  {
+   "id": 93,
+   "file": "data/independent/00093.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "快，帮我把编辑按下去",
+   "target": "Edit",
+   "group": "polite",
+   "split": "independent",
+   "uid": "polite-5"
+  },
+  {
+   "id": 94,
+   "file": "data/independent/00094.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "快，帮我把下一个按下去",
+   "target": "Next",
+   "group": "polite",
+   "split": "independent",
+   "uid": "polite-5"
+  },
+  {
+   "id": 95,
+   "file": "data/independent/00095.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "快，帮我把打开方式按下去",
+   "target": "Open With",
+   "group": "polite",
+   "split": "independent",
+   "uid": "polite-5"
+  },
+  {
+   "id": 96,
+   "file": "data/independent/00096.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "请帮我触发应用这个功能",
+   "target": "Apply",
+   "group": "polite",
+   "split": "independent",
+   "uid": "polite-6"
+  },
+  {
+   "id": 97,
+   "file": "data/independent/00097.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "请帮我触发上一个这个功能",
+   "target": "Previous",
+   "group": "polite",
+   "split": "independent",
+   "uid": "polite-6"
+  },
+  {
+   "id": 98,
+   "file": "data/independent/00098.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "请帮我触发粘贴这个功能",
+   "target": "Paste",
+   "group": "polite",
+   "split": "independent",
+   "uid": "polite-6"
+  },
+  {
+   "id": 99,
+   "file": "data/independent/00099.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "请帮我触发接受这个功能",
+   "target": "Accept",
+   "group": "polite",
+   "split": "independent",
+   "uid": "polite-6"
+  },
+  {
+   "id": 100,
+   "file": "data/independent/00100.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "我想让你现在就按查找",
+   "target": "Find",
+   "group": "polite",
+   "split": "independent",
+   "uid": "polite-7"
+  },
+  {
+   "id": 101,
+   "file": "data/independent/00101.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "我想让你现在就按确定",
+   "target": "OK",
+   "group": "polite",
+   "split": "independent",
+   "uid": "polite-7"
+  },
+  {
+   "id": 102,
+   "file": "data/independent/00102.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "我想让你现在就按重来",
+   "target": "Restart",
+   "group": "polite",
+   "split": "independent",
+   "uid": "polite-7"
+  },
+  {
+   "id": 103,
+   "file": "data/independent/00103.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "我想让你现在就按查找上一个",
+   "target": "Find Previous",
+   "group": "polite",
+   "split": "independent",
+   "uid": "polite-7"
+  },
+  {
+   "id": 104,
+   "file": "data/independent/00104.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "帮个忙，点一下画笔好吗？",
+   "target": "Brush",
+   "group": "polite",
+   "split": "independent",
+   "uid": "polite-8"
+  },
+  {
+   "id": 105,
+   "file": "data/independent/00105.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "帮个忙，点一下形状好吗？",
+   "target": "Shapes",
+   "group": "polite",
+   "split": "independent",
+   "uid": "polite-8"
+  },
+  {
+   "id": 106,
+   "file": "data/independent/00106.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "帮个忙，点一下历史好吗？",
+   "target": "History",
+   "group": "polite",
+   "split": "independent",
+   "uid": "polite-8"
+  },
+  {
+   "id": 107,
+   "file": "data/independent/00107.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "帮个忙，点一下边框好吗？",
+   "target": "Border",
+   "group": "polite",
+   "split": "independent",
+   "uid": "polite-8"
+  },
+  {
+   "id": 108,
+   "file": "data/independent/00108.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "替我按下历史，谢谢",
+   "target": "History",
+   "group": "polite",
+   "split": "independent",
+   "uid": "polite-10"
+  },
+  {
+   "id": 109,
+   "file": "data/independent/00109.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "替我按下打开文件，谢谢",
+   "target": "Open File",
+   "group": "polite",
+   "split": "independent",
+   "uid": "polite-10"
+  },
+  {
+   "id": 110,
+   "file": "data/independent/00110.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "替我按下更新，谢谢",
+   "target": "Update",
+   "group": "polite",
+   "split": "independent",
+   "uid": "polite-10"
+  },
+  {
+   "id": 111,
+   "file": "data/independent/00111.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "替我按下拒绝，谢谢",
+   "target": "Deny",
+   "group": "polite",
+   "split": "independent",
+   "uid": "polite-10"
+  },
+  {
+   "id": 112,
+   "file": "data/independent/00112.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "现在就去按新建标签页",
+   "target": "New Tab",
+   "group": "polite",
+   "split": "independent",
+   "uid": "polite-11"
+  },
+  {
+   "id": 113,
+   "file": "data/independent/00113.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "现在就去按缩小",
+   "target": "Zoom Out",
+   "group": "polite",
+   "split": "independent",
+   "uid": "polite-11"
+  },
+  {
+   "id": 114,
+   "file": "data/independent/00114.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "现在就去按关闭",
+   "target": "Close",
+   "group": "polite",
+   "split": "independent",
+   "uid": "polite-11"
+  },
+  {
+   "id": 115,
+   "file": "data/independent/00115.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "现在就去按文档",
+   "target": "Document",
+   "group": "polite",
+   "split": "independent",
+   "uid": "polite-11"
+  },
+  {
+   "id": 116,
+   "file": "data/independent/00116.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "我要你帮我操作重置",
+   "target": "Reset",
+   "group": "polite",
+   "split": "independent",
+   "uid": "polite-12"
+  },
+  {
+   "id": 117,
+   "file": "data/independent/00117.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "我要你帮我操作还原",
+   "target": "Restore",
+   "group": "polite",
+   "split": "independent",
+   "uid": "polite-12"
+  },
+  {
+   "id": 118,
+   "file": "data/independent/00118.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "我要你帮我操作透明度",
+   "target": "Transparency",
+   "group": "polite",
+   "split": "independent",
+   "uid": "polite-12"
+  },
+  {
+   "id": 119,
+   "file": "data/independent/00119.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "我要你帮我操作书签",
+   "target": "Bookmarks",
+   "group": "polite",
+   "split": "independent",
+   "uid": "polite-12"
+  },
+  {
+   "id": 120,
+   "file": "data/independent/00120.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "能不能现在就帮我按斜体？",
+   "target": "Italic",
+   "group": "polite",
+   "split": "independent",
+   "uid": "polite-13"
+  },
+  {
+   "id": 121,
+   "file": "data/independent/00121.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "能不能现在就帮我按输入框？",
+   "target": "input field",
+   "group": "polite",
+   "split": "independent",
+   "uid": "polite-13"
+  },
+  {
+   "id": 122,
+   "file": "data/independent/00122.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "能不能现在就帮我按新建文件夹？",
+   "target": "New Folder",
+   "group": "polite",
+   "split": "independent",
+   "uid": "polite-13"
+  },
+  {
+   "id": 123,
+   "file": "data/independent/00123.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "能不能现在就帮我按画布？",
+   "target": "Canvas",
+   "group": "polite",
+   "split": "independent",
+   "uid": "polite-13"
+  },
+  {
+   "id": 124,
+   "file": "data/independent/00124.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "把插入按一下，快点",
+   "target": "Insert",
+   "group": "polite",
+   "split": "independent",
+   "uid": "polite-14"
+  },
+  {
+   "id": 125,
+   "file": "data/independent/00125.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "把绿色按一下，快点",
+   "target": "Green",
+   "group": "polite",
+   "split": "independent",
+   "uid": "polite-14"
+  },
+  {
+   "id": 126,
+   "file": "data/independent/00126.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "把工具栏按一下，快点",
+   "target": "Toolbar",
+   "group": "polite",
+   "split": "independent",
+   "uid": "polite-14"
+  },
+  {
+   "id": 127,
+   "file": "data/independent/00127.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "把重试按一下，快点",
+   "target": "Retry",
+   "group": "polite",
+   "split": "independent",
+   "uid": "polite-14"
+  },
+  {
+   "id": 128,
+   "file": "data/independent/00128.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "劳驾，帮我按查找",
+   "target": "Find",
+   "group": "polite",
+   "split": "independent",
+   "uid": "polite-15"
+  },
+  {
+   "id": 129,
+   "file": "data/independent/00129.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "劳驾，帮我按另存为",
+   "target": "Save As",
+   "group": "polite",
+   "split": "independent",
+   "uid": "polite-15"
+  },
+  {
+   "id": 130,
+   "file": "data/independent/00130.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "劳驾，帮我按上面",
+   "target": "Up",
+   "group": "polite",
+   "split": "independent",
+   "uid": "polite-15"
+  },
+  {
+   "id": 131,
+   "file": "data/independent/00131.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "劳驾，帮我按解压",
+   "target": "Extract",
+   "group": "polite",
+   "split": "independent",
+   "uid": "polite-15"
+  },
+  {
+   "id": 132,
+   "file": "data/independent/00132.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "帮我确认一下，按下忽略",
+   "target": "Ignore",
+   "group": "polite",
+   "split": "independent",
+   "uid": "polite-16"
+  },
+  {
+   "id": 133,
+   "file": "data/independent/00133.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "帮我确认一下，按下透明度",
+   "target": "Transparency",
+   "group": "polite",
+   "split": "independent",
+   "uid": "polite-16"
+  },
+  {
+   "id": 134,
+   "file": "data/independent/00134.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "帮我确认一下，按下下一页",
+   "target": "Next page",
+   "group": "polite",
+   "split": "independent",
+   "uid": "polite-16"
+  },
+  {
+   "id": 135,
+   "file": "data/independent/00135.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "帮我确认一下，按下替换",
+   "target": "Replace",
+   "group": "polite",
+   "split": "independent",
+   "uid": "polite-16"
+  },
+  {
+   "id": 136,
+   "file": "data/independent/00136.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "现在就执行取消的操作",
+   "target": "Cancel",
+   "group": "polite",
+   "split": "independent",
+   "uid": "polite-17"
+  },
+  {
+   "id": 137,
+   "file": "data/independent/00137.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "现在就执行撤销的操作",
+   "target": "Undo",
+   "group": "polite",
+   "split": "independent",
+   "uid": "polite-17"
+  },
+  {
+   "id": 138,
+   "file": "data/independent/00138.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "现在就执行重来的操作",
+   "target": "Restart",
+   "group": "polite",
+   "split": "independent",
+   "uid": "polite-17"
+  },
+  {
+   "id": 139,
+   "file": "data/independent/00139.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "现在就执行后退的操作",
+   "target": "Back",
+   "group": "polite",
+   "split": "independent",
+   "uid": "polite-17"
+  },
+  {
+   "id": 140,
+   "file": "data/independent/00140.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "请立刻按下绿色按钮",
+   "target": "Green",
+   "group": "polite",
+   "split": "independent",
+   "uid": "polite-18"
+  },
+  {
+   "id": 141,
+   "file": "data/independent/00141.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "请立刻按下宽度按钮",
+   "target": "Width",
+   "group": "polite",
+   "split": "independent",
+   "uid": "polite-18"
+  },
+  {
+   "id": 142,
+   "file": "data/independent/00142.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "请立刻按下忽略按钮",
+   "target": "Ignore",
+   "group": "polite",
+   "split": "independent",
+   "uid": "polite-18"
+  },
+  {
+   "id": 143,
+   "file": "data/independent/00143.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "请立刻按下暂停按钮",
+   "target": "Pause",
+   "group": "polite",
+   "split": "independent",
+   "uid": "polite-18"
+  },
+  {
+   "id": 144,
+   "file": "data/independent/00144.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "帮我点继续，行吗？",
+   "target": "Resume",
+   "group": "polite",
+   "split": "independent",
+   "uid": "polite-19"
+  },
+  {
+   "id": 145,
+   "file": "data/independent/00145.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "帮我点文档，行吗？",
+   "target": "Document",
+   "group": "polite",
+   "split": "independent",
+   "uid": "polite-19"
+  },
+  {
+   "id": 146,
+   "file": "data/independent/00146.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "帮我点更多选项，行吗？",
+   "target": "More Options",
+   "group": "polite",
+   "split": "independent",
+   "uid": "polite-19"
+  },
+  {
+   "id": 147,
+   "file": "data/independent/00147.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "帮我点高度，行吗？",
+   "target": "Height",
+   "group": "polite",
+   "split": "independent",
+   "uid": "polite-19"
+  },
+  {
+   "id": 148,
+   "file": "data/independent/00148.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "我要按画布，你来帮我",
+   "target": "Canvas",
+   "group": "polite",
+   "split": "independent",
+   "uid": "polite-20"
+  },
+  {
+   "id": 149,
+   "file": "data/independent/00149.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "我要按确定，你来帮我",
+   "target": "OK",
+   "group": "polite",
+   "split": "independent",
+   "uid": "polite-20"
+  },
+  {
+   "id": 150,
+   "file": "data/independent/00150.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "我要按查找上一个，你来帮我",
+   "target": "Find Previous",
+   "group": "polite",
+   "split": "independent",
+   "uid": "polite-20"
+  },
+  {
+   "id": 151,
+   "file": "data/independent/00151.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "我要按播放，你来帮我",
+   "target": "Play",
+   "group": "polite",
+   "split": "independent",
+   "uid": "polite-20"
+  },
+  {
+   "id": 152,
+   "file": "data/independent/00152.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "快点蓝色一下",
+   "target": "Blue",
+   "group": "direct",
+   "split": "independent",
+   "uid": "direct-1"
+  },
+  {
+   "id": 153,
+   "file": "data/independent/00153.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "快点继续一下",
+   "target": "Resume",
+   "group": "direct",
+   "split": "independent",
+   "uid": "direct-1"
+  },
+  {
+   "id": 154,
+   "file": "data/independent/00154.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "快点主页一下",
+   "target": "Home",
+   "group": "direct",
+   "split": "independent",
+   "uid": "direct-1"
+  },
+  {
+   "id": 155,
+   "file": "data/independent/00155.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "快点查找下一个一下",
+   "target": "Find Next",
+   "group": "direct",
+   "split": "independent",
+   "uid": "direct-1"
+  },
+  {
+   "id": 156,
+   "file": "data/independent/00156.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "拒绝，快点按",
+   "target": "Deny",
+   "group": "direct",
+   "split": "independent",
+   "uid": "direct-7"
+  },
+  {
+   "id": 157,
+   "file": "data/independent/00157.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "大小，快点按",
+   "target": "Size",
+   "group": "direct",
+   "split": "independent",
+   "uid": "direct-7"
+  },
+  {
+   "id": 158,
+   "file": "data/independent/00158.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "全选，快点按",
+   "target": "Select All",
+   "group": "direct",
+   "split": "independent",
+   "uid": "direct-7"
+  },
+  {
+   "id": 159,
+   "file": "data/independent/00159.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "关于，快点按",
+   "target": "About",
+   "group": "direct",
+   "split": "independent",
+   "uid": "direct-7"
+  },
+  {
+   "id": 160,
+   "file": "data/independent/00160.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "等等，先点放大……不对不对，还是点全字匹配吧",
+   "target": "Match whole word only",
+   "group": "revision",
+   "split": "independent",
+   "uid": "revision-1"
+  },
+  {
+   "id": 161,
+   "file": "data/independent/00161.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "等等，先点清除……不对不对，还是点放大吧",
+   "target": "Zoom In",
+   "group": "revision",
+   "split": "independent",
+   "uid": "revision-1"
+  },
+  {
+   "id": 162,
+   "file": "data/independent/00162.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "等等，先点文档……不对不对，还是点打开文件吧",
+   "target": "Open File",
+   "group": "revision",
+   "split": "independent",
+   "uid": "revision-1"
+  },
+  {
+   "id": 163,
+   "file": "data/independent/00163.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "等等，先点接受……不对不对，还是点形状吧",
+   "target": "Shapes",
+   "group": "revision",
+   "split": "independent",
+   "uid": "revision-1"
+  },
+  {
+   "id": 164,
+   "file": "data/independent/00164.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "我刚才说要按下载的，其实搞错了，麻烦改成删除",
+   "target": "Delete",
+   "group": "revision",
+   "split": "independent",
+   "uid": "revision-2"
+  },
+  {
+   "id": 165,
+   "file": "data/independent/00165.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "我刚才说要按主页的，其实搞错了，麻烦改成还原",
+   "target": "Restore",
+   "group": "revision",
+   "split": "independent",
+   "uid": "revision-2"
+  },
+  {
+   "id": 166,
+   "file": "data/independent/00166.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "我刚才说要按打印的，其实搞错了，麻烦改成上一个",
+   "target": "Previous",
+   "group": "revision",
+   "split": "independent",
+   "uid": "revision-2"
+  },
+  {
+   "id": 167,
+   "file": "data/independent/00167.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "我刚才说要按普通的，其实搞错了，麻烦改成继续",
+   "target": "Resume",
+   "group": "revision",
+   "split": "independent",
+   "uid": "revision-2"
+  },
+  {
+   "id": 168,
+   "file": "data/independent/00168.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "嗯……新建？算了算了，我要按的是退出",
+   "target": "Exit",
+   "group": "revision",
+   "split": "independent",
+   "uid": "revision-3"
+  },
+  {
+   "id": 169,
+   "file": "data/independent/00169.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "嗯……剪切？算了算了，我要按的是画笔",
+   "target": "Brush",
+   "group": "revision",
+   "split": "independent",
+   "uid": "revision-3"
+  },
+  {
+   "id": 170,
+   "file": "data/independent/00170.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "嗯……运行？算了算了，我要按的是查看",
+   "target": "View",
+   "group": "revision",
+   "split": "independent",
+   "uid": "revision-3"
+  },
+  {
+   "id": 171,
+   "file": "data/independent/00171.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "嗯……继续？算了算了，我要按的是重来",
+   "target": "Restart",
+   "group": "revision",
+   "split": "independent",
+   "uid": "revision-3"
+  },
+  {
+   "id": 172,
+   "file": "data/independent/00172.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "别急，我重新说一遍，不按字体颜色了，点字体",
+   "target": "Font",
+   "group": "revision",
+   "split": "independent",
+   "uid": "revision-4"
+  },
+  {
+   "id": 173,
+   "file": "data/independent/00173.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "别急，我重新说一遍，不按音量了，点下一个",
+   "target": "Next",
+   "group": "revision",
+   "split": "independent",
+   "uid": "revision-4"
+  },
+  {
+   "id": 174,
+   "file": "data/independent/00174.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "别急，我重新说一遍，不按还原了，点标记",
+   "target": "Mark",
+   "group": "revision",
+   "split": "independent",
+   "uid": "revision-4"
+  },
+  {
+   "id": 175,
+   "file": "data/independent/00175.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "别急，我重新说一遍，不按字体颜色了，点居中",
+   "target": "Center",
+   "group": "revision",
+   "split": "independent",
+   "uid": "revision-4"
+  },
+  {
+   "id": 176,
+   "file": "data/independent/00176.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "刚才脑子一抽说了选项，现在改主意，按文件夹",
+   "target": "Folder",
+   "group": "revision",
+   "split": "independent",
+   "uid": "revision-5"
+  },
+  {
+   "id": 177,
+   "file": "data/independent/00177.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "刚才脑子一抽说了缩小，现在改主意，按重来",
+   "target": "Restart",
+   "group": "revision",
+   "split": "independent",
+   "uid": "revision-5"
+  },
+  {
+   "id": 178,
+   "file": "data/independent/00178.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "刚才脑子一抽说了形状，现在改主意，按高度",
+   "target": "Height",
+   "group": "revision",
+   "split": "independent",
+   "uid": "revision-5"
+  },
+  {
+   "id": 179,
+   "file": "data/independent/00179.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "刚才脑子一抽说了大小，现在改主意，按开始",
+   "target": "Start",
+   "group": "revision",
+   "split": "independent",
+   "uid": "revision-5"
+  },
+  {
+   "id": 180,
+   "file": "data/independent/00180.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "先按全字匹配……哎不对，应该是打开文件才对",
+   "target": "Open File",
+   "group": "revision",
+   "split": "independent",
+   "uid": "revision-6"
+  },
+  {
+   "id": 181,
+   "file": "data/independent/00181.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "先按新建窗口……哎不对，应该是前进才对",
+   "target": "Forward",
+   "group": "revision",
+   "split": "independent",
+   "uid": "revision-6"
+  },
+  {
+   "id": 182,
+   "file": "data/independent/00182.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "先按关于……哎不对，应该是解压才对",
+   "target": "Extract",
+   "group": "revision",
+   "split": "independent",
+   "uid": "revision-6"
+  },
+  {
+   "id": 183,
+   "file": "data/independent/00183.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "先按搜索……哎不对，应该是添加才对",
+   "target": "Add",
+   "group": "revision",
+   "split": "independent",
+   "uid": "revision-6"
+  },
+  {
+   "id": 184,
+   "file": "data/independent/00184.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "我说错了，不是文档，是高度，帮我点那个",
+   "target": "Height",
+   "group": "revision",
+   "split": "independent",
+   "uid": "revision-7"
+  },
+  {
+   "id": 185,
+   "file": "data/independent/00185.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "我说错了，不是刷新，是全部，帮我点那个",
+   "target": "All",
+   "group": "revision",
+   "split": "independent",
+   "uid": "revision-7"
+  },
+  {
+   "id": 186,
+   "file": "data/independent/00186.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "我说错了，不是斜体，是缩小，帮我点那个",
+   "target": "Zoom Out",
+   "group": "revision",
+   "split": "independent",
+   "uid": "revision-7"
+  },
+  {
+   "id": 187,
+   "file": "data/independent/00187.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "我说错了，不是后退，是重来，帮我点那个",
+   "target": "Restart",
+   "group": "revision",
+   "split": "independent",
+   "uid": "revision-7"
+  },
+  {
+   "id": 188,
+   "file": "data/independent/00188.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "停一下，下载先别按，我要的是更多选项",
+   "target": "More Options",
+   "group": "revision",
+   "split": "independent",
+   "uid": "revision-8"
+  },
+  {
+   "id": 189,
+   "file": "data/independent/00189.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "停一下，下载先别按，我要的是全字匹配",
+   "target": "Match whole word only",
+   "group": "revision",
+   "split": "independent",
+   "uid": "revision-8"
+  },
+  {
+   "id": 190,
+   "file": "data/independent/00190.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "停一下，工具先别按，我要的是打印",
+   "target": "Print",
+   "group": "revision",
+   "split": "independent",
+   "uid": "revision-8"
+  },
+  {
+   "id": 191,
+   "file": "data/independent/00191.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "停一下，表单先别按，我要的是新建标签页",
+   "target": "New Tab",
+   "group": "revision",
+   "split": "independent",
+   "uid": "revision-8"
+  },
+  {
+   "id": 192,
+   "file": "data/independent/00192.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "啊，说反了，加粗作废，请点查找",
+   "target": "Find",
+   "group": "revision",
+   "split": "independent",
+   "uid": "revision-9"
+  },
+  {
+   "id": 193,
+   "file": "data/independent/00193.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "啊，说反了，新建标签页作废，请点形状",
+   "target": "Shapes",
+   "group": "revision",
+   "split": "independent",
+   "uid": "revision-9"
+  },
+  {
+   "id": 194,
+   "file": "data/independent/00194.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "啊，说反了，窗口作废，请点另存为",
+   "target": "Save As",
+   "group": "revision",
+   "split": "independent",
+   "uid": "revision-9"
+  },
+  {
+   "id": 195,
+   "file": "data/independent/00195.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "啊，说反了，剪切作废，请点查看",
+   "target": "View",
+   "group": "revision",
+   "split": "independent",
+   "uid": "revision-9"
+  },
+  {
+   "id": 196,
+   "file": "data/independent/00196.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "刚才那句不算，表格取消，改成放弃更改",
+   "target": "Discard",
+   "group": "revision",
+   "split": "independent",
+   "uid": "revision-11"
+  },
+  {
+   "id": 197,
+   "file": "data/independent/00197.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "刚才那句不算，打开取消，改成查找上一个",
+   "target": "Find Previous",
+   "group": "revision",
+   "split": "independent",
+   "uid": "revision-11"
+  },
+  {
+   "id": 198,
+   "file": "data/independent/00198.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "刚才那句不算，查找取消，改成编辑",
+   "target": "Edit",
+   "group": "revision",
+   "split": "independent",
+   "uid": "revision-11"
+  },
+  {
+   "id": 199,
+   "file": "data/independent/00199.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "刚才那句不算，静音取消，改成播放",
+   "target": "Play",
+   "group": "revision",
+   "split": "independent",
+   "uid": "revision-11"
+  },
+  {
+   "id": 200,
+   "file": "data/independent/00200.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "我改主意了，不按大小，麻烦点布局",
+   "target": "Layout",
+   "group": "revision",
+   "split": "independent",
+   "uid": "revision-12"
+  },
+  {
+   "id": 201,
+   "file": "data/independent/00201.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "我改主意了，不按保存，麻烦点放弃更改",
+   "target": "Discard",
+   "group": "revision",
+   "split": "independent",
+   "uid": "revision-12"
+  },
+  {
+   "id": 202,
+   "file": "data/independent/00202.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "我改主意了，不按查找框，麻烦点关于",
+   "target": "About",
+   "group": "revision",
+   "split": "independent",
+   "uid": "revision-12"
+  },
+  {
+   "id": 203,
+   "file": "data/independent/00203.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "我改主意了，不按全部，麻烦点图片",
+   "target": "Image",
+   "group": "revision",
+   "split": "independent",
+   "uid": "revision-12"
+  },
+  {
+   "id": 204,
+   "file": "data/independent/00204.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "口误口误，不是静音，是下一个，重新来",
+   "target": "Next",
+   "group": "revision",
+   "split": "independent",
+   "uid": "revision-14"
+  },
+  {
+   "id": 205,
+   "file": "data/independent/00205.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "口误口误，不是替换，是允许，重新来",
+   "target": "Allow",
+   "group": "revision",
+   "split": "independent",
+   "uid": "revision-14"
+  },
+  {
+   "id": 206,
+   "file": "data/independent/00206.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "口误口误，不是放弃更改，是忽略，重新来",
+   "target": "Ignore",
+   "group": "revision",
+   "split": "independent",
+   "uid": "revision-14"
+  },
+  {
+   "id": 207,
+   "file": "data/independent/00207.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "口误口误，不是画布，是新建文件夹，重新来",
+   "target": "New Folder",
+   "group": "revision",
+   "split": "independent",
+   "uid": "revision-14"
+  },
+  {
+   "id": 208,
+   "file": "data/independent/00208.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "先当我没说运行，现在要点的是文件夹",
+   "target": "Folder",
+   "group": "revision",
+   "split": "independent",
+   "uid": "revision-15"
+  },
+  {
+   "id": 209,
+   "file": "data/independent/00209.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "先当我没说菜单，现在要点的是重新打开",
+   "target": "Reopen",
+   "group": "revision",
+   "split": "independent",
+   "uid": "revision-15"
+  },
+  {
+   "id": 210,
+   "file": "data/independent/00210.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "先当我没说拒绝，现在要点的是另存为",
+   "target": "Save As",
+   "group": "revision",
+   "split": "independent",
+   "uid": "revision-15"
+  },
+  {
+   "id": 211,
+   "file": "data/independent/00211.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "先当我没说打印，现在要点的是退出",
+   "target": "Exit",
+   "group": "revision",
+   "split": "independent",
+   "uid": "revision-15"
+  },
+  {
+   "id": 212,
+   "file": "data/independent/00212.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "新建不对，我要按对齐，帮我操作一下",
+   "target": "Align",
+   "group": "revision",
+   "split": "independent",
+   "uid": "revision-16"
+  },
+  {
+   "id": 213,
+   "file": "data/independent/00213.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "打开文件不对，我要按收藏，帮我操作一下",
+   "target": "Favorites",
+   "group": "revision",
+   "split": "independent",
+   "uid": "revision-16"
+  },
+  {
+   "id": 214,
+   "file": "data/independent/00214.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "查找不对，我要按菜单，帮我操作一下",
+   "target": "Menu",
+   "group": "revision",
+   "split": "independent",
+   "uid": "revision-16"
+  },
+  {
+   "id": 215,
+   "file": "data/independent/00215.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "文档不对，我要按结束，帮我操作一下",
+   "target": "End",
+   "group": "revision",
+   "split": "independent",
+   "uid": "revision-16"
+  },
+  {
+   "id": 216,
+   "file": "data/independent/00216.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "别按上一页，停停停，我要点主页",
+   "target": "Home",
+   "group": "revision",
+   "split": "independent",
+   "uid": "revision-18"
+  },
+  {
+   "id": 217,
+   "file": "data/independent/00217.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "别按剪切，停停停，我要点打开文件",
+   "target": "Open File",
+   "group": "revision",
+   "split": "independent",
+   "uid": "revision-18"
+  },
+  {
+   "id": 218,
+   "file": "data/independent/00218.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "别按上一个，停停停，我要点取消",
+   "target": "Cancel",
+   "group": "revision",
+   "split": "independent",
+   "uid": "revision-18"
+  },
+  {
+   "id": 219,
+   "file": "data/independent/00219.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "别按缩放，停停停，我要点继续",
+   "target": "Resume",
+   "group": "revision",
+   "split": "independent",
+   "uid": "revision-18"
+  },
+  {
+   "id": 220,
+   "file": "data/independent/00220.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "嗯，结束取消掉，换成还原，谢谢",
+   "target": "Restore",
+   "group": "revision",
+   "split": "independent",
+   "uid": "revision-19"
+  },
+  {
+   "id": 221,
+   "file": "data/independent/00221.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "嗯，忽略取消掉，换成同意，谢谢",
+   "target": "Agree",
+   "group": "revision",
+   "split": "independent",
+   "uid": "revision-19"
+  },
+  {
+   "id": 222,
+   "file": "data/independent/00222.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "嗯，设置取消掉，换成排序，谢谢",
+   "target": "Sort",
+   "group": "revision",
+   "split": "independent",
+   "uid": "revision-19"
+  },
+  {
+   "id": 223,
+   "file": "data/independent/00223.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "嗯，前进取消掉，换成允许，谢谢",
+   "target": "Allow",
+   "group": "revision",
+   "split": "independent",
+   "uid": "revision-19"
+  },
+  {
+   "id": 224,
+   "file": "data/independent/00224.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "我说错了，应该是下划线，不是对齐",
+   "target": "Underline",
+   "group": "revision",
+   "split": "independent",
+   "uid": "revision-20"
+  },
+  {
+   "id": 225,
+   "file": "data/independent/00225.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "我说错了，应该是文档，不是编辑",
+   "target": "Document",
+   "group": "revision",
+   "split": "independent",
+   "uid": "revision-20"
+  },
+  {
+   "id": 226,
+   "file": "data/independent/00226.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "我说错了，应该是菜单，不是重新加载",
+   "target": "Menu",
+   "group": "revision",
+   "split": "independent",
+   "uid": "revision-20"
+  },
+  {
+   "id": 227,
+   "file": "data/independent/00227.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "我说错了，应该是全选，不是撤销",
+   "target": "Select All",
+   "group": "revision",
+   "split": "independent",
+   "uid": "revision-20"
+  },
+  {
+   "id": 228,
+   "file": "data/independent/00228.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "先按缩放那个键，算了还是不弄了",
+   "target": "Stop",
+   "group": "abort",
+   "split": "independent",
+   "uid": "abort-1"
+  },
+  {
+   "id": 229,
+   "file": "data/independent/00229.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "先按重新打开那个键，算了还是不弄了",
+   "target": "Stop",
+   "group": "abort",
+   "split": "independent",
+   "uid": "abort-1"
+  },
+  {
+   "id": 230,
+   "file": "data/independent/00230.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "先按透明度那个键，算了还是不弄了",
+   "target": "Stop",
+   "group": "abort",
+   "split": "independent",
+   "uid": "abort-1"
+  },
+  {
+   "id": 231,
+   "file": "data/independent/00231.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "先按宽度那个键，算了还是不弄了",
+   "target": "Stop",
+   "group": "abort",
+   "split": "independent",
+   "uid": "abort-1"
+  },
+  {
+   "id": 232,
+   "file": "data/independent/00232.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "要按全部保存的按钮吗，别别别，不按了",
+   "target": "Stop",
+   "group": "abort",
+   "split": "independent",
+   "uid": "abort-2"
+  },
+  {
+   "id": 233,
+   "file": "data/independent/00233.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "要按斜体的按钮吗，别别别，不按了",
+   "target": "Stop",
+   "group": "abort",
+   "split": "independent",
+   "uid": "abort-2"
+  },
+  {
+   "id": 234,
+   "file": "data/independent/00234.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "要按大小的按钮吗，别别别，不按了",
+   "target": "Stop",
+   "group": "abort",
+   "split": "independent",
+   "uid": "abort-2"
+  },
+  {
+   "id": 235,
+   "file": "data/independent/00235.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "要按查找下一个的按钮吗，别别别，不按了",
+   "target": "Stop",
+   "group": "abort",
+   "split": "independent",
+   "uid": "abort-2"
+  },
+  {
+   "id": 236,
+   "file": "data/independent/00236.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "嗯……按下载吧，等等，还是算了",
+   "target": "Stop",
+   "group": "abort",
+   "split": "independent",
+   "uid": "abort-3"
+  },
+  {
+   "id": 237,
+   "file": "data/independent/00237.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "嗯……按全字匹配吧，等等，还是算了",
+   "target": "Stop",
+   "group": "abort",
+   "split": "independent",
+   "uid": "abort-3"
+  },
+  {
+   "id": 238,
+   "file": "data/independent/00238.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "嗯……按新建文件夹吧，等等，还是算了",
+   "target": "Stop",
+   "group": "abort",
+   "split": "independent",
+   "uid": "abort-3"
+  },
+  {
+   "id": 239,
+   "file": "data/independent/00239.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "嗯……按新建吧，等等，还是算了",
+   "target": "Stop",
+   "group": "abort",
+   "split": "independent",
+   "uid": "abort-3"
+  },
+  {
+   "id": 240,
+   "file": "data/independent/00240.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "我想按画布，不过还是别操作了",
+   "target": "Stop",
+   "group": "abort",
+   "split": "independent",
+   "uid": "abort-4"
+  },
+  {
+   "id": 241,
+   "file": "data/independent/00241.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "我想按大小，不过还是别操作了",
+   "target": "Stop",
+   "group": "abort",
+   "split": "independent",
+   "uid": "abort-4"
+  },
+  {
+   "id": 242,
+   "file": "data/independent/00242.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "我想按书签，不过还是别操作了",
+   "target": "Stop",
+   "group": "abort",
+   "split": "independent",
+   "uid": "abort-4"
+  },
+  {
+   "id": 243,
+   "file": "data/independent/00243.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "我想按新建，不过还是别操作了",
+   "target": "Stop",
+   "group": "abort",
+   "split": "independent",
+   "uid": "abort-4"
+  },
+  {
+   "id": 244,
+   "file": "data/independent/00244.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "先点取消，哎不对，取消取消",
+   "target": "Stop",
+   "group": "abort",
+   "split": "independent",
+   "uid": "abort-5"
+  },
+  {
+   "id": 245,
+   "file": "data/independent/00245.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "先点剪切，哎不对，取消取消",
+   "target": "Stop",
+   "group": "abort",
+   "split": "independent",
+   "uid": "abort-5"
+  },
+  {
+   "id": 246,
+   "file": "data/independent/00246.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "先点新建文件夹，哎不对，取消取消",
+   "target": "Stop",
+   "group": "abort",
+   "split": "independent",
+   "uid": "abort-5"
+  },
+  {
+   "id": 247,
+   "file": "data/independent/00247.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "先点音频，哎不对，取消取消",
+   "target": "Stop",
+   "group": "abort",
+   "split": "independent",
+   "uid": "abort-5"
+  },
+  {
+   "id": 248,
+   "file": "data/independent/00248.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "按跳过那个按钮，停，我又不想按了",
+   "target": "Stop",
+   "group": "abort",
+   "split": "independent",
+   "uid": "abort-6"
+  },
+  {
+   "id": 249,
+   "file": "data/independent/00249.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "按文件名那个按钮，停，我又不想按了",
+   "target": "Stop",
+   "group": "abort",
+   "split": "independent",
+   "uid": "abort-6"
+  },
+  {
+   "id": 250,
+   "file": "data/independent/00250.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "按退出那个按钮，停，我又不想按了",
+   "target": "Stop",
+   "group": "abort",
+   "split": "independent",
+   "uid": "abort-6"
+  },
+  {
+   "id": 251,
+   "file": "data/independent/00251.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "按画布那个按钮，停，我又不想按了",
+   "target": "Stop",
+   "group": "abort",
+   "split": "independent",
+   "uid": "abort-6"
+  },
+  {
+   "id": 252,
+   "file": "data/independent/00252.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "本来想按图片的，现在不弄了",
+   "target": "Stop",
+   "group": "abort",
+   "split": "independent",
+   "uid": "abort-7"
+  },
+  {
+   "id": 253,
+   "file": "data/independent/00253.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "本来想按新建标签页的，现在不弄了",
+   "target": "Stop",
+   "group": "abort",
+   "split": "independent",
+   "uid": "abort-7"
+  },
+  {
+   "id": 254,
+   "file": "data/independent/00254.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "本来想按蓝色的，现在不弄了",
+   "target": "Stop",
+   "group": "abort",
+   "split": "independent",
+   "uid": "abort-7"
+  },
+  {
+   "id": 255,
+   "file": "data/independent/00255.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "本来想按查找的，现在不弄了",
+   "target": "Stop",
+   "group": "abort",
+   "split": "independent",
+   "uid": "abort-7"
+  },
+  {
+   "id": 256,
+   "file": "data/independent/00256.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "同意按钮，先按下去……还是别了",
+   "target": "Stop",
+   "group": "abort",
+   "split": "independent",
+   "uid": "abort-8"
+  },
+  {
+   "id": 257,
+   "file": "data/independent/00257.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "缩放按钮，先按下去……还是别了",
+   "target": "Stop",
+   "group": "abort",
+   "split": "independent",
+   "uid": "abort-8"
+  },
+  {
+   "id": 258,
+   "file": "data/independent/00258.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "重来按钮，先按下去……还是别了",
+   "target": "Stop",
+   "group": "abort",
+   "split": "independent",
+   "uid": "abort-8"
+  },
+  {
+   "id": 259,
+   "file": "data/independent/00259.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "新建文件夹按钮，先按下去……还是别了",
+   "target": "Stop",
+   "group": "abort",
+   "split": "independent",
+   "uid": "abort-8"
+  },
+  {
+   "id": 260,
+   "file": "data/independent/00260.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "让我按文档试试，算了算算了",
+   "target": "Stop",
+   "group": "abort",
+   "split": "independent",
+   "uid": "abort-9"
+  },
+  {
+   "id": 261,
+   "file": "data/independent/00261.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "让我按背景颜色试试，算了算算了",
+   "target": "Stop",
+   "group": "abort",
+   "split": "independent",
+   "uid": "abort-9"
+  },
+  {
+   "id": 262,
+   "file": "data/independent/00262.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "让我按缩小试试，算了算算了",
+   "target": "Stop",
+   "group": "abort",
+   "split": "independent",
+   "uid": "abort-9"
+  },
+  {
+   "id": 263,
+   "file": "data/independent/00263.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "让我按全选试试，算了算算了",
+   "target": "Stop",
+   "group": "abort",
+   "split": "independent",
+   "uid": "abort-9"
+  },
+  {
+   "id": 264,
+   "file": "data/independent/00264.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "刚要按查找，突然觉得没必要",
+   "target": "Stop",
+   "group": "abort",
+   "split": "independent",
+   "uid": "abort-10"
+  },
+  {
+   "id": 265,
+   "file": "data/independent/00265.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "刚要按取消，突然觉得没必要",
+   "target": "Stop",
+   "group": "abort",
+   "split": "independent",
+   "uid": "abort-10"
+  },
+  {
+   "id": 266,
+   "file": "data/independent/00266.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "刚要按重新打开，突然觉得没必要",
+   "target": "Stop",
+   "group": "abort",
+   "split": "independent",
+   "uid": "abort-10"
+  },
+  {
+   "id": 267,
+   "file": "data/independent/00267.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "刚要按选择，突然觉得没必要",
+   "target": "Stop",
+   "group": "abort",
+   "split": "independent",
+   "uid": "abort-10"
+  },
+  {
+   "id": 268,
+   "file": "data/independent/00268.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "按重置，不对不对，千万别按",
+   "target": "Stop",
+   "group": "abort",
+   "split": "independent",
+   "uid": "abort-11"
+  },
+  {
+   "id": 269,
+   "file": "data/independent/00269.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "按普通，不对不对，千万别按",
+   "target": "Stop",
+   "group": "abort",
+   "split": "independent",
+   "uid": "abort-11"
+  },
+  {
+   "id": 270,
+   "file": "data/independent/00270.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "按关闭，不对不对，千万别按",
+   "target": "Stop",
+   "group": "abort",
+   "split": "independent",
+   "uid": "abort-11"
+  },
+  {
+   "id": 271,
+   "file": "data/independent/00271.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "按颜色，不对不对，千万别按",
+   "target": "Stop",
+   "group": "abort",
+   "split": "independent",
+   "uid": "abort-11"
+  },
+  {
+   "id": 272,
+   "file": "data/independent/00272.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "先按下允许，慢着，还是不做了",
+   "target": "Stop",
+   "group": "abort",
+   "split": "independent",
+   "uid": "abort-12"
+  },
+  {
+   "id": 273,
+   "file": "data/independent/00273.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "先按下斜体，慢着，还是不做了",
+   "target": "Stop",
+   "group": "abort",
+   "split": "independent",
+   "uid": "abort-12"
+  },
+  {
+   "id": 274,
+   "file": "data/independent/00274.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "先按下撤销，慢着，还是不做了",
+   "target": "Stop",
+   "group": "abort",
+   "split": "independent",
+   "uid": "abort-12"
+  },
+  {
+   "id": 275,
+   "file": "data/independent/00275.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "先按下重试，慢着，还是不做了",
+   "target": "Stop",
+   "group": "abort",
+   "split": "independent",
+   "uid": "abort-12"
+  },
+  {
+   "id": 276,
+   "file": "data/independent/00276.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "打算按黄色的，可是又停住了",
+   "target": "Stop",
+   "group": "abort",
+   "split": "independent",
+   "uid": "abort-13"
+  },
+  {
+   "id": 277,
+   "file": "data/independent/00277.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "打算按历史的，可是又停住了",
+   "target": "Stop",
+   "group": "abort",
+   "split": "independent",
+   "uid": "abort-13"
+  },
+  {
+   "id": 278,
+   "file": "data/independent/00278.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "打算按斜体的，可是又停住了",
+   "target": "Stop",
+   "group": "abort",
+   "split": "independent",
+   "uid": "abort-13"
+  },
+  {
+   "id": 279,
+   "file": "data/independent/00279.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "打算按更多的，可是又停住了",
+   "target": "Stop",
+   "group": "abort",
+   "split": "independent",
+   "uid": "abort-13"
+  },
+  {
+   "id": 280,
+   "file": "data/independent/00280.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "按宽度键，哎，还是算了吧",
+   "target": "Stop",
+   "group": "abort",
+   "split": "independent",
+   "uid": "abort-14"
+  },
+  {
+   "id": 281,
+   "file": "data/independent/00281.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "按还原键，哎，还是算了吧",
+   "target": "Stop",
+   "group": "abort",
+   "split": "independent",
+   "uid": "abort-14"
+  },
+  {
+   "id": 282,
+   "file": "data/independent/00282.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "按结束键，哎，还是算了吧",
+   "target": "Stop",
+   "group": "abort",
+   "split": "independent",
+   "uid": "abort-14"
+  },
+  {
+   "id": 283,
+   "file": "data/independent/00283.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "按音量键，哎，还是算了吧",
+   "target": "Stop",
+   "group": "abort",
+   "split": "independent",
+   "uid": "abort-14"
+  },
+  {
+   "id": 284,
+   "file": "data/independent/00284.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "准备按上面，不过还是别动了",
+   "target": "Stop",
+   "group": "abort",
+   "split": "independent",
+   "uid": "abort-15"
+  },
+  {
+   "id": 285,
+   "file": "data/independent/00285.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "准备按更新，不过还是别动了",
+   "target": "Stop",
+   "group": "abort",
+   "split": "independent",
+   "uid": "abort-15"
+  },
+  {
+   "id": 286,
+   "file": "data/independent/00286.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "准备按形状，不过还是别动了",
+   "target": "Stop",
+   "group": "abort",
+   "split": "independent",
+   "uid": "abort-15"
+  },
+  {
+   "id": 287,
+   "file": "data/independent/00287.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "准备按旋转，不过还是别动了",
+   "target": "Stop",
+   "group": "abort",
+   "split": "independent",
+   "uid": "abort-15"
+  },
+  {
+   "id": 288,
+   "file": "data/independent/00288.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "先按大小，停停停，不按了",
+   "target": "Stop",
+   "group": "abort",
+   "split": "independent",
+   "uid": "abort-16"
+  },
+  {
+   "id": 289,
+   "file": "data/independent/00289.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "先按属性，停停停，不按了",
+   "target": "Stop",
+   "group": "abort",
+   "split": "independent",
+   "uid": "abort-16"
+  },
+  {
+   "id": 290,
+   "file": "data/independent/00290.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "先按窗口，停停停，不按了",
+   "target": "Stop",
+   "group": "abort",
+   "split": "independent",
+   "uid": "abort-16"
+  },
+  {
+   "id": 291,
+   "file": "data/independent/00291.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "先按裁剪，停停停，不按了",
+   "target": "Stop",
+   "group": "abort",
+   "split": "independent",
+   "uid": "abort-16"
+  },
+  {
+   "id": 292,
+   "file": "data/independent/00292.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "我想点一下解压，算了还是不弄",
+   "target": "Stop",
+   "group": "abort",
+   "split": "independent",
+   "uid": "abort-17"
+  },
+  {
+   "id": 293,
+   "file": "data/independent/00293.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "我想点一下画笔，算了还是不弄",
+   "target": "Stop",
+   "group": "abort",
+   "split": "independent",
+   "uid": "abort-17"
+  },
+  {
+   "id": 294,
+   "file": "data/independent/00294.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "我想点一下退出全屏，算了还是不弄",
+   "target": "Stop",
+   "group": "abort",
+   "split": "independent",
+   "uid": "abort-17"
+  },
+  {
+   "id": 295,
+   "file": "data/independent/00295.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "我想点一下橡皮，算了还是不弄",
+   "target": "Stop",
+   "group": "abort",
+   "split": "independent",
+   "uid": "abort-17"
+  },
+  {
+   "id": 296,
+   "file": "data/independent/00296.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "按查找全部按钮，等会儿，还是算了",
+   "target": "Stop",
+   "group": "abort",
+   "split": "independent",
+   "uid": "abort-18"
+  },
+  {
+   "id": 297,
+   "file": "data/independent/00297.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "按字体按钮，等会儿，还是算了",
+   "target": "Stop",
+   "group": "abort",
+   "split": "independent",
+   "uid": "abort-18"
+  },
+  {
+   "id": 298,
+   "file": "data/independent/00298.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "按输入框按钮，等会儿，还是算了",
+   "target": "Stop",
+   "group": "abort",
+   "split": "independent",
+   "uid": "abort-18"
+  },
+  {
+   "id": 299,
+   "file": "data/independent/00299.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "按菜单按钮，等会儿，还是算了",
+   "target": "Stop",
+   "group": "abort",
+   "split": "independent",
+   "uid": "abort-18"
+  },
+  {
+   "id": 300,
+   "file": "data/independent/00300.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "刚想说按打开文件，又觉得不妥",
+   "target": "Stop",
+   "group": "abort",
+   "split": "independent",
+   "uid": "abort-19"
+  },
+  {
+   "id": 301,
+   "file": "data/independent/00301.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "刚想说按粘贴，又觉得不妥",
+   "target": "Stop",
+   "group": "abort",
+   "split": "independent",
+   "uid": "abort-19"
+  },
+  {
+   "id": 302,
+   "file": "data/independent/00302.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "刚想说按编辑，又觉得不妥",
+   "target": "Stop",
+   "group": "abort",
+   "split": "independent",
+   "uid": "abort-19"
+  },
+  {
+   "id": 303,
+   "file": "data/independent/00303.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "刚想说按添加，又觉得不妥",
+   "target": "Stop",
+   "group": "abort",
+   "split": "independent",
+   "uid": "abort-19"
+  },
+  {
+   "id": 304,
+   "file": "data/independent/00304.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "先按书签，哦不行，还是不操作了",
+   "target": "Stop",
+   "group": "abort",
+   "split": "independent",
+   "uid": "abort-20"
+  },
+  {
+   "id": 305,
+   "file": "data/independent/00305.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "先按下载，哦不行，还是不操作了",
+   "target": "Stop",
+   "group": "abort",
+   "split": "independent",
+   "uid": "abort-20"
+  },
+  {
+   "id": 306,
+   "file": "data/independent/00306.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "先按视频，哦不行，还是不操作了",
+   "target": "Stop",
+   "group": "abort",
+   "split": "independent",
+   "uid": "abort-20"
+  },
+  {
+   "id": 307,
+   "file": "data/independent/00307.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "先按选择，哦不行，还是不操作了",
+   "target": "Stop",
+   "group": "abort",
+   "split": "independent",
+   "uid": "abort-20"
+  },
+  {
+   "id": 308,
+   "file": "data/independent/00308.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "别点视频，那个现在按不了",
+   "target": "Stop",
+   "group": "deny",
+   "split": "independent",
+   "uid": "deny-1"
+  },
+  {
+   "id": 309,
+   "file": "data/independent/00309.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "别点继续，那个现在按不了",
+   "target": "Stop",
+   "group": "deny",
+   "split": "independent",
+   "uid": "deny-1"
+  },
+  {
+   "id": 310,
+   "file": "data/independent/00310.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "别点替换全部，那个现在按不了",
+   "target": "Stop",
+   "group": "deny",
+   "split": "independent",
+   "uid": "deny-1"
+  },
+  {
+   "id": 311,
+   "file": "data/independent/00311.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "别点缩放，那个现在按不了",
+   "target": "Stop",
+   "group": "deny",
+   "split": "independent",
+   "uid": "deny-1"
+  },
+  {
+   "id": 312,
+   "file": "data/independent/00312.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "前进千万别碰，点了会出问题",
+   "target": "Stop",
+   "group": "deny",
+   "split": "independent",
+   "uid": "deny-2"
+  },
+  {
+   "id": 313,
+   "file": "data/independent/00313.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "大小写千万别碰，点了会出问题",
+   "target": "Stop",
+   "group": "deny",
+   "split": "independent",
+   "uid": "deny-2"
+  },
+  {
+   "id": 314,
+   "file": "data/independent/00314.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "暂停千万别碰，点了会出问题",
+   "target": "Stop",
+   "group": "deny",
+   "split": "independent",
+   "uid": "deny-2"
+  },
+  {
+   "id": 315,
+   "file": "data/independent/00315.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "边框千万别碰，点了会出问题",
+   "target": "Stop",
+   "group": "deny",
+   "split": "independent",
+   "uid": "deny-2"
+  },
+  {
+   "id": 316,
+   "file": "data/independent/00316.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "我劝你别去点工具栏，风险太大",
+   "target": "Stop",
+   "group": "deny",
+   "split": "independent",
+   "uid": "deny-3"
+  },
+  {
+   "id": 317,
+   "file": "data/independent/00317.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "我劝你别去点替换全部，风险太大",
+   "target": "Stop",
+   "group": "deny",
+   "split": "independent",
+   "uid": "deny-3"
+  },
+  {
+   "id": 318,
+   "file": "data/independent/00318.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "我劝你别去点全屏，风险太大",
+   "target": "Stop",
+   "group": "deny",
+   "split": "independent",
+   "uid": "deny-3"
+  },
+  {
+   "id": 319,
+   "file": "data/independent/00319.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "我劝你别去点刷新，风险太大",
+   "target": "Stop",
+   "group": "deny",
+   "split": "independent",
+   "uid": "deny-3"
+  },
+  {
+   "id": 320,
+   "file": "data/independent/00320.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "全部保存这个按钮不能按，真的",
+   "target": "Stop",
+   "group": "deny",
+   "split": "independent",
+   "uid": "deny-4"
+  },
+  {
+   "id": 321,
+   "file": "data/independent/00321.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "主页这个按钮不能按，真的",
+   "target": "Stop",
+   "group": "deny",
+   "split": "independent",
+   "uid": "deny-4"
+  },
+  {
+   "id": 322,
+   "file": "data/independent/00322.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "查找框这个按钮不能按，真的",
+   "target": "Stop",
+   "group": "deny",
+   "split": "independent",
+   "uid": "deny-4"
+  },
+  {
+   "id": 323,
+   "file": "data/independent/00323.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "文件夹这个按钮不能按，真的",
+   "target": "Stop",
+   "group": "deny",
+   "split": "independent",
+   "uid": "deny-4"
+  },
+  {
+   "id": 324,
+   "file": "data/independent/00324.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "你要是点了音频，事情就麻烦了",
+   "target": "Stop",
+   "group": "deny",
+   "split": "independent",
+   "uid": "deny-5"
+  },
+  {
+   "id": 325,
+   "file": "data/independent/00325.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "你要是点了下一个，事情就麻烦了",
+   "target": "Stop",
+   "group": "deny",
+   "split": "independent",
+   "uid": "deny-5"
+  },
+  {
+   "id": 326,
+   "file": "data/independent/00326.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "你要是点了运行，事情就麻烦了",
+   "target": "Stop",
+   "group": "deny",
+   "split": "independent",
+   "uid": "deny-5"
+  },
+  {
+   "id": 327,
+   "file": "data/independent/00327.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "你要是点了重新打开，事情就麻烦了",
+   "target": "Stop",
+   "group": "deny",
+   "split": "independent",
+   "uid": "deny-5"
+  },
+  {
+   "id": 328,
+   "file": "data/independent/00328.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "听我一句，缩小别去点它",
+   "target": "Stop",
+   "group": "deny",
+   "split": "independent",
+   "uid": "deny-6"
+  },
+  {
+   "id": 329,
+   "file": "data/independent/00329.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "听我一句，结束别去点它",
+   "target": "Stop",
+   "group": "deny",
+   "split": "independent",
+   "uid": "deny-6"
+  },
+  {
+   "id": 330,
+   "file": "data/independent/00330.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "听我一句，开始别去点它",
+   "target": "Stop",
+   "group": "deny",
+   "split": "independent",
+   "uid": "deny-6"
+  },
+  {
+   "id": 331,
+   "file": "data/independent/00331.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "听我一句，重新加载别去点它",
+   "target": "Stop",
+   "group": "deny",
+   "split": "independent",
+   "uid": "deny-6"
+  },
+  {
+   "id": 332,
+   "file": "data/independent/00332.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "地址栏现在按下去是错的，别动",
+   "target": "Stop",
+   "group": "deny",
+   "split": "independent",
+   "uid": "deny-7"
+  },
+  {
+   "id": 333,
+   "file": "data/independent/00333.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "上一页现在按下去是错的，别动",
+   "target": "Stop",
+   "group": "deny",
+   "split": "independent",
+   "uid": "deny-7"
+  },
+  {
+   "id": 334,
+   "file": "data/independent/00334.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "加粗现在按下去是错的，别动",
+   "target": "Stop",
+   "group": "deny",
+   "split": "independent",
+   "uid": "deny-7"
+  },
+  {
+   "id": 335,
+   "file": "data/independent/00335.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "后退现在按下去是错的，别动",
+   "target": "Stop",
+   "group": "deny",
+   "split": "independent",
+   "uid": "deny-7"
+  },
+  {
+   "id": 336,
+   "file": "data/independent/00336.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "别按旋转，那功能还没开放",
+   "target": "Stop",
+   "group": "deny",
+   "split": "independent",
+   "uid": "deny-8"
+  },
+  {
+   "id": 337,
+   "file": "data/independent/00337.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "别按放大，那功能还没开放",
+   "target": "Stop",
+   "group": "deny",
+   "split": "independent",
+   "uid": "deny-8"
+  },
+  {
+   "id": 338,
+   "file": "data/independent/00338.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "别按主页，那功能还没开放",
+   "target": "Stop",
+   "group": "deny",
+   "split": "independent",
+   "uid": "deny-8"
+  },
+  {
+   "id": 339,
+   "file": "data/independent/00339.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "别按查找，那功能还没开放",
+   "target": "Stop",
+   "group": "deny",
+   "split": "independent",
+   "uid": "deny-8"
+  },
+  {
+   "id": 340,
+   "file": "data/independent/00340.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "点新建文件夹之前先停一下，别按",
+   "target": "Stop",
+   "group": "deny",
+   "split": "independent",
+   "uid": "deny-10"
+  },
+  {
+   "id": 341,
+   "file": "data/independent/00341.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "点输入框之前先停一下，别按",
+   "target": "Stop",
+   "group": "deny",
+   "split": "independent",
+   "uid": "deny-10"
+  },
+  {
+   "id": 342,
+   "file": "data/independent/00342.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "点标记之前先停一下，别按",
+   "target": "Stop",
+   "group": "deny",
+   "split": "independent",
+   "uid": "deny-10"
+  },
+  {
+   "id": 343,
+   "file": "data/independent/00343.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "点文件之前先停一下，别按",
+   "target": "Stop",
+   "group": "deny",
+   "split": "independent",
+   "uid": "deny-10"
+  },
+  {
+   "id": 344,
+   "file": "data/independent/00344.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "查找上一个按了会直接退出，别点",
+   "target": "Stop",
+   "group": "deny",
+   "split": "independent",
+   "uid": "deny-11"
+  },
+  {
+   "id": 345,
+   "file": "data/independent/00345.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "历史按了会直接退出，别点",
+   "target": "Stop",
+   "group": "deny",
+   "split": "independent",
+   "uid": "deny-11"
+  },
+  {
+   "id": 346,
+   "file": "data/independent/00346.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "收藏按了会直接退出，别点",
+   "target": "Stop",
+   "group": "deny",
+   "split": "independent",
+   "uid": "deny-11"
+  },
+  {
+   "id": 347,
+   "file": "data/independent/00347.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "视频按了会直接退出，别点",
+   "target": "Stop",
+   "group": "deny",
+   "split": "independent",
+   "uid": "deny-11"
+  },
+  {
+   "id": 348,
+   "file": "data/independent/00348.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "我说了别点格式，你没听见吗",
+   "target": "Stop",
+   "group": "deny",
+   "split": "independent",
+   "uid": "deny-12"
+  },
+  {
+   "id": 349,
+   "file": "data/independent/00349.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "我说了别点复制，你没听见吗",
+   "target": "Stop",
+   "group": "deny",
+   "split": "independent",
+   "uid": "deny-12"
+  },
+  {
+   "id": 350,
+   "file": "data/independent/00350.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "我说了别点表格，你没听见吗",
+   "target": "Stop",
+   "group": "deny",
+   "split": "independent",
+   "uid": "deny-12"
+  },
+  {
+   "id": 351,
+   "file": "data/independent/00351.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "我说了别点文件夹，你没听见吗",
+   "target": "Stop",
+   "group": "deny",
+   "split": "independent",
+   "uid": "deny-12"
+  },
+  {
+   "id": 352,
+   "file": "data/independent/00352.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "查找上一个那个键是禁用的，别碰",
+   "target": "Stop",
+   "group": "deny",
+   "split": "independent",
+   "uid": "deny-13"
+  },
+  {
+   "id": 353,
+   "file": "data/independent/00353.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "暂停那个键是禁用的，别碰",
+   "target": "Stop",
+   "group": "deny",
+   "split": "independent",
+   "uid": "deny-13"
+  },
+  {
+   "id": 354,
+   "file": "data/independent/00354.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "橡皮那个键是禁用的，别碰",
+   "target": "Stop",
+   "group": "deny",
+   "split": "independent",
+   "uid": "deny-13"
+  },
+  {
+   "id": 355,
+   "file": "data/independent/00355.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "缩放那个键是禁用的，别碰",
+   "target": "Stop",
+   "group": "deny",
+   "split": "independent",
+   "uid": "deny-13"
+  },
+  {
+   "id": 356,
+   "file": "data/independent/00356.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "千万别按缩小，会误删东西",
+   "target": "Stop",
+   "group": "deny",
+   "split": "independent",
+   "uid": "deny-14"
+  },
+  {
+   "id": 357,
+   "file": "data/independent/00357.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "千万别按高度，会误删东西",
+   "target": "Stop",
+   "group": "deny",
+   "split": "independent",
+   "uid": "deny-14"
+  },
+  {
+   "id": 358,
+   "file": "data/independent/00358.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "千万别按打开文件，会误删东西",
+   "target": "Stop",
+   "group": "deny",
+   "split": "independent",
+   "uid": "deny-14"
+  },
+  {
+   "id": 359,
+   "file": "data/independent/00359.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "千万别按搜索，会误删东西",
+   "target": "Stop",
+   "group": "deny",
+   "split": "independent",
+   "uid": "deny-14"
+  },
+  {
+   "id": 360,
+   "file": "data/independent/00360.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "颜色别点，点了就恢复不了",
+   "target": "Stop",
+   "group": "deny",
+   "split": "independent",
+   "uid": "deny-15"
+  },
+  {
+   "id": 361,
+   "file": "data/independent/00361.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "画布别点，点了就恢复不了",
+   "target": "Stop",
+   "group": "deny",
+   "split": "independent",
+   "uid": "deny-15"
+  },
+  {
+   "id": 362,
+   "file": "data/independent/00362.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "背景颜色别点，点了就恢复不了",
+   "target": "Stop",
+   "group": "deny",
+   "split": "independent",
+   "uid": "deny-15"
+  },
+  {
+   "id": 363,
+   "file": "data/independent/00363.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "音频别点，点了就恢复不了",
+   "target": "Stop",
+   "group": "deny",
+   "split": "independent",
+   "uid": "deny-15"
+  },
+  {
+   "id": 364,
+   "file": "data/independent/00364.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "你要是想点标记，赶紧收手",
+   "target": "Stop",
+   "group": "deny",
+   "split": "independent",
+   "uid": "deny-16"
+  },
+  {
+   "id": 365,
+   "file": "data/independent/00365.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "你要是想点普通，赶紧收手",
+   "target": "Stop",
+   "group": "deny",
+   "split": "independent",
+   "uid": "deny-16"
+  },
+  {
+   "id": 366,
+   "file": "data/independent/00366.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "你要是想点大小，赶紧收手",
+   "target": "Stop",
+   "group": "deny",
+   "split": "independent",
+   "uid": "deny-16"
+  },
+  {
+   "id": 367,
+   "file": "data/independent/00367.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "你要是想点循环查找，赶紧收手",
+   "target": "Stop",
+   "group": "deny",
+   "split": "independent",
+   "uid": "deny-16"
+  },
+  {
+   "id": 368,
+   "file": "data/independent/00368.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "下一个现在点等于白点，别浪费",
+   "target": "Stop",
+   "group": "deny",
+   "split": "independent",
+   "uid": "deny-17"
+  },
+  {
+   "id": 369,
+   "file": "data/independent/00369.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "新建窗口现在点等于白点，别浪费",
+   "target": "Stop",
+   "group": "deny",
+   "split": "independent",
+   "uid": "deny-17"
+  },
+  {
+   "id": 370,
+   "file": "data/independent/00370.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "跳过现在点等于白点，别浪费",
+   "target": "Stop",
+   "group": "deny",
+   "split": "independent",
+   "uid": "deny-17"
+  },
+  {
+   "id": 371,
+   "file": "data/independent/00371.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "文档现在点等于白点，别浪费",
+   "target": "Stop",
+   "group": "deny",
+   "split": "independent",
+   "uid": "deny-17"
+  },
+  {
+   "id": 372,
+   "file": "data/independent/00372.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "别管查看了，那个真不能按",
+   "target": "Stop",
+   "group": "deny",
+   "split": "independent",
+   "uid": "deny-18"
+  },
+  {
+   "id": 373,
+   "file": "data/independent/00373.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "别管布局了，那个真不能按",
+   "target": "Stop",
+   "group": "deny",
+   "split": "independent",
+   "uid": "deny-18"
+  },
+  {
+   "id": 374,
+   "file": "data/independent/00374.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "别管放大了，那个真不能按",
+   "target": "Stop",
+   "group": "deny",
+   "split": "independent",
+   "uid": "deny-18"
+  },
+  {
+   "id": 375,
+   "file": "data/independent/00375.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "别管宽度了，那个真不能按",
+   "target": "Stop",
+   "group": "deny",
+   "split": "independent",
+   "uid": "deny-18"
+  },
+  {
+   "id": 376,
+   "file": "data/independent/00376.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "下面按下去就锁死了，别试",
+   "target": "Stop",
+   "group": "deny",
+   "split": "independent",
+   "uid": "deny-19"
+  },
+  {
+   "id": 377,
+   "file": "data/independent/00377.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "缩小按下去就锁死了，别试",
+   "target": "Stop",
+   "group": "deny",
+   "split": "independent",
+   "uid": "deny-19"
+  },
+  {
+   "id": 378,
+   "file": "data/independent/00378.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "工具按下去就锁死了，别试",
+   "target": "Stop",
+   "group": "deny",
+   "split": "independent",
+   "uid": "deny-19"
+  },
+  {
+   "id": 379,
+   "file": "data/independent/00379.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "中止按下去就锁死了，别试",
+   "target": "Stop",
+   "group": "deny",
+   "split": "independent",
+   "uid": "deny-19"
+  },
+  {
+   "id": 380,
+   "file": "data/independent/00380.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "我拦着你，工具栏不能点",
+   "target": "Stop",
+   "group": "deny",
+   "split": "independent",
+   "uid": "deny-20"
+  },
+  {
+   "id": 381,
+   "file": "data/independent/00381.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "我拦着你，图片不能点",
+   "target": "Stop",
+   "group": "deny",
+   "split": "independent",
+   "uid": "deny-20"
+  },
+  {
+   "id": 382,
+   "file": "data/independent/00382.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "我拦着你，确定不能点",
+   "target": "Stop",
+   "group": "deny",
+   "split": "independent",
+   "uid": "deny-20"
+  },
+  {
+   "id": 383,
+   "file": "data/independent/00383.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "我拦着你，上一个不能点",
+   "target": "Stop",
+   "group": "deny",
+   "split": "independent",
+   "uid": "deny-20"
+  },
+  {
+   "id": 384,
+   "file": "data/independent/00384.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "我刚才点了查找全部，结果弹出来一个窗口",
+   "target": "Other",
+   "group": "mention",
+   "split": "independent",
+   "uid": "mention-1"
+  },
+  {
+   "id": 385,
+   "file": "data/independent/00385.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "我刚才点了忽略，结果弹出来一个窗口",
+   "target": "Other",
+   "group": "mention",
+   "split": "independent",
+   "uid": "mention-1"
+  },
+  {
+   "id": 386,
+   "file": "data/independent/00386.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "我刚才点了下一个，结果弹出来一个窗口",
+   "target": "Other",
+   "group": "mention",
+   "split": "independent",
+   "uid": "mention-1"
+  },
+  {
+   "id": 387,
+   "file": "data/independent/00387.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "我刚才点了字体颜色，结果弹出来一个窗口",
+   "target": "Other",
+   "group": "mention",
+   "split": "independent",
+   "uid": "mention-1"
+  },
+  {
+   "id": 388,
+   "file": "data/independent/00388.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "屏幕上那个缩放是灰色的，好像点不了",
+   "target": "Other",
+   "group": "mention",
+   "split": "independent",
+   "uid": "mention-2"
+  },
+  {
+   "id": 389,
+   "file": "data/independent/00389.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "屏幕上那个正则表达式是灰色的，好像点不了",
+   "target": "Other",
+   "group": "mention",
+   "split": "independent",
+   "uid": "mention-2"
+  },
+  {
+   "id": 390,
+   "file": "data/independent/00390.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "屏幕上那个查找框是灰色的，好像点不了",
+   "target": "Other",
+   "group": "mention",
+   "split": "independent",
+   "uid": "mention-2"
+  },
+  {
+   "id": 391,
+   "file": "data/independent/00391.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "屏幕上那个布局是灰色的，好像点不了",
+   "target": "Other",
+   "group": "mention",
+   "split": "independent",
+   "uid": "mention-2"
+  },
+  {
+   "id": 392,
+   "file": "data/independent/00392.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "每次打开设置我都要找半天窗口在哪",
+   "target": "Other",
+   "group": "mention",
+   "split": "independent",
+   "uid": "mention-3"
+  },
+  {
+   "id": 393,
+   "file": "data/independent/00393.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "每次打开设置我都要找半天开始在哪",
+   "target": "Other",
+   "group": "mention",
+   "split": "independent",
+   "uid": "mention-3"
+  },
+  {
+   "id": 394,
+   "file": "data/independent/00394.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "每次打开设置我都要找半天更多选项在哪",
+   "target": "Other",
+   "group": "mention",
+   "split": "independent",
+   "uid": "mention-3"
+  },
+  {
+   "id": 395,
+   "file": "data/independent/00395.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "每次打开设置我都要找半天正则表达式在哪",
+   "target": "Other",
+   "group": "mention",
+   "split": "independent",
+   "uid": "mention-3"
+  },
+  {
+   "id": 396,
+   "file": "data/independent/00396.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "新建标签页旁边还有一行小字提示，你没注意吧",
+   "target": "Other",
+   "group": "mention",
+   "split": "independent",
+   "uid": "mention-4"
+  },
+  {
+   "id": 397,
+   "file": "data/independent/00397.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "插入旁边还有一行小字提示，你没注意吧",
+   "target": "Other",
+   "group": "mention",
+   "split": "independent",
+   "uid": "mention-4"
+  },
+  {
+   "id": 398,
+   "file": "data/independent/00398.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "下一页旁边还有一行小字提示，你没注意吧",
+   "target": "Other",
+   "group": "mention",
+   "split": "independent",
+   "uid": "mention-4"
+  },
+  {
+   "id": 399,
+   "file": "data/independent/00399.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "橡皮旁边还有一行小字提示，你没注意吧",
+   "target": "Other",
+   "group": "mention",
+   "split": "independent",
+   "uid": "mention-4"
+  },
+  {
+   "id": 400,
+   "file": "data/independent/00400.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "上次同事帮我按了缩放，电脑就重启了",
+   "target": "Other",
+   "group": "mention",
+   "split": "independent",
+   "uid": "mention-5"
+  },
+  {
+   "id": 401,
+   "file": "data/independent/00401.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "上次同事帮我按了更新，电脑就重启了",
+   "target": "Other",
+   "group": "mention",
+   "split": "independent",
+   "uid": "mention-5"
+  },
+  {
+   "id": 402,
+   "file": "data/independent/00402.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "上次同事帮我按了边框，电脑就重启了",
+   "target": "Other",
+   "group": "mention",
+   "split": "independent",
+   "uid": "mention-5"
+  },
+  {
+   "id": 403,
+   "file": "data/independent/00403.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "上次同事帮我按了文件夹，电脑就重启了",
+   "target": "Other",
+   "group": "mention",
+   "split": "independent",
+   "uid": "mention-5"
+  },
+  {
+   "id": 404,
+   "file": "data/independent/00404.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "我记得布局是在右下角那个位置",
+   "target": "Other",
+   "group": "mention",
+   "split": "independent",
+   "uid": "mention-6"
+  },
+  {
+   "id": 405,
+   "file": "data/independent/00405.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "我记得替换全部是在右下角那个位置",
+   "target": "Other",
+   "group": "mention",
+   "split": "independent",
+   "uid": "mention-6"
+  },
+  {
+   "id": 406,
+   "file": "data/independent/00406.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "我记得表单是在右下角那个位置",
+   "target": "Other",
+   "group": "mention",
+   "split": "independent",
+   "uid": "mention-6"
+  },
+  {
+   "id": 407,
+   "file": "data/independent/00407.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "我记得大小写是在右下角那个位置",
+   "target": "Other",
+   "group": "mention",
+   "split": "independent",
+   "uid": "mention-6"
+  },
+  {
+   "id": 408,
+   "file": "data/independent/00408.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "这个打开文件的图标长得像一个齿轮",
+   "target": "Other",
+   "group": "mention",
+   "split": "independent",
+   "uid": "mention-7"
+  },
+  {
+   "id": 409,
+   "file": "data/independent/00409.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "这个蓝色的图标长得像一个齿轮",
+   "target": "Other",
+   "group": "mention",
+   "split": "independent",
+   "uid": "mention-7"
+  },
+  {
+   "id": 410,
+   "file": "data/independent/00410.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "这个大小的图标长得像一个齿轮",
+   "target": "Other",
+   "group": "mention",
+   "split": "independent",
+   "uid": "mention-7"
+  },
+  {
+   "id": 411,
+   "file": "data/independent/00411.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "这个下一个的图标长得像一个齿轮",
+   "target": "Other",
+   "group": "mention",
+   "split": "independent",
+   "uid": "mention-7"
+  },
+  {
+   "id": 412,
+   "file": "data/independent/00412.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "我点了黄色之后界面就卡住了",
+   "target": "Other",
+   "group": "mention",
+   "split": "independent",
+   "uid": "mention-8"
+  },
+  {
+   "id": 413,
+   "file": "data/independent/00413.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "我点了缩小之后界面就卡住了",
+   "target": "Other",
+   "group": "mention",
+   "split": "independent",
+   "uid": "mention-8"
+  },
+  {
+   "id": 414,
+   "file": "data/independent/00414.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "我点了工具之后界面就卡住了",
+   "target": "Other",
+   "group": "mention",
+   "split": "independent",
+   "uid": "mention-8"
+  },
+  {
+   "id": 415,
+   "file": "data/independent/00415.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "我点了筛选之后界面就卡住了",
+   "target": "Other",
+   "group": "mention",
+   "split": "independent",
+   "uid": "mention-8"
+  },
+  {
+   "id": 416,
+   "file": "data/independent/00416.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "解压上面写着确认两个字",
+   "target": "Other",
+   "group": "mention",
+   "split": "independent",
+   "uid": "mention-9"
+  },
+  {
+   "id": 417,
+   "file": "data/independent/00417.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "打开方式上面写着确认两个字",
+   "target": "Other",
+   "group": "mention",
+   "split": "independent",
+   "uid": "mention-9"
+  },
+  {
+   "id": 418,
+   "file": "data/independent/00418.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "更多上面写着确认两个字",
+   "target": "Other",
+   "group": "mention",
+   "split": "independent",
+   "uid": "mention-9"
+  },
+  {
+   "id": 419,
+   "file": "data/independent/00419.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "前进上面写着确认两个字",
+   "target": "Other",
+   "group": "mention",
+   "split": "independent",
+   "uid": "mention-9"
+  },
+  {
+   "id": 420,
+   "file": "data/independent/00420.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "刚更新完系统大小写就换了个样子",
+   "target": "Other",
+   "group": "mention",
+   "split": "independent",
+   "uid": "mention-10"
+  },
+  {
+   "id": 421,
+   "file": "data/independent/00421.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "刚更新完系统前进就换了个样子",
+   "target": "Other",
+   "group": "mention",
+   "split": "independent",
+   "uid": "mention-10"
+  },
+  {
+   "id": 422,
+   "file": "data/independent/00422.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "刚更新完系统表格就换了个样子",
+   "target": "Other",
+   "group": "mention",
+   "split": "independent",
+   "uid": "mention-10"
+  },
+  {
+   "id": 423,
+   "file": "data/independent/00423.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "刚更新完系统播放就换了个样子",
+   "target": "Other",
+   "group": "mention",
+   "split": "independent",
+   "uid": "mention-10"
+  },
+  {
+   "id": 424,
+   "file": "data/independent/00424.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "打印被我按下去以后灯就亮了",
+   "target": "Other",
+   "group": "mention",
+   "split": "independent",
+   "uid": "mention-11"
+  },
+  {
+   "id": 425,
+   "file": "data/independent/00425.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "布局被我按下去以后灯就亮了",
+   "target": "Other",
+   "group": "mention",
+   "split": "independent",
+   "uid": "mention-11"
+  },
+  {
+   "id": 426,
+   "file": "data/independent/00426.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "查找框被我按下去以后灯就亮了",
+   "target": "Other",
+   "group": "mention",
+   "split": "independent",
+   "uid": "mention-11"
+  },
+  {
+   "id": 427,
+   "file": "data/independent/00427.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "音频被我按下去以后灯就亮了",
+   "target": "Other",
+   "group": "mention",
+   "split": "independent",
+   "uid": "mention-11"
+  },
+  {
+   "id": 428,
+   "file": "data/independent/00428.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "鼠标移到继续上会变成小手形状",
+   "target": "Other",
+   "group": "mention",
+   "split": "independent",
+   "uid": "mention-12"
+  },
+  {
+   "id": 429,
+   "file": "data/independent/00429.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "鼠标移到打开上会变成小手形状",
+   "target": "Other",
+   "group": "mention",
+   "split": "independent",
+   "uid": "mention-12"
+  },
+  {
+   "id": 430,
+   "file": "data/independent/00430.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "鼠标移到还原上会变成小手形状",
+   "target": "Other",
+   "group": "mention",
+   "split": "independent",
+   "uid": "mention-12"
+  },
+  {
+   "id": 431,
+   "file": "data/independent/00431.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "鼠标移到上一个上会变成小手形状",
+   "target": "Other",
+   "group": "mention",
+   "split": "independent",
+   "uid": "mention-12"
+  },
+  {
+   "id": 432,
+   "file": "data/independent/00432.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "颜色和输入框挨得特别近，容易按错",
+   "target": "Other",
+   "group": "mention",
+   "split": "independent",
+   "uid": "mention-13"
+  },
+  {
+   "id": 433,
+   "file": "data/independent/00433.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "下一个和全部保存挨得特别近，容易按错",
+   "target": "Other",
+   "group": "mention",
+   "split": "independent",
+   "uid": "mention-13"
+  },
+  {
+   "id": 434,
+   "file": "data/independent/00434.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "放大和更新挨得特别近，容易按错",
+   "target": "Other",
+   "group": "mention",
+   "split": "independent",
+   "uid": "mention-13"
+  },
+  {
+   "id": 435,
+   "file": "data/independent/00435.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "跳过和颜色挨得特别近，容易按错",
+   "target": "Other",
+   "group": "mention",
+   "split": "independent",
+   "uid": "mention-13"
+  },
+  {
+   "id": 436,
+   "file": "data/independent/00436.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "我盯着工具栏看了好一会儿才敢点",
+   "target": "Other",
+   "group": "mention",
+   "split": "independent",
+   "uid": "mention-14"
+  },
+  {
+   "id": 437,
+   "file": "data/independent/00437.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "我盯着打开方式看了好一会儿才敢点",
+   "target": "Other",
+   "group": "mention",
+   "split": "independent",
+   "uid": "mention-14"
+  },
+  {
+   "id": 438,
+   "file": "data/independent/00438.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "我盯着文档看了好一会儿才敢点",
+   "target": "Other",
+   "group": "mention",
+   "split": "independent",
+   "uid": "mention-14"
+  },
+  {
+   "id": 439,
+   "file": "data/independent/00439.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "我盯着缩小看了好一会儿才敢点",
+   "target": "Other",
+   "group": "mention",
+   "split": "independent",
+   "uid": "mention-14"
+  },
+  {
+   "id": 440,
+   "file": "data/independent/00440.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "图片那个按钮比别的都大一号",
+   "target": "Other",
+   "group": "mention",
+   "split": "independent",
+   "uid": "mention-15"
+  },
+  {
+   "id": 441,
+   "file": "data/independent/00441.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "选择那个按钮比别的都大一号",
+   "target": "Other",
+   "group": "mention",
+   "split": "independent",
+   "uid": "mention-15"
+  },
+  {
+   "id": 442,
+   "file": "data/independent/00442.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "上一页那个按钮比别的都大一号",
+   "target": "Other",
+   "group": "mention",
+   "split": "independent",
+   "uid": "mention-15"
+  },
+  {
+   "id": 443,
+   "file": "data/independent/00443.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "取消那个按钮比别的都大一号",
+   "target": "Other",
+   "group": "mention",
+   "split": "independent",
+   "uid": "mention-15"
+  },
+  {
+   "id": 444,
+   "file": "data/independent/00444.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "文档里说设置是用来恢复默认设置的",
+   "target": "Other",
+   "group": "mention",
+   "split": "independent",
+   "uid": "mention-16"
+  },
+  {
+   "id": 445,
+   "file": "data/independent/00445.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "文档里说允许是用来恢复默认设置的",
+   "target": "Other",
+   "group": "mention",
+   "split": "independent",
+   "uid": "mention-16"
+  },
+  {
+   "id": 446,
+   "file": "data/independent/00446.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "文档里说应用是用来恢复默认设置的",
+   "target": "Other",
+   "group": "mention",
+   "split": "independent",
+   "uid": "mention-16"
+  },
+  {
+   "id": 447,
+   "file": "data/independent/00447.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "文档里说透明度是用来恢复默认设置的",
+   "target": "Other",
+   "group": "mention",
+   "split": "independent",
+   "uid": "mention-16"
+  },
+  {
+   "id": 448,
+   "file": "data/independent/00448.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "对齐点下去会有一声响，挺清脆的",
+   "target": "Other",
+   "group": "mention",
+   "split": "independent",
+   "uid": "mention-17"
+  },
+  {
+   "id": 449,
+   "file": "data/independent/00449.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "放弃更改点下去会有一声响，挺清脆的",
+   "target": "Other",
+   "group": "mention",
+   "split": "independent",
+   "uid": "mention-17"
+  },
+  {
+   "id": 450,
+   "file": "data/independent/00450.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "刷新点下去会有一声响，挺清脆的",
+   "target": "Other",
+   "group": "mention",
+   "split": "independent",
+   "uid": "mention-17"
+  },
+  {
+   "id": 451,
+   "file": "data/independent/00451.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "新建文件夹点下去会有一声响，挺清脆的",
+   "target": "Other",
+   "group": "mention",
+   "split": "independent",
+   "uid": "mention-17"
+  },
+  {
+   "id": 452,
+   "file": "data/independent/00452.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "我每次用这个软件都会先看看还原的状态",
+   "target": "Other",
+   "group": "mention",
+   "split": "independent",
+   "uid": "mention-18"
+  },
+  {
+   "id": 453,
+   "file": "data/independent/00453.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "我每次用这个软件都会先看看新建窗口的状态",
+   "target": "Other",
+   "group": "mention",
+   "split": "independent",
+   "uid": "mention-18"
+  },
+  {
+   "id": 454,
+   "file": "data/independent/00454.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "我每次用这个软件都会先看看中止的状态",
+   "target": "Other",
+   "group": "mention",
+   "split": "independent",
+   "uid": "mention-18"
+  },
+  {
+   "id": 455,
+   "file": "data/independent/00455.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "我每次用这个软件都会先看看另存为的状态",
+   "target": "Other",
+   "group": "mention",
+   "split": "independent",
+   "uid": "mention-18"
+  },
+  {
+   "id": 456,
+   "file": "data/independent/00456.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "透明度在深色模式下反而更明显一些",
+   "target": "Other",
+   "group": "mention",
+   "split": "independent",
+   "uid": "mention-19"
+  },
+  {
+   "id": 457,
+   "file": "data/independent/00457.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "查找框在深色模式下反而更明显一些",
+   "target": "Other",
+   "group": "mention",
+   "split": "independent",
+   "uid": "mention-19"
+  },
+  {
+   "id": 458,
+   "file": "data/independent/00458.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "更新在深色模式下反而更明显一些",
+   "target": "Other",
+   "group": "mention",
+   "split": "independent",
+   "uid": "mention-19"
+  },
+  {
+   "id": 459,
+   "file": "data/independent/00459.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "全部在深色模式下反而更明显一些",
+   "target": "Other",
+   "group": "mention",
+   "split": "independent",
+   "uid": "mention-19"
+  },
+  {
+   "id": 460,
+   "file": "data/independent/00460.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "朋友教我的时候说别乱碰黄色",
+   "target": "Other",
+   "group": "mention",
+   "split": "independent",
+   "uid": "mention-20"
+  },
+  {
+   "id": 461,
+   "file": "data/independent/00461.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "朋友教我的时候说别乱碰打开文件",
+   "target": "Other",
+   "group": "mention",
+   "split": "independent",
+   "uid": "mention-20"
+  },
+  {
+   "id": 462,
+   "file": "data/independent/00462.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "朋友教我的时候说别乱碰格式",
+   "target": "Other",
+   "group": "mention",
+   "split": "independent",
+   "uid": "mention-20"
+  },
+  {
+   "id": 463,
+   "file": "data/independent/00463.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "朋友教我的时候说别乱碰历史",
+   "target": "Other",
+   "group": "mention",
+   "split": "independent",
+   "uid": "mention-20"
+  },
+  {
+   "id": 464,
+   "file": "data/independent/00464.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "这个替换按钮是干什么用的？",
+   "target": "Other",
+   "group": "question",
+   "split": "independent",
+   "uid": "question-1"
+  },
+  {
+   "id": 465,
+   "file": "data/independent/00465.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "这个重新打开按钮是干什么用的？",
+   "target": "Other",
+   "group": "question",
+   "split": "independent",
+   "uid": "question-1"
+  },
+  {
+   "id": 466,
+   "file": "data/independent/00466.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "这个新建标签页按钮是干什么用的？",
+   "target": "Other",
+   "group": "question",
+   "split": "independent",
+   "uid": "question-1"
+  },
+  {
+   "id": 467,
+   "file": "data/independent/00467.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "这个打印按钮是干什么用的？",
+   "target": "Other",
+   "group": "question",
+   "split": "independent",
+   "uid": "question-1"
+  },
+  {
+   "id": 468,
+   "file": "data/independent/00468.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "我一直没搞懂输入框到底代表啥意思",
+   "target": "Other",
+   "group": "question",
+   "split": "independent",
+   "uid": "question-2"
+  },
+  {
+   "id": 469,
+   "file": "data/independent/00469.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "我一直没搞懂重来到底代表啥意思",
+   "target": "Other",
+   "group": "question",
+   "split": "independent",
+   "uid": "question-2"
+  },
+  {
+   "id": 470,
+   "file": "data/independent/00470.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "我一直没搞懂历史到底代表啥意思",
+   "target": "Other",
+   "group": "question",
+   "split": "independent",
+   "uid": "question-2"
+  },
+  {
+   "id": 471,
+   "file": "data/independent/00471.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "我一直没搞懂新建窗口到底代表啥意思",
+   "target": "Other",
+   "group": "question",
+   "split": "independent",
+   "uid": "question-2"
+  },
+  {
+   "id": 472,
+   "file": "data/independent/00472.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "屏幕上那个查看图标是什么意思啊？",
+   "target": "Other",
+   "group": "question",
+   "split": "independent",
+   "uid": "question-3"
+  },
+  {
+   "id": 473,
+   "file": "data/independent/00473.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "屏幕上那个大小写图标是什么意思啊？",
+   "target": "Other",
+   "group": "question",
+   "split": "independent",
+   "uid": "question-3"
+  },
+  {
+   "id": 474,
+   "file": "data/independent/00474.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "屏幕上那个重来图标是什么意思啊？",
+   "target": "Other",
+   "group": "question",
+   "split": "independent",
+   "uid": "question-3"
+  },
+  {
+   "id": 475,
+   "file": "data/independent/00475.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "屏幕上那个收藏图标是什么意思啊？",
+   "target": "Other",
+   "group": "question",
+   "split": "independent",
+   "uid": "question-3"
+  },
+  {
+   "id": 476,
+   "file": "data/independent/00476.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "帮我看看音量这个键有什么功能",
+   "target": "Other",
+   "group": "question",
+   "split": "independent",
+   "uid": "question-4"
+  },
+  {
+   "id": 477,
+   "file": "data/independent/00477.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "帮我看看确定这个键有什么功能",
+   "target": "Other",
+   "group": "question",
+   "split": "independent",
+   "uid": "question-4"
+  },
+  {
+   "id": 478,
+   "file": "data/independent/00478.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "帮我看看大小这个键有什么功能",
+   "target": "Other",
+   "group": "question",
+   "split": "independent",
+   "uid": "question-4"
+  },
+  {
+   "id": 479,
+   "file": "data/independent/00479.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "帮我看看撤销这个键有什么功能",
+   "target": "Other",
+   "group": "question",
+   "split": "independent",
+   "uid": "question-4"
+  },
+  {
+   "id": 480,
+   "file": "data/independent/00480.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "结束旁边是不是还有个全选？",
+   "target": "Other",
+   "group": "question",
+   "split": "independent",
+   "uid": "question-5"
+  },
+  {
+   "id": 481,
+   "file": "data/independent/00481.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "表单旁边是不是还有个上面？",
+   "target": "Other",
+   "group": "question",
+   "split": "independent",
+   "uid": "question-5"
+  },
+  {
+   "id": 482,
+   "file": "data/independent/00482.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "查找全部旁边是不是还有个背景颜色？",
+   "target": "Other",
+   "group": "question",
+   "split": "independent",
+   "uid": "question-5"
+  },
+  {
+   "id": 483,
+   "file": "data/independent/00483.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "全选旁边是不是还有个运行？",
+   "target": "Other",
+   "group": "question",
+   "split": "independent",
+   "uid": "question-5"
+  },
+  {
+   "id": 484,
+   "file": "data/independent/00484.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "这个刷新是按下去没反应吗？",
+   "target": "Other",
+   "group": "question",
+   "split": "independent",
+   "uid": "question-6"
+  },
+  {
+   "id": 485,
+   "file": "data/independent/00485.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "这个剪切是按下去没反应吗？",
+   "target": "Other",
+   "group": "question",
+   "split": "independent",
+   "uid": "question-6"
+  },
+  {
+   "id": 486,
+   "file": "data/independent/00486.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "这个替换框是按下去没反应吗？",
+   "target": "Other",
+   "group": "question",
+   "split": "independent",
+   "uid": "question-6"
+  },
+  {
+   "id": 487,
+   "file": "data/independent/00487.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "这个查找全部是按下去没反应吗？",
+   "target": "Other",
+   "group": "question",
+   "split": "independent",
+   "uid": "question-6"
+  },
+  {
+   "id": 488,
+   "file": "data/independent/00488.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "对齐和删除哪个更重要一点？",
+   "target": "Other",
+   "group": "question",
+   "split": "independent",
+   "uid": "question-7"
+  },
+  {
+   "id": 489,
+   "file": "data/independent/00489.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "透明度和黄色哪个更重要一点？",
+   "target": "Other",
+   "group": "question",
+   "split": "independent",
+   "uid": "question-7"
+  },
+  {
+   "id": 490,
+   "file": "data/independent/00490.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "全字匹配和确定哪个更重要一点？",
+   "target": "Other",
+   "group": "question",
+   "split": "independent",
+   "uid": "question-7"
+  },
+  {
+   "id": 491,
+   "file": "data/independent/00491.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "查找和图片哪个更重要一点？",
+   "target": "Other",
+   "group": "question",
+   "split": "independent",
+   "uid": "question-7"
+  },
+  {
+   "id": 492,
+   "file": "data/independent/00492.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "前进这个设计看着有点奇怪",
+   "target": "Other",
+   "group": "question",
+   "split": "independent",
+   "uid": "question-8"
+  },
+  {
+   "id": 493,
+   "file": "data/independent/00493.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "下一个这个设计看着有点奇怪",
+   "target": "Other",
+   "group": "question",
+   "split": "independent",
+   "uid": "question-8"
+  },
+  {
+   "id": 494,
+   "file": "data/independent/00494.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "布局这个设计看着有点奇怪",
+   "target": "Other",
+   "group": "question",
+   "split": "independent",
+   "uid": "question-8"
+  },
+  {
+   "id": 495,
+   "file": "data/independent/00495.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "中止这个设计看着有点奇怪",
+   "target": "Other",
+   "group": "question",
+   "split": "independent",
+   "uid": "question-8"
+  },
+  {
+   "id": 496,
+   "file": "data/independent/00496.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "刚升级完地址栏怎么变样了？",
+   "target": "Other",
+   "group": "question",
+   "split": "independent",
+   "uid": "question-9"
+  },
+  {
+   "id": 497,
+   "file": "data/independent/00497.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "刚升级完刷新怎么变样了？",
+   "target": "Other",
+   "group": "question",
+   "split": "independent",
+   "uid": "question-9"
+  },
+  {
+   "id": 498,
+   "file": "data/independent/00498.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "刚升级完打开怎么变样了？",
+   "target": "Other",
+   "group": "question",
+   "split": "independent",
+   "uid": "question-9"
+  },
+  {
+   "id": 499,
+   "file": "data/independent/00499.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "刚升级完替换全部怎么变样了？",
+   "target": "Other",
+   "group": "question",
+   "split": "independent",
+   "uid": "question-9"
+  },
+  {
+   "id": 500,
+   "file": "data/independent/00500.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "重置是不是坏了，点不动",
+   "target": "Other",
+   "group": "question",
+   "split": "independent",
+   "uid": "question-10"
+  },
+  {
+   "id": 501,
+   "file": "data/independent/00501.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "画笔是不是坏了，点不动",
+   "target": "Other",
+   "group": "question",
+   "split": "independent",
+   "uid": "question-10"
+  },
+  {
+   "id": 502,
+   "file": "data/independent/00502.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "下面是不是坏了，点不动",
+   "target": "Other",
+   "group": "question",
+   "split": "independent",
+   "uid": "question-10"
+  },
+  {
+   "id": 503,
+   "file": "data/independent/00503.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "解压是不是坏了，点不动",
+   "target": "Other",
+   "group": "question",
+   "split": "independent",
+   "uid": "question-10"
+  },
+  {
+   "id": 504,
+   "file": "data/independent/00504.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "音频和工具有什么区别？",
+   "target": "Other",
+   "group": "question",
+   "split": "independent",
+   "uid": "question-11"
+  },
+  {
+   "id": 505,
+   "file": "data/independent/00505.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "大小和重置有什么区别？",
+   "target": "Other",
+   "group": "question",
+   "split": "independent",
+   "uid": "question-11"
+  },
+  {
+   "id": 506,
+   "file": "data/independent/00506.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "跳过和暂停有什么区别？",
+   "target": "Other",
+   "group": "question",
+   "split": "independent",
+   "uid": "question-11"
+  },
+  {
+   "id": 507,
+   "file": "data/independent/00507.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "文件和清除有什么区别？",
+   "target": "Other",
+   "group": "question",
+   "split": "independent",
+   "uid": "question-11"
+  },
+  {
+   "id": 508,
+   "file": "data/independent/00508.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "黄色这个功能平时用得多吗？",
+   "target": "Other",
+   "group": "question",
+   "split": "independent",
+   "uid": "question-12"
+  },
+  {
+   "id": 509,
+   "file": "data/independent/00509.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "缩小这个功能平时用得多吗？",
+   "target": "Other",
+   "group": "question",
+   "split": "independent",
+   "uid": "question-12"
+  },
+  {
+   "id": 510,
+   "file": "data/independent/00510.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "查找上一个这个功能平时用得多吗？",
+   "target": "Other",
+   "group": "question",
+   "split": "independent",
+   "uid": "question-12"
+  },
+  {
+   "id": 511,
+   "file": "data/independent/00511.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "重置这个功能平时用得多吗？",
+   "target": "Other",
+   "group": "question",
+   "split": "independent",
+   "uid": "question-12"
+  },
+  {
+   "id": 512,
+   "file": "data/independent/00512.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "布局按钮在屏幕的哪个位置？",
+   "target": "Other",
+   "group": "question",
+   "split": "independent",
+   "uid": "question-13"
+  },
+  {
+   "id": 513,
+   "file": "data/independent/00513.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "新建按钮在屏幕的哪个位置？",
+   "target": "Other",
+   "group": "question",
+   "split": "independent",
+   "uid": "question-13"
+  },
+  {
+   "id": 514,
+   "file": "data/independent/00514.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "退出按钮在屏幕的哪个位置？",
+   "target": "Other",
+   "group": "question",
+   "split": "independent",
+   "uid": "question-13"
+  },
+  {
+   "id": 515,
+   "file": "data/independent/00515.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "打开方式按钮在屏幕的哪个位置？",
+   "target": "Other",
+   "group": "question",
+   "split": "independent",
+   "uid": "question-13"
+  },
+  {
+   "id": 516,
+   "file": "data/independent/00516.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "旋转是不是默认开启的？",
+   "target": "Other",
+   "group": "question",
+   "split": "independent",
+   "uid": "question-14"
+  },
+  {
+   "id": 517,
+   "file": "data/independent/00517.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "更多选项是不是默认开启的？",
+   "target": "Other",
+   "group": "question",
+   "split": "independent",
+   "uid": "question-14"
+  },
+  {
+   "id": 518,
+   "file": "data/independent/00518.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "下一页是不是默认开启的？",
+   "target": "Other",
+   "group": "question",
+   "split": "independent",
+   "uid": "question-14"
+  },
+  {
+   "id": 519,
+   "file": "data/independent/00519.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "上一个是不是默认开启的？",
+   "target": "Other",
+   "group": "question",
+   "split": "independent",
+   "uid": "question-14"
+  },
+  {
+   "id": 520,
+   "file": "data/independent/00520.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "关闭和绿色哪个更好用？",
+   "target": "Other",
+   "group": "question",
+   "split": "independent",
+   "uid": "question-16"
+  },
+  {
+   "id": 521,
+   "file": "data/independent/00521.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "关于和输入框哪个更好用？",
+   "target": "Other",
+   "group": "question",
+   "split": "independent",
+   "uid": "question-16"
+  },
+  {
+   "id": 522,
+   "file": "data/independent/00522.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "计数和后退哪个更好用？",
+   "target": "Other",
+   "group": "question",
+   "split": "independent",
+   "uid": "question-16"
+  },
+  {
+   "id": 523,
+   "file": "data/independent/00523.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "文档和橡皮哪个更好用？",
+   "target": "Other",
+   "group": "question",
+   "split": "independent",
+   "uid": "question-16"
+  },
+  {
+   "id": 524,
+   "file": "data/independent/00524.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "复制这个功能怎么关闭？",
+   "target": "Other",
+   "group": "question",
+   "split": "independent",
+   "uid": "question-17"
+  },
+  {
+   "id": 525,
+   "file": "data/independent/00525.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "全选这个功能怎么关闭？",
+   "target": "Other",
+   "group": "question",
+   "split": "independent",
+   "uid": "question-17"
+  },
+  {
+   "id": 526,
+   "file": "data/independent/00526.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "黄色这个功能怎么关闭？",
+   "target": "Other",
+   "group": "question",
+   "split": "independent",
+   "uid": "question-17"
+  },
+  {
+   "id": 527,
+   "file": "data/independent/00527.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "表格这个功能怎么关闭？",
+   "target": "Other",
+   "group": "question",
+   "split": "independent",
+   "uid": "question-17"
+  },
+  {
+   "id": 528,
+   "file": "data/independent/00528.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "收藏按钮是不是可以自定义？",
+   "target": "Other",
+   "group": "question",
+   "split": "independent",
+   "uid": "question-18"
+  },
+  {
+   "id": 529,
+   "file": "data/independent/00529.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "裁剪按钮是不是可以自定义？",
+   "target": "Other",
+   "group": "question",
+   "split": "independent",
+   "uid": "question-18"
+  },
+  {
+   "id": 530,
+   "file": "data/independent/00530.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "上一个按钮是不是可以自定义？",
+   "target": "Other",
+   "group": "question",
+   "split": "independent",
+   "uid": "question-18"
+  },
+  {
+   "id": 531,
+   "file": "data/independent/00531.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "更多按钮是不是可以自定义？",
+   "target": "Other",
+   "group": "question",
+   "split": "independent",
+   "uid": "question-18"
+  },
+  {
+   "id": 532,
+   "file": "data/independent/00532.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "稍后这个功能在哪里设置？",
+   "target": "Other",
+   "group": "question",
+   "split": "independent",
+   "uid": "question-19"
+  },
+  {
+   "id": 533,
+   "file": "data/independent/00533.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "循环查找这个功能在哪里设置？",
+   "target": "Other",
+   "group": "question",
+   "split": "independent",
+   "uid": "question-19"
+  },
+  {
+   "id": 534,
+   "file": "data/independent/00534.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "加粗这个功能在哪里设置？",
+   "target": "Other",
+   "group": "question",
+   "split": "independent",
+   "uid": "question-19"
+  },
+  {
+   "id": 535,
+   "file": "data/independent/00535.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "关于这个功能在哪里设置？",
+   "target": "Other",
+   "group": "question",
+   "split": "independent",
+   "uid": "question-19"
+  },
+  {
+   "id": 536,
+   "file": "data/independent/00536.wav",
+   "rate": 0,
+   "voice": "Yaoyao",
+   "text": "新建标签页和插入哪个更实用？",
+   "target": "Other",
+   "group": "question",
+   "split": "independent",
+   "uid": "question-20"
+  },
+  {
+   "id": 537,
+   "file": "data/independent/00537.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "大小写和复制哪个更实用？",
+   "target": "Other",
+   "group": "question",
+   "split": "independent",
+   "uid": "question-20"
+  },
+  {
+   "id": 538,
+   "file": "data/independent/00538.wav",
+   "rate": 1,
+   "voice": "Yaoyao",
+   "text": "黄色和工具栏哪个更实用？",
+   "target": "Other",
+   "group": "question",
+   "split": "independent",
+   "uid": "question-20"
+  },
+  {
+   "id": 539,
+   "file": "data/independent/00539.wav",
+   "rate": -1,
+   "voice": "Yaoyao",
+   "text": "文件名和下面哪个更实用？",
+   "target": "Other",
+   "group": "question",
+   "split": "independent",
+   "uid": "question-20"
+  }
+ ]
+}

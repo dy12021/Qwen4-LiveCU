@@ -1,0 +1,11 @@
+--- a/terminal/tools/vision/own/vit_gpu.h
++++ b/terminal/tools/vision/own/vit_gpu.h
+@@ -64,7 +64,7 @@
+     bool load(const Gguf& gg, const VitGeometry& g, int device, int max_patches, std::string& err);
+ 
+     // Same contract as VitRef::encode.
+-    bool encode(const PreparedImage& img, std::vector<float>& rows, int& nx, int& ny, std::string& err);
++    bool encode(const PreparedImage& img, std::vector<float>& rows, int& nx, int& ny, std::string& err, const PreparedImage* older = nullptr);
+ 
+     // Bytes of device memory held now (weights + work buffers).
+     size_t device_bytes() const;

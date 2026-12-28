@@ -1,0 +1,5304 @@
+[
+ {
+  "i": 0,
+  "set": "anchor",
+  "pair": 0,
+  "from_tab": "find",
+  "to_tab": "replace",
+  "width": 0,
+  "phase_ms": 55.957,
+  "source": {
+   "id": 18190,
+   "voice": "Yaoyao",
+   "text": "你帮我点一下替换全部",
+   "lang": "zh",
+   "mode": "direct",
+   "label": "Replace All",
+   "group": "basic",
+   "split": "test"
+  },
+  "signal": "Replace All",
+  "gate": "target",
+  "fps": 15,
+  "correct": true,
+  "hit": true,
+  "trigger": 39800.4910132,
+  "observed": 39800.4963345,
+  "visible_ms": 5.321,
+  "camera_ms": 25.261,
+  "encode_ms": 35.885,
+  "temporal_ms": 0.0,
+  "image_serial": 2,
+  "previous_serial": 1,
+  "prediction": {
+   "tag": 1,
+   "point": [
+    514,
+    100
+   ],
+   "partial": false,
+   "decision_ms": 211.225,
+   "sequence": 2,
+   "current_tokens": 190,
+   "joint_tokens": 0,
+   "output": "833,315",
+   "tokens": [
+    23,
+    18,
+    18,
+    11,
+    18,
+    16,
+    20,
+    248046
+   ],
+   "finish": "stop",
+   "ms": 210.502,
+   "first_ms": 161.392,
+   "n": 266,
+   "reused": 0,
+   "read": 266,
+   "pp_ms": 151.9,
+   "decode_ms": 56.0,
+   "audio_tokens": 2,
+   "vision_tokens": 190,
+   "audio_keys": [
+    "85aed2194885cc"
+   ],
+   "image_keys": [
+    "6dfa4b58e3a30f"
+   ],
+   "pin": 0,
+   "prior_turns": 0
+  },
+  "captured": 39800.5215953,
+  "visual_ready": 39800.5617994,
+  "proposal_ready": 39800.7732405,
+  "box": [
+   447,
+   91,
+   584,
+   114
+  ],
+  "event": {
+   "start": 39800.7863354,
+   "press": 39800.7863915,
+   "release": 39800.7869262,
+   "returned": 39800.789677,
+   "at": [
+    514,
+    100
+   ],
+   "client": [
+    67,
+    9
+   ],
+   "child": 1446248,
+   "check_ms": 10.513,
+   "check_reads": 1
+  },
+  "outcome": {
+   "effect": true,
+   "before": {
+    "selection": [
+     28,
+     32
+    ],
+    "length": 121
+   },
+   "after": {
+    "selection": [
+     28,
+     28
+    ],
+    "length": 129,
+    "visible": true,
+    "status": ""
+   },
+   "ack": 39800.7903057
+  },
+  "change_ms": 293.343,
+  "trigger_ms": 298.664,
+  "before": "watchRelease_000_previous.png",
+  "screen": "watchRelease_000.png",
+  "video_stats": {
+   "captures": 9,
+   "encoded": 2,
+   "joint": 0,
+   "coalesced": 0,
+   "duplicate": 5,
+   "failures": 0
+  }
+ },
+ {
+  "i": 1,
+  "set": "paired",
+  "pair": 0,
+  "from_tab": "find",
+  "to_tab": "replace",
+  "width": 0,
+  "phase_ms": 55.957,
+  "source": {
+   "id": 18190,
+   "voice": "Yaoyao",
+   "text": "你帮我点一下替换全部",
+   "lang": "zh",
+   "mode": "direct",
+   "label": "Replace All",
+   "group": "basic",
+   "split": "test"
+  },
+  "signal": "Replace All",
+  "gate": "target",
+  "fps": 15,
+  "correct": true,
+  "hit": true,
+  "trigger": 39801.0454612,
+  "observed": 39801.0506638,
+  "visible_ms": 5.203,
+  "camera_ms": 34.149,
+  "encode_ms": 35.915,
+  "temporal_ms": 14.704,
+  "image_serial": 2,
+  "previous_serial": 1,
+  "prediction": {
+   "tag": 1,
+   "point": [
+    513,
+    100
+   ],
+   "partial": false,
+   "decision_ms": 286.9,
+   "sequence": 2,
+   "current_tokens": 190,
+   "joint_tokens": 50,
+   "output": "x,y: 831,315",
+   "tokens": [
+    87,
+    7127,
+    25,
+    220,
+    23,
+    18,
+    16,
+    11,
+    18,
+    16,
+    20,
+    248046
+   ],
+   "finish": "stop",
+   "ms": 285.797,
+   "first_ms": 206.919,
+   "n": 334,
+   "reused": 0,
+   "read": 334,
+   "pp_ms": 197.2,
+   "decode_ms": 85.2,
+   "audio_tokens": 2,
+   "vision_tokens": 240,
+   "audio_keys": [
+    "85aed2194885cc"
+   ],
+   "image_keys": [
+    "1ab574a28b2bc4",
+    "6dfa4b58e3a30f"
+   ],
+   "pin": 0,
+   "prior_turns": 0
+  },
+  "captured": 39801.084813,
+  "visual_ready": 39801.1405612,
+  "proposal_ready": 39801.4276613,
+  "box": [
+   447,
+   91,
+   584,
+   114
+  ],
+  "event": {
+   "start": 39801.4419876,
+   "press": 39801.4421392,
+   "release": 39801.4427373,
+   "returned": 39801.4452697,
+   "at": [
+    513,
+    100
+   ],
+   "client": [
+    66,
+    9
+   ],
+   "child": 1446248,
+   "check_ms": 11.701,
+   "check_reads": 1
+  },
+  "outcome": {
+   "effect": true,
+   "before": {
+    "selection": [
+     28,
+     32
+    ],
+    "length": 121
+   },
+   "after": {
+    "selection": [
+     28,
+     28
+    ],
+    "length": 129,
+    "visible": true,
+    "status": ""
+   },
+   "ack": 39801.4459892
+  },
+  "change_ms": 394.606,
+  "trigger_ms": 399.808,
+  "before": "watchRelease_001_previous.png",
+  "screen": "watchRelease_001.png",
+  "video_stats": {
+   "captures": 10,
+   "encoded": 2,
+   "joint": 1,
+   "coalesced": 0,
+   "duplicate": 6,
+   "failures": 0
+  }
+ },
+ {
+  "i": 2,
+  "set": "paired",
+  "pair": 1,
+  "from_tab": "replace",
+  "to_tab": "find",
+  "width": 0,
+  "phase_ms": 28.664,
+  "source": {
+   "id": 18091,
+   "voice": "Yaoyao",
+   "text": "计数",
+   "lang": "zh",
+   "mode": "direct",
+   "label": "Count",
+   "group": "basic",
+   "split": "test"
+  },
+  "signal": "Count",
+  "gate": "target",
+  "fps": 15,
+  "correct": true,
+  "hit": true,
+  "trigger": 39801.7056018,
+  "observed": 39801.7108061,
+  "visible_ms": 5.204,
+  "camera_ms": 60.497,
+  "encode_ms": 36.104,
+  "temporal_ms": 13.8,
+  "image_serial": 2,
+  "previous_serial": 1,
+  "prediction": {
+   "tag": 1,
+   "point": [
+    511,
+    74
+   ],
+   "partial": false,
+   "decision_ms": 203.198,
+   "sequence": 2,
+   "current_tokens": 190,
+   "joint_tokens": 50,
+   "output": "828,231",
+   "tokens": [
+    23,
+    17,
+    23,
+    11,
+    17,
+    18,
+    16,
+    248046
+   ],
+   "finish": "stop",
+   "ms": 202.298,
+   "first_ms": 154.824,
+   "n": 333,
+   "reused": 0,
+   "read": 333,
+   "pp_ms": 145.3,
+   "decode_ms": 53.9,
+   "audio_tokens": 1,
+   "vision_tokens": 240,
+   "audio_keys": [
+    "0fc0db54b92677"
+   ],
+   "image_keys": [
+    "b802fac99ed5d2",
+    "c84c96b26d93e8"
+   ],
+   "pin": 0,
+   "prior_turns": 0
+  },
+  "captured": 39801.771303,
+  "visual_ready": 39801.8266789,
+  "proposal_ready": 39802.0300596,
+  "box": [
+   447,
+   62,
+   584,
+   85
+  ],
+  "event": {
+   "start": 39802.0431835,
+   "press": 39802.0432397,
+   "release": 39802.0437418,
+   "returned": 39802.0450837,
+   "at": [
+    511,
+    74
+   ],
+   "client": [
+    64,
+    12
+   ],
+   "child": 1315180,
+   "check_ms": 10.011,
+   "check_reads": 1
+  },
+  "outcome": {
+   "effect": true,
+   "before": {
+    "selection": [
+     28,
+     32
+    ],
+    "length": 121
+   },
+   "after": {
+    "selection": [
+     28,
+     32
+    ],
+    "length": 121,
+    "visible": true,
+    "status": "",
+    "changed_status_pixels": 535
+   },
+   "ack": 39802.0553632
+  },
+  "change_ms": 334.278,
+  "trigger_ms": 339.482,
+  "before": "watchRelease_002_previous.png",
+  "screen": "watchRelease_002.png",
+  "video_stats": {
+   "captures": 9,
+   "encoded": 2,
+   "joint": 1,
+   "coalesced": 0,
+   "duplicate": 5,
+   "failures": 0
+  }
+ },
+ {
+  "i": 3,
+  "set": "anchor",
+  "pair": 1,
+  "from_tab": "replace",
+  "to_tab": "find",
+  "width": 0,
+  "phase_ms": 28.664,
+  "source": {
+   "id": 18091,
+   "voice": "Yaoyao",
+   "text": "计数",
+   "lang": "zh",
+   "mode": "direct",
+   "label": "Count",
+   "group": "basic",
+   "split": "test"
+  },
+  "signal": "Count",
+  "gate": "target",
+  "fps": 15,
+  "correct": true,
+  "hit": true,
+  "trigger": 39802.2855519,
+  "observed": 39802.2906913,
+  "visible_ms": 5.139,
+  "camera_ms": 60.704,
+  "encode_ms": 35.645,
+  "temporal_ms": 0.0,
+  "image_serial": 2,
+  "previous_serial": 1,
+  "prediction": {
+   "tag": 1,
+   "point": [
+    516,
+    74
+   ],
+   "partial": false,
+   "decision_ms": 198.762,
+   "sequence": 2,
+   "current_tokens": 190,
+   "joint_tokens": 0,
+   "output": "836,233",
+   "tokens": [
+    23,
+    18,
+    21,
+    11,
+    17,
+    18,
+    18,
+    248046
+   ],
+   "finish": "stop",
+   "ms": 198.031,
+   "first_ms": 146.463,
+   "n": 265,
+   "reused": 0,
+   "read": 265,
+   "pp_ms": 137.5,
+   "decode_ms": 58.0,
+   "audio_tokens": 1,
+   "vision_tokens": 190,
+   "audio_keys": [
+    "0fc0db54b92677"
+   ],
+   "image_keys": [
+    "c84c96b26d93e8"
+   ],
+   "pin": 0,
+   "prior_turns": 0
+  },
+  "captured": 39802.351395,
+  "visual_ready": 39802.3910764,
+  "proposal_ready": 39802.590031,
+  "box": [
+   447,
+   62,
+   584,
+   85
+  ],
+  "event": {
+   "start": 39802.603016,
+   "press": 39802.6030669,
+   "release": 39802.6036427,
+   "returned": 39802.6047861,
+   "at": [
+    516,
+    74
+   ],
+   "client": [
+    69,
+    12
+   ],
+   "child": 1315180,
+   "check_ms": 10.006,
+   "check_reads": 1
+  },
+  "outcome": {
+   "effect": true,
+   "before": {
+    "selection": [
+     28,
+     32
+    ],
+    "length": 121
+   },
+   "after": {
+    "selection": [
+     28,
+     32
+    ],
+    "length": 121,
+    "visible": true,
+    "status": "",
+    "changed_status_pixels": 535
+   },
+   "ack": 39802.615451
+  },
+  "change_ms": 314.095,
+  "trigger_ms": 319.234,
+  "before": "watchRelease_003_previous.png",
+  "screen": "watchRelease_003.png",
+  "video_stats": {
+   "captures": 9,
+   "encoded": 2,
+   "joint": 0,
+   "coalesced": 0,
+   "duplicate": 5,
+   "failures": 0
+  }
+ },
+ {
+  "i": 4,
+  "set": "anchor",
+  "pair": 2,
+  "from_tab": "find",
+  "to_tab": "replace",
+  "width": 0,
+  "phase_ms": 71.704,
+  "source": {
+   "id": 18038,
+   "voice": "Yaoyao",
+   "text": "你帮我点一下替换",
+   "lang": "zh",
+   "mode": "direct",
+   "label": "Replace",
+   "group": "basic",
+   "split": "test"
+  },
+  "signal": "Replace",
+  "gate": "target",
+  "fps": 15,
+  "correct": true,
+  "hit": true,
+  "trigger": 39802.8963435,
+  "observed": 39802.9007429,
+  "visible_ms": 4.399,
+  "camera_ms": 27.952,
+  "encode_ms": 36.082,
+  "temporal_ms": 0.0,
+  "image_serial": 2,
+  "previous_serial": 1,
+  "prediction": {
+   "tag": 1,
+   "point": [
+    514,
+    74
+   ],
+   "partial": false,
+   "decision_ms": 197.52,
+   "sequence": 2,
+   "current_tokens": 190,
+   "joint_tokens": 0,
+   "output": "833,231",
+   "tokens": [
+    23,
+    18,
+    18,
+    11,
+    17,
+    18,
+    16,
+    248046
+   ],
+   "finish": "stop",
+   "ms": 196.817,
+   "first_ms": 148.554,
+   "n": 265,
+   "reused": 0,
+   "read": 265,
+   "pp_ms": 139.7,
+   "decode_ms": 54.7,
+   "audio_tokens": 1,
+   "vision_tokens": 190,
+   "audio_keys": [
+    "2db007af4e6fef"
+   ],
+   "image_keys": [
+    "6dfa4b58e3a30f"
+   ],
+   "pin": 0,
+   "prior_turns": 0
+  },
+  "captured": 39802.9286953,
+  "visual_ready": 39802.9688518,
+  "proposal_ready": 39803.1666205,
+  "box": [
+   447,
+   62,
+   584,
+   85
+  ],
+  "event": {
+   "start": 39803.1807856,
+   "press": 39803.1808378,
+   "release": 39803.1813363,
+   "returned": 39803.183427,
+   "at": [
+    514,
+    74
+   ],
+   "client": [
+    67,
+    12
+   ],
+   "child": 1315192,
+   "check_ms": 11.798,
+   "check_reads": 1
+  },
+  "outcome": {
+   "effect": true,
+   "before": {
+    "selection": [
+     28,
+     32
+    ],
+    "length": 121
+   },
+   "after": {
+    "selection": [
+     42,
+     46
+    ],
+    "length": 123,
+    "visible": true,
+    "status": ""
+   },
+   "ack": 39803.1842965
+  },
+  "change_ms": 282.684,
+  "trigger_ms": 287.084,
+  "before": "watchRelease_004_previous.png",
+  "screen": "watchRelease_004.png",
+  "video_stats": {
+   "captures": 9,
+   "encoded": 2,
+   "joint": 0,
+   "coalesced": 0,
+   "duplicate": 5,
+   "failures": 0
+  }
+ },
+ {
+  "i": 5,
+  "set": "paired",
+  "pair": 2,
+  "from_tab": "find",
+  "to_tab": "replace",
+  "width": 0,
+  "phase_ms": 71.704,
+  "source": {
+   "id": 18038,
+   "voice": "Yaoyao",
+   "text": "你帮我点一下替换",
+   "lang": "zh",
+   "mode": "direct",
+   "label": "Replace",
+   "group": "basic",
+   "split": "test"
+  },
+  "signal": "Replace",
+  "gate": "target",
+  "fps": 15,
+  "correct": true,
+  "hit": true,
+  "trigger": 39803.4638423,
+  "observed": 39803.469008,
+  "visible_ms": 5.166,
+  "camera_ms": 84.398,
+  "encode_ms": 36.17,
+  "temporal_ms": 13.824,
+  "image_serial": 2,
+  "previous_serial": 1,
+  "prediction": {
+   "tag": 1,
+   "point": [
+    514,
+    72
+   ],
+   "partial": false,
+   "decision_ms": 238.582,
+   "sequence": 2,
+   "current_tokens": 190,
+   "joint_tokens": 50,
+   "output": "x:833, y:226",
+   "tokens": [
+    87,
+    25,
+    23,
+    18,
+    18,
+    11,
+    374,
+    25,
+    17,
+    17,
+    21,
+    248046
+   ],
+   "finish": "stop",
+   "ms": 237.522,
+   "first_ms": 161.669,
+   "n": 333,
+   "reused": 0,
+   "read": 333,
+   "pp_ms": 152.2,
+   "decode_ms": 82.2,
+   "audio_tokens": 1,
+   "vision_tokens": 240,
+   "audio_keys": [
+    "2db007af4e6fef"
+   ],
+   "image_keys": [
+    "1ab574a28b2bc4",
+    "6dfa4b58e3a30f"
+   ],
+   "pin": 0,
+   "prior_turns": 0
+  },
+  "captured": 39803.5534056,
+  "visual_ready": 39803.608495,
+  "proposal_ready": 39803.847252,
+  "box": [
+   447,
+   62,
+   584,
+   85
+  ],
+  "event": {
+   "start": 39803.869117,
+   "press": 39803.8692139,
+   "release": 39803.8696748,
+   "returned": 39803.8719281,
+   "at": [
+    514,
+    72
+   ],
+   "client": [
+    67,
+    10
+   ],
+   "child": 1315192,
+   "check_ms": 18.866,
+   "check_reads": 1
+  },
+  "outcome": {
+   "effect": true,
+   "before": {
+    "selection": [
+     28,
+     32
+    ],
+    "length": 121
+   },
+   "after": {
+    "selection": [
+     42,
+     46
+    ],
+    "length": 123,
+    "visible": true,
+    "status": ""
+   },
+   "ack": 39803.8728474
+  },
+  "change_ms": 402.92,
+  "trigger_ms": 408.086,
+  "before": "watchRelease_005_previous.png",
+  "screen": "watchRelease_005.png",
+  "video_stats": {
+   "captures": 11,
+   "encoded": 2,
+   "joint": 1,
+   "coalesced": 0,
+   "duplicate": 7,
+   "failures": 0
+  }
+ },
+ {
+  "i": 6,
+  "set": "paired",
+  "pair": 3,
+  "from_tab": "replace",
+  "to_tab": "find",
+  "width": 0,
+  "phase_ms": 25.02,
+  "source": {
+   "id": 18187,
+   "voice": "Yaoyao",
+   "text": "查找下一个",
+   "lang": "zh",
+   "mode": "direct",
+   "label": "Find Next",
+   "group": "basic",
+   "split": "test"
+  },
+  "signal": "Find Next",
+  "gate": "target",
+  "fps": 15,
+  "correct": true,
+  "hit": true,
+  "trigger": 39804.1186011,
+  "observed": 39804.1232803,
+  "visible_ms": 4.679,
+  "camera_ms": 67.986,
+  "encode_ms": 36.199,
+  "temporal_ms": 13.818,
+  "image_serial": 2,
+  "previous_serial": 1,
+  "prediction": {
+   "tag": 1,
+   "point": [
+    523,
+    45
+   ],
+   "partial": false,
+   "decision_ms": 216.277,
+   "sequence": 2,
+   "current_tokens": 190,
+   "joint_tokens": 50,
+   "output": "847,142",
+   "tokens": [
+    23,
+    19,
+    22,
+    11,
+    16,
+    19,
+    17,
+    248046
+   ],
+   "finish": "stop",
+   "ms": 215.403,
+   "first_ms": 165.264,
+   "n": 334,
+   "reused": 0,
+   "read": 334,
+   "pp_ms": 153.2,
+   "decode_ms": 59.1,
+   "audio_tokens": 2,
+   "vision_tokens": 240,
+   "audio_keys": [
+    "47104e248b1411"
+   ],
+   "image_keys": [
+    "b802fac99ed5d2",
+    "c84c96b26d93e8"
+   ],
+   "pin": 0,
+   "prior_turns": 0
+  },
+  "captured": 39804.1912659,
+  "visual_ready": 39804.2462496,
+  "proposal_ready": 39804.4627141,
+  "box": [
+   447,
+   33,
+   584,
+   56
+  ],
+  "event": {
+   "start": 39804.4751233,
+   "press": 39804.4751955,
+   "release": 39804.4756071,
+   "returned": 39804.4763879,
+   "at": [
+    523,
+    45
+   ],
+   "client": [
+    76,
+    12
+   ],
+   "child": 15139506,
+   "check_ms": 10.0,
+   "check_reads": 1
+  },
+  "outcome": {
+   "effect": true,
+   "before": {
+    "selection": [
+     28,
+     32
+    ],
+    "length": 121
+   },
+   "after": {
+    "selection": [
+     40,
+     44
+    ],
+    "length": 121,
+    "visible": true,
+    "status": ""
+   },
+   "ack": 39804.4776555
+  },
+  "change_ms": 353.108,
+  "trigger_ms": 357.787,
+  "before": "watchRelease_006_previous.png",
+  "screen": "watchRelease_006.png",
+  "video_stats": {
+   "captures": 9,
+   "encoded": 2,
+   "joint": 1,
+   "coalesced": 0,
+   "duplicate": 5,
+   "failures": 0
+  }
+ },
+ {
+  "i": 7,
+  "set": "anchor",
+  "pair": 3,
+  "from_tab": "replace",
+  "to_tab": "find",
+  "width": 0,
+  "phase_ms": 25.02,
+  "source": {
+   "id": 18187,
+   "voice": "Yaoyao",
+   "text": "查找下一个",
+   "lang": "zh",
+   "mode": "direct",
+   "label": "Find Next",
+   "group": "basic",
+   "split": "test"
+  },
+  "signal": "Find Next",
+  "gate": "target",
+  "fps": 15,
+  "correct": true,
+  "hit": true,
+  "trigger": 39804.7257224,
+  "observed": 39804.7309255,
+  "visible_ms": 5.203,
+  "camera_ms": 65.363,
+  "encode_ms": 36.004,
+  "temporal_ms": 0.0,
+  "image_serial": 2,
+  "previous_serial": 1,
+  "prediction": {
+   "tag": 1,
+   "point": [
+    523,
+    45
+   ],
+   "partial": false,
+   "decision_ms": 210.591,
+   "sequence": 2,
+   "current_tokens": 190,
+   "joint_tokens": 0,
+   "output": "847,142",
+   "tokens": [
+    23,
+    19,
+    22,
+    11,
+    16,
+    19,
+    17,
+    248046
+   ],
+   "finish": "stop",
+   "ms": 209.889,
+   "first_ms": 161.691,
+   "n": 266,
+   "reused": 0,
+   "read": 266,
+   "pp_ms": 152.6,
+   "decode_ms": 54.8,
+   "audio_tokens": 2,
+   "vision_tokens": 190,
+   "audio_keys": [
+    "47104e248b1411"
+   ],
+   "image_keys": [
+    "c84c96b26d93e8"
+   ],
+   "pin": 0,
+   "prior_turns": 0
+  },
+  "captured": 39804.7962882,
+  "visual_ready": 39804.8364085,
+  "proposal_ready": 39805.0471941,
+  "box": [
+   447,
+   33,
+   584,
+   56
+  ],
+  "event": {
+   "start": 39805.0595956,
+   "press": 39805.0597041,
+   "release": 39805.0600989,
+   "returned": 39805.0608361,
+   "at": [
+    523,
+    45
+   ],
+   "client": [
+    76,
+    12
+   ],
+   "child": 15139506,
+   "check_ms": 9.903,
+   "check_reads": 1
+  },
+  "outcome": {
+   "effect": true,
+   "before": {
+    "selection": [
+     28,
+     32
+    ],
+    "length": 121
+   },
+   "after": {
+    "selection": [
+     40,
+     44
+    ],
+    "length": 121,
+    "visible": true,
+    "status": ""
+   },
+   "ack": 39805.0620534
+  },
+  "change_ms": 329.911,
+  "trigger_ms": 335.114,
+  "before": "watchRelease_007_previous.png",
+  "screen": "watchRelease_007.png",
+  "video_stats": {
+   "captures": 9,
+   "encoded": 2,
+   "joint": 0,
+   "coalesced": 0,
+   "duplicate": 5,
+   "failures": 0
+  }
+ },
+ {
+  "i": 8,
+  "set": "anchor",
+  "pair": 4,
+  "from_tab": "find",
+  "to_tab": "replace",
+  "width": 1,
+  "phase_ms": 69.302,
+  "source": {
+   "id": 18191,
+   "voice": "Yaoyao",
+   "text": "替换全部",
+   "lang": "zh",
+   "mode": "direct",
+   "label": "Replace All",
+   "group": "basic",
+   "split": "test"
+  },
+  "signal": "Replace All",
+  "gate": "target",
+  "fps": 15,
+  "correct": true,
+  "hit": true,
+  "trigger": 39805.3625014,
+  "observed": 39805.3676195,
+  "visible_ms": 5.118,
+  "camera_ms": 107.257,
+  "encode_ms": 41.572,
+  "temporal_ms": 0.0,
+  "image_serial": 2,
+  "previous_serial": 1,
+  "prediction": {
+   "tag": 1,
+   "point": [
+    602,
+    101
+   ],
+   "partial": false,
+   "decision_ms": 247.362,
+   "sequence": 2,
+   "current_tokens": 220,
+   "joint_tokens": 0,
+   "output": "852,318",
+   "tokens": [
+    23,
+    20,
+    17,
+    11,
+    18,
+    16,
+    23,
+    248046
+   ],
+   "finish": "stop",
+   "ms": 246.559,
+   "first_ms": 183.927,
+   "n": 296,
+   "reused": 0,
+   "read": 296,
+   "pp_ms": 172.0,
+   "decode_ms": 71.8,
+   "audio_tokens": 2,
+   "vision_tokens": 220,
+   "audio_keys": [
+    "97acdee47a9602"
+   ],
+   "image_keys": [
+    "697894b5685fe0"
+   ],
+   "pin": 0,
+   "prior_turns": 0
+  },
+  "captured": 39805.474877,
+  "visual_ready": 39805.5210562,
+  "proposal_ready": 39805.76864,
+  "box": [
+   537,
+   91,
+   674,
+   114
+  ],
+  "event": {
+   "start": 39805.7831383,
+   "press": 39805.7832256,
+   "release": 39805.7838339,
+   "returned": 39805.7863941,
+   "at": [
+    602,
+    101
+   ],
+   "client": [
+    65,
+    10
+   ],
+   "child": 1446248,
+   "check_ms": 11.828,
+   "check_reads": 1
+  },
+  "outcome": {
+   "effect": true,
+   "before": {
+    "selection": [
+     28,
+     32
+    ],
+    "length": 121
+   },
+   "after": {
+    "selection": [
+     28,
+     28
+    ],
+    "length": 129,
+    "visible": true,
+    "status": ""
+   },
+   "ack": 39805.7870406
+  },
+  "change_ms": 418.775,
+  "trigger_ms": 423.893,
+  "before": "watchRelease_008_previous.png",
+  "screen": "watchRelease_008.png",
+  "video_stats": {
+   "captures": 11,
+   "encoded": 2,
+   "joint": 0,
+   "coalesced": 0,
+   "duplicate": 7,
+   "failures": 0
+  }
+ },
+ {
+  "i": 9,
+  "set": "paired",
+  "pair": 4,
+  "from_tab": "find",
+  "to_tab": "replace",
+  "width": 1,
+  "phase_ms": 69.302,
+  "source": {
+   "id": 18191,
+   "voice": "Yaoyao",
+   "text": "替换全部",
+   "lang": "zh",
+   "mode": "direct",
+   "label": "Replace All",
+   "group": "basic",
+   "split": "test"
+  },
+  "signal": "Replace All",
+  "gate": "target",
+  "fps": 15,
+  "correct": true,
+  "hit": true,
+  "trigger": 39806.0638282,
+  "observed": 39806.093044,
+  "visible_ms": 29.216,
+  "camera_ms": 11.296,
+  "encode_ms": 40.895,
+  "temporal_ms": 12.62,
+  "image_serial": 2,
+  "previous_serial": 1,
+  "prediction": {
+   "tag": 1,
+   "point": [
+    600,
+    101
+   ],
+   "partial": false,
+   "decision_ms": 238.996,
+   "sequence": 2,
+   "current_tokens": 220,
+   "joint_tokens": 50,
+   "output": "x:848,y:318",
+   "tokens": [
+    87,
+    25,
+    23,
+    19,
+    23,
+    7127,
+    25,
+    18,
+    16,
+    23,
+    248046
+   ],
+   "finish": "stop",
+   "ms": 238.044,
+   "first_ms": 167.627,
+   "n": 364,
+   "reused": 0,
+   "read": 364,
+   "pp_ms": 157.5,
+   "decode_ms": 76.9,
+   "audio_tokens": 2,
+   "vision_tokens": 270,
+   "audio_keys": [
+    "97acdee47a9602"
+   ],
+   "image_keys": [
+    "5388f72b804420",
+    "697894b5685fe0"
+   ],
+   "pin": 0,
+   "prior_turns": 0
+  },
+  "captured": 39806.1043396,
+  "visual_ready": 39806.1635546,
+  "proposal_ready": 39806.4027278,
+  "box": [
+   537,
+   91,
+   674,
+   114
+  ],
+  "event": {
+   "start": 39806.4170882,
+   "press": 39806.4171579,
+   "release": 39806.4176499,
+   "returned": 39806.4203391,
+   "at": [
+    600,
+    101
+   ],
+   "client": [
+    63,
+    10
+   ],
+   "child": 1446248,
+   "check_ms": 11.81,
+   "check_reads": 1
+  },
+  "outcome": {
+   "effect": true,
+   "before": {
+    "selection": [
+     28,
+     32
+    ],
+    "length": 121
+   },
+   "after": {
+    "selection": [
+     28,
+     28
+    ],
+    "length": 129,
+    "visible": true,
+    "status": ""
+   },
+   "ack": 39806.4210049
+  },
+  "change_ms": 327.295,
+  "trigger_ms": 356.511,
+  "before": "watchRelease_009_previous.png",
+  "screen": "watchRelease_009.png",
+  "video_stats": {
+   "captures": 10,
+   "encoded": 2,
+   "joint": 1,
+   "coalesced": 0,
+   "duplicate": 6,
+   "failures": 0
+  }
+ },
+ {
+  "i": 10,
+  "set": "paired",
+  "pair": 5,
+  "from_tab": "replace",
+  "to_tab": "find",
+  "width": 1,
+  "phase_ms": 45.107,
+  "source": {
+   "id": 18090,
+   "voice": "Yaoyao",
+   "text": "你帮我点一下计数",
+   "lang": "zh",
+   "mode": "direct",
+   "label": "Count",
+   "group": "basic",
+   "split": "test"
+  },
+  "signal": "Count",
+  "gate": "target",
+  "fps": 15,
+  "correct": true,
+  "hit": true,
+  "trigger": 39806.6853311,
+  "observed": 39806.6901544,
+  "visible_ms": 4.823,
+  "camera_ms": 35.6,
+  "encode_ms": 40.742,
+  "temporal_ms": 12.511,
+  "image_serial": 2,
+  "previous_serial": 1,
+  "prediction": {
+   "tag": 1,
+   "point": [
+    600,
+    71
+   ],
+   "partial": false,
+   "decision_ms": 207.813,
+   "sequence": 2,
+   "current_tokens": 220,
+   "joint_tokens": 50,
+   "output": "848,222",
+   "tokens": [
+    23,
+    19,
+    23,
+    11,
+    17,
+    17,
+    17,
+    248046
+   ],
+   "finish": "stop",
+   "ms": 206.865,
+   "first_ms": 159.413,
+   "n": 363,
+   "reused": 0,
+   "read": 363,
+   "pp_ms": 149.4,
+   "decode_ms": 54.1,
+   "audio_tokens": 1,
+   "vision_tokens": 270,
+   "audio_keys": [
+    "8034ae0e9fc95d"
+   ],
+   "image_keys": [
+    "f7985fe7979100",
+    "c1ffdb524baeac"
+   ],
+   "pin": 0,
+   "prior_turns": 0
+  },
+  "captured": 39806.7257544,
+  "visual_ready": 39806.7843923,
+  "proposal_ready": 39806.9924233,
+  "box": [
+   537,
+   62,
+   674,
+   85
+  ],
+  "event": {
+   "start": 39807.0058194,
+   "press": 39807.0058629,
+   "release": 39807.0064401,
+   "returned": 39807.0076107,
+   "at": [
+    600,
+    71
+   ],
+   "client": [
+    63,
+    9
+   ],
+   "child": 1315180,
+   "check_ms": 10.045,
+   "check_reads": 1
+  },
+  "outcome": {
+   "effect": true,
+   "before": {
+    "selection": [
+     28,
+     32
+    ],
+    "length": 121
+   },
+   "after": {
+    "selection": [
+     28,
+     32
+    ],
+    "length": 121,
+    "visible": true,
+    "status": "",
+    "changed_status_pixels": 535
+   },
+   "ack": 39807.0174125
+  },
+  "change_ms": 317.456,
+  "trigger_ms": 322.28,
+  "before": "watchRelease_010_previous.png",
+  "screen": "watchRelease_010.png",
+  "video_stats": {
+   "captures": 9,
+   "encoded": 2,
+   "joint": 1,
+   "coalesced": 0,
+   "duplicate": 5,
+   "failures": 0
+  }
+ },
+ {
+  "i": 11,
+  "set": "anchor",
+  "pair": 5,
+  "from_tab": "replace",
+  "to_tab": "find",
+  "width": 1,
+  "phase_ms": 45.107,
+  "source": {
+   "id": 18090,
+   "voice": "Yaoyao",
+   "text": "你帮我点一下计数",
+   "lang": "zh",
+   "mode": "direct",
+   "label": "Count",
+   "group": "basic",
+   "split": "test"
+  },
+  "signal": "Count",
+  "gate": "target",
+  "fps": 15,
+  "correct": true,
+  "hit": true,
+  "trigger": 39807.2870662,
+  "observed": 39807.2919559,
+  "visible_ms": 4.89,
+  "camera_ms": 41.47,
+  "encode_ms": 40.971,
+  "temporal_ms": 0.0,
+  "image_serial": 2,
+  "previous_serial": 1,
+  "prediction": {
+   "tag": 1,
+   "point": [
+    604,
+    72
+   ],
+   "partial": false,
+   "decision_ms": 200.807,
+   "sequence": 2,
+   "current_tokens": 220,
+   "joint_tokens": 0,
+   "output": "855,226",
+   "tokens": [
+    23,
+    20,
+    20,
+    11,
+    17,
+    17,
+    21,
+    248046
+   ],
+   "finish": "stop",
+   "ms": 199.957,
+   "first_ms": 151.814,
+   "n": 295,
+   "reused": 0,
+   "read": 295,
+   "pp_ms": 142.7,
+   "decode_ms": 54.5,
+   "audio_tokens": 1,
+   "vision_tokens": 220,
+   "audio_keys": [
+    "8034ae0e9fc95d"
+   ],
+   "image_keys": [
+    "c1ffdb524baeac"
+   ],
+   "pin": 0,
+   "prior_turns": 0
+  },
+  "captured": 39807.3334262,
+  "visual_ready": 39807.3788142,
+  "proposal_ready": 39807.5798368,
+  "box": [
+   537,
+   62,
+   674,
+   85
+  ],
+  "event": {
+   "start": 39807.592641,
+   "press": 39807.5927393,
+   "release": 39807.593187,
+   "returned": 39807.5949906,
+   "at": [
+    604,
+    72
+   ],
+   "client": [
+    67,
+    10
+   ],
+   "child": 1315180,
+   "check_ms": 9.528,
+   "check_reads": 1
+  },
+  "outcome": {
+   "effect": true,
+   "before": {
+    "selection": [
+     28,
+     32
+    ],
+    "length": 121
+   },
+   "after": {
+    "selection": [
+     28,
+     32
+    ],
+    "length": 121,
+    "visible": true,
+    "status": "",
+    "changed_status_pixels": 535
+   },
+   "ack": 39807.6058201
+  },
+  "change_ms": 303.035,
+  "trigger_ms": 307.924,
+  "before": "watchRelease_011_previous.png",
+  "screen": "watchRelease_011.png",
+  "video_stats": {
+   "captures": 9,
+   "encoded": 2,
+   "joint": 0,
+   "coalesced": 0,
+   "duplicate": 5,
+   "failures": 0
+  }
+ },
+ {
+  "i": 12,
+  "set": "anchor",
+  "pair": 6,
+  "from_tab": "find",
+  "to_tab": "replace",
+  "width": 1,
+  "phase_ms": 46.265,
+  "source": {
+   "id": 18039,
+   "voice": "Yaoyao",
+   "text": "替换",
+   "lang": "zh",
+   "mode": "direct",
+   "label": "Replace",
+   "group": "basic",
+   "split": "test"
+  },
+  "signal": "Replace",
+  "gate": "target",
+  "fps": 15,
+  "correct": true,
+  "hit": true,
+  "trigger": 39807.8785369,
+  "observed": 39807.8840757,
+  "visible_ms": 5.539,
+  "camera_ms": 29.396,
+  "encode_ms": 40.96,
+  "temporal_ms": 0.0,
+  "image_serial": 2,
+  "previous_serial": 1,
+  "prediction": {
+   "tag": 1,
+   "point": [
+    602,
+    71
+   ],
+   "partial": false,
+   "decision_ms": 199.487,
+   "sequence": 2,
+   "current_tokens": 220,
+   "joint_tokens": 0,
+   "output": "852,222",
+   "tokens": [
+    23,
+    20,
+    17,
+    11,
+    17,
+    17,
+    17,
+    248046
+   ],
+   "finish": "stop",
+   "ms": 198.705,
+   "first_ms": 151.337,
+   "n": 295,
+   "reused": 0,
+   "read": 295,
+   "pp_ms": 142.1,
+   "decode_ms": 53.8,
+   "audio_tokens": 1,
+   "vision_tokens": 220,
+   "audio_keys": [
+    "738b9555ba5fca"
+   ],
+   "image_keys": [
+    "697894b5685fe0"
+   ],
+   "pin": 0,
+   "prior_turns": 0
+  },
+  "captured": 39807.9134714,
+  "visual_ready": 39807.9590035,
+  "proposal_ready": 39808.1587037,
+  "box": [
+   537,
+   62,
+   674,
+   85
+  ],
+  "event": {
+   "start": 39808.1723679,
+   "press": 39808.1724237,
+   "release": 39808.1727974,
+   "returned": 39808.1754734,
+   "at": [
+    602,
+    71
+   ],
+   "client": [
+    65,
+    9
+   ],
+   "child": 1315192,
+   "check_ms": 10.88,
+   "check_reads": 1
+  },
+  "outcome": {
+   "effect": true,
+   "before": {
+    "selection": [
+     28,
+     32
+    ],
+    "length": 121
+   },
+   "after": {
+    "selection": [
+     42,
+     46
+    ],
+    "length": 123,
+    "visible": true,
+    "status": ""
+   },
+   "ack": 39808.1764161
+  },
+  "change_ms": 291.398,
+  "trigger_ms": 296.936,
+  "before": "watchRelease_012_previous.png",
+  "screen": "watchRelease_012.png",
+  "video_stats": {
+   "captures": 9,
+   "encoded": 2,
+   "joint": 0,
+   "coalesced": 0,
+   "duplicate": 5,
+   "failures": 0
+  }
+ },
+ {
+  "i": 13,
+  "set": "paired",
+  "pair": 6,
+  "from_tab": "find",
+  "to_tab": "replace",
+  "width": 1,
+  "phase_ms": 46.265,
+  "source": {
+   "id": 18039,
+   "voice": "Yaoyao",
+   "text": "替换",
+   "lang": "zh",
+   "mode": "direct",
+   "label": "Replace",
+   "group": "basic",
+   "split": "test"
+  },
+  "signal": "Replace",
+  "gate": "target",
+  "fps": 15,
+  "correct": true,
+  "hit": true,
+  "trigger": 39808.4313698,
+  "observed": 39808.4360203,
+  "visible_ms": 4.651,
+  "camera_ms": 42.468,
+  "encode_ms": 41.018,
+  "temporal_ms": 12.537,
+  "image_serial": 2,
+  "previous_serial": 1,
+  "prediction": {
+   "tag": 1,
+   "point": [
+    600,
+    72
+   ],
+   "partial": false,
+   "decision_ms": 239.56,
+   "sequence": 2,
+   "current_tokens": 220,
+   "joint_tokens": 50,
+   "output": "x,y: 848,226",
+   "tokens": [
+    87,
+    7127,
+    25,
+    220,
+    23,
+    19,
+    23,
+    11,
+    17,
+    17,
+    21,
+    248046
+   ],
+   "finish": "stop",
+   "ms": 238.616,
+   "first_ms": 164.574,
+   "n": 363,
+   "reused": 0,
+   "read": 363,
+   "pp_ms": 154.9,
+   "decode_ms": 80.5,
+   "audio_tokens": 1,
+   "vision_tokens": 270,
+   "audio_keys": [
+    "738b9555ba5fca"
+   ],
+   "image_keys": [
+    "5388f72b804420",
+    "697894b5685fe0"
+   ],
+   "pin": 0,
+   "prior_turns": 0
+  },
+  "captured": 39808.4784881,
+  "visual_ready": 39808.537524,
+  "proposal_ready": 39808.7772842,
+  "box": [
+   537,
+   62,
+   674,
+   85
+  ],
+  "event": {
+   "start": 39808.791524,
+   "press": 39808.7915779,
+   "release": 39808.7920736,
+   "returned": 39808.7943993,
+   "at": [
+    600,
+    72
+   ],
+   "client": [
+    63,
+    10
+   ],
+   "child": 1315192,
+   "check_ms": 11.602,
+   "check_reads": 1
+  },
+  "outcome": {
+   "effect": true,
+   "before": {
+    "selection": [
+     28,
+     32
+    ],
+    "length": 121
+   },
+   "after": {
+    "selection": [
+     42,
+     46
+    ],
+    "length": 123,
+    "visible": true,
+    "status": ""
+   },
+   "ack": 39808.7953924
+  },
+  "change_ms": 358.379,
+  "trigger_ms": 363.03,
+  "before": "watchRelease_013_previous.png",
+  "screen": "watchRelease_013.png",
+  "video_stats": {
+   "captures": 10,
+   "encoded": 2,
+   "joint": 1,
+   "coalesced": 0,
+   "duplicate": 6,
+   "failures": 0
+  }
+ },
+ {
+  "i": 14,
+  "set": "paired",
+  "pair": 7,
+  "from_tab": "replace",
+  "to_tab": "find",
+  "width": 1,
+  "phase_ms": 43.08,
+  "source": {
+   "id": 18186,
+   "voice": "Yaoyao",
+   "text": "你帮我点一下查找下一个",
+   "lang": "zh",
+   "mode": "direct",
+   "label": "Find Next",
+   "group": "basic",
+   "split": "test"
+  },
+  "signal": "Find Next",
+  "gate": "target",
+  "fps": 15,
+  "correct": true,
+  "hit": true,
+  "trigger": 39809.0716753,
+  "observed": 39809.0775822,
+  "visible_ms": 5.907,
+  "camera_ms": 31.557,
+  "encode_ms": 41.002,
+  "temporal_ms": 12.939,
+  "image_serial": 2,
+  "previous_serial": 1,
+  "prediction": {
+   "tag": 1,
+   "point": [
+    613,
+    45
+   ],
+   "partial": false,
+   "decision_ms": 212.428,
+   "sequence": 2,
+   "current_tokens": 220,
+   "joint_tokens": 50,
+   "output": "867,142",
+   "tokens": [
+    23,
+    21,
+    22,
+    11,
+    16,
+    19,
+    17,
+    248046
+   ],
+   "finish": "stop",
+   "ms": 211.471,
+   "first_ms": 163.943,
+   "n": 364,
+   "reused": 0,
+   "read": 364,
+   "pp_ms": 154.1,
+   "decode_ms": 54.0,
+   "audio_tokens": 2,
+   "vision_tokens": 270,
+   "audio_keys": [
+    "5105fbfb01b5ff"
+   ],
+   "image_keys": [
+    "f7985fe7979100",
+    "c1ffdb524baeac"
+   ],
+   "pin": 0,
+   "prior_turns": 0
+  },
+  "captured": 39809.1091395,
+  "visual_ready": 39809.1684409,
+  "proposal_ready": 39809.3810696,
+  "box": [
+   537,
+   33,
+   674,
+   56
+  ],
+  "event": {
+   "start": 39809.410538,
+   "press": 39809.4108314,
+   "release": 39809.4112684,
+   "returned": 39809.4121514,
+   "at": [
+    613,
+    45
+   ],
+   "client": [
+    76,
+    12
+   ],
+   "child": 15139506,
+   "check_ms": 26.707,
+   "check_reads": 1
+  },
+  "outcome": {
+   "effect": true,
+   "before": {
+    "selection": [
+     28,
+     32
+    ],
+    "length": 121
+   },
+   "after": {
+    "selection": [
+     40,
+     44
+    ],
+    "length": 121,
+    "visible": true,
+    "status": ""
+   },
+   "ack": 39809.4130778
+  },
+  "change_ms": 334.569,
+  "trigger_ms": 340.476,
+  "before": "watchRelease_014_previous.png",
+  "screen": "watchRelease_014.png",
+  "video_stats": {
+   "captures": 9,
+   "encoded": 2,
+   "joint": 1,
+   "coalesced": 0,
+   "duplicate": 5,
+   "failures": 0
+  }
+ },
+ {
+  "i": 15,
+  "set": "anchor",
+  "pair": 7,
+  "from_tab": "replace",
+  "to_tab": "find",
+  "width": 1,
+  "phase_ms": 43.08,
+  "source": {
+   "id": 18186,
+   "voice": "Yaoyao",
+   "text": "你帮我点一下查找下一个",
+   "lang": "zh",
+   "mode": "direct",
+   "label": "Find Next",
+   "group": "basic",
+   "split": "test"
+  },
+  "signal": "Find Next",
+  "gate": "target",
+  "fps": 15,
+  "correct": true,
+  "hit": true,
+  "trigger": 39809.6811089,
+  "observed": 39809.6866685,
+  "visible_ms": 5.56,
+  "camera_ms": 40.367,
+  "encode_ms": 41.185,
+  "temporal_ms": 0.0,
+  "image_serial": 2,
+  "previous_serial": 1,
+  "prediction": {
+   "tag": 1,
+   "point": [
+    614,
+    45
+   ],
+   "partial": false,
+   "decision_ms": 200.034,
+   "sequence": 2,
+   "current_tokens": 220,
+   "joint_tokens": 0,
+   "output": "868,142",
+   "tokens": [
+    23,
+    21,
+    23,
+    11,
+    16,
+    19,
+    17,
+    248046
+   ],
+   "finish": "stop",
+   "ms": 199.227,
+   "first_ms": 150.67,
+   "n": 296,
+   "reused": 0,
+   "read": 296,
+   "pp_ms": 141.4,
+   "decode_ms": 55.0,
+   "audio_tokens": 2,
+   "vision_tokens": 220,
+   "audio_keys": [
+    "5105fbfb01b5ff"
+   ],
+   "image_keys": [
+    "c1ffdb524baeac"
+   ],
+   "pin": 0,
+   "prior_turns": 0
+  },
+  "captured": 39809.7270354,
+  "visual_ready": 39809.7727569,
+  "proposal_ready": 39809.9730307,
+  "box": [
+   537,
+   33,
+   674,
+   56
+  ],
+  "event": {
+   "start": 39809.9859062,
+   "press": 39809.9860579,
+   "release": 39809.9864035,
+   "returned": 39809.9871514,
+   "at": [
+    614,
+    45
+   ],
+   "client": [
+    77,
+    12
+   ],
+   "child": 15139506,
+   "check_ms": 10.147,
+   "check_reads": 1
+  },
+  "outcome": {
+   "effect": true,
+   "before": {
+    "selection": [
+     28,
+     32
+    ],
+    "length": 121
+   },
+   "after": {
+    "selection": [
+     40,
+     44
+    ],
+    "length": 121,
+    "visible": true,
+    "status": ""
+   },
+   "ack": 39809.988356
+  },
+  "change_ms": 300.483,
+  "trigger_ms": 306.043,
+  "before": "watchRelease_015_previous.png",
+  "screen": "watchRelease_015.png",
+  "video_stats": {
+   "captures": 9,
+   "encoded": 2,
+   "joint": 0,
+   "coalesced": 0,
+   "duplicate": 5,
+   "failures": 0
+  }
+ },
+ {
+  "i": 16,
+  "set": "anchor",
+  "pair": 8,
+  "from_tab": "find",
+  "to_tab": "replace",
+  "width": 2,
+  "phase_ms": 50.759,
+  "source": {
+   "id": 18190,
+   "voice": "Yaoyao",
+   "text": "你帮我点一下替换全部",
+   "lang": "zh",
+   "mode": "direct",
+   "label": "Replace All",
+   "group": "basic",
+   "split": "test"
+  },
+  "signal": "Replace All",
+  "gate": "target",
+  "fps": 15,
+  "correct": true,
+  "hit": true,
+  "trigger": 39810.2685572,
+  "observed": 39810.2750746,
+  "visible_ms": 6.517,
+  "camera_ms": 31.572,
+  "encode_ms": 44.903,
+  "temporal_ms": 0.0,
+  "image_serial": 2,
+  "previous_serial": 1,
+  "prediction": {
+   "tag": 1,
+   "point": [
+    702,
+    100
+   ],
+   "partial": false,
+   "decision_ms": 204.197,
+   "sequence": 2,
+   "current_tokens": 250,
+   "joint_tokens": 0,
+   "output": "877,315",
+   "tokens": [
+    23,
+    22,
+    22,
+    11,
+    18,
+    16,
+    20,
+    248046
+   ],
+   "finish": "stop",
+   "ms": 203.323,
+   "first_ms": 156.425,
+   "n": 326,
+   "reused": 0,
+   "read": 326,
+   "pp_ms": 147.0,
+   "decode_ms": 53.3,
+   "audio_tokens": 2,
+   "vision_tokens": 250,
+   "audio_keys": [
+    "85aed2194885cc"
+   ],
+   "image_keys": [
+    "33f130f05a133e"
+   ],
+   "pin": 0,
+   "prior_turns": 0
+  },
+  "captured": 39810.3066463,
+  "visual_ready": 39810.3568663,
+  "proposal_ready": 39810.5612978,
+  "box": [
+   631,
+   91,
+   768,
+   114
+  ],
+  "event": {
+   "start": 39810.5760358,
+   "press": 39810.5760832,
+   "release": 39810.57658,
+   "returned": 39810.5792427,
+   "at": [
+    702,
+    100
+   ],
+   "client": [
+    71,
+    9
+   ],
+   "child": 1446248,
+   "check_ms": 11.844,
+   "check_reads": 1
+  },
+  "outcome": {
+   "effect": true,
+   "before": {
+    "selection": [
+     28,
+     32
+    ],
+    "length": 121
+   },
+   "after": {
+    "selection": [
+     28,
+     28
+    ],
+    "length": 129,
+    "visible": true,
+    "status": ""
+   },
+   "ack": 39810.5798684
+  },
+  "change_ms": 304.168,
+  "trigger_ms": 310.686,
+  "before": "watchRelease_016_previous.png",
+  "screen": "watchRelease_016.png",
+  "video_stats": {
+   "captures": 9,
+   "encoded": 2,
+   "joint": 0,
+   "coalesced": 0,
+   "duplicate": 5,
+   "failures": 0
+  }
+ },
+ {
+  "i": 17,
+  "set": "paired",
+  "pair": 8,
+  "from_tab": "find",
+  "to_tab": "replace",
+  "width": 2,
+  "phase_ms": 50.759,
+  "source": {
+   "id": 18190,
+   "voice": "Yaoyao",
+   "text": "你帮我点一下替换全部",
+   "lang": "zh",
+   "mode": "direct",
+   "label": "Replace All",
+   "group": "basic",
+   "split": "test"
+  },
+  "signal": "Replace All",
+  "gate": "target",
+  "fps": 15,
+  "correct": true,
+  "hit": true,
+  "trigger": 39810.8431908,
+  "observed": 39810.8486235,
+  "visible_ms": 5.433,
+  "camera_ms": 33.121,
+  "encode_ms": 44.662,
+  "temporal_ms": 10.449,
+  "image_serial": 2,
+  "previous_serial": 1,
+  "prediction": {
+   "tag": 1,
+   "point": [
+    699,
+    101
+   ],
+   "partial": false,
+   "decision_ms": 240.508,
+   "sequence": 2,
+   "current_tokens": 250,
+   "joint_tokens": 40,
+   "output": "x,y: 873,318",
+   "tokens": [
+    87,
+    7127,
+    25,
+    220,
+    23,
+    22,
+    18,
+    11,
+    18,
+    16,
+    23,
+    248046
+   ],
+   "finish": "stop",
+   "ms": 239.372,
+   "first_ms": 164.641,
+   "n": 384,
+   "reused": 0,
+   "read": 384,
+   "pp_ms": 153.1,
+   "decode_ms": 82.0,
+   "audio_tokens": 2,
+   "vision_tokens": 290,
+   "audio_keys": [
+    "85aed2194885cc"
+   ],
+   "image_keys": [
+    "238483ba12a0dc",
+    "33f130f05a133e"
+   ],
+   "pin": 0,
+   "prior_turns": 0
+  },
+  "captured": 39810.8817448,
+  "visual_ready": 39810.9428778,
+  "proposal_ready": 39811.1835934,
+  "box": [
+   631,
+   91,
+   768,
+   114
+  ],
+  "event": {
+   "start": 39811.196124,
+   "press": 39811.1962199,
+   "release": 39811.1967682,
+   "returned": 39811.1995329,
+   "at": [
+    699,
+    101
+   ],
+   "client": [
+    68,
+    10
+   ],
+   "child": 1446248,
+   "check_ms": 9.498,
+   "check_reads": 1
+  },
+  "outcome": {
+   "effect": true,
+   "before": {
+    "selection": [
+     28,
+     32
+    ],
+    "length": 121
+   },
+   "after": {
+    "selection": [
+     28,
+     28
+    ],
+    "length": 129,
+    "visible": true,
+    "status": ""
+   },
+   "ack": 39811.2000864
+  },
+  "change_ms": 350.909,
+  "trigger_ms": 356.342,
+  "before": "watchRelease_017_previous.png",
+  "screen": "watchRelease_017.png",
+  "video_stats": {
+   "captures": 10,
+   "encoded": 2,
+   "joint": 1,
+   "coalesced": 0,
+   "duplicate": 6,
+   "failures": 0
+  }
+ },
+ {
+  "i": 18,
+  "set": "paired",
+  "pair": 9,
+  "from_tab": "replace",
+  "to_tab": "find",
+  "width": 2,
+  "phase_ms": 20.185,
+  "source": {
+   "id": 18091,
+   "voice": "Yaoyao",
+   "text": "计数",
+   "lang": "zh",
+   "mode": "direct",
+   "label": "Count",
+   "group": "basic",
+   "split": "test"
+  },
+  "signal": "Count",
+  "gate": "target",
+  "fps": 15,
+  "correct": true,
+  "hit": true,
+  "trigger": 39811.4467493,
+  "observed": 39811.4521922,
+  "visible_ms": 5.443,
+  "camera_ms": 48.434,
+  "encode_ms": 44.856,
+  "temporal_ms": 10.508,
+  "image_serial": 2,
+  "previous_serial": 1,
+  "prediction": {
+   "tag": 1,
+   "point": [
+    699,
+    72
+   ],
+   "partial": false,
+   "decision_ms": 211.906,
+   "sequence": 2,
+   "current_tokens": 250,
+   "joint_tokens": 40,
+   "output": "873,227",
+   "tokens": [
+    23,
+    22,
+    18,
+    11,
+    17,
+    17,
+    22,
+    248046
+   ],
+   "finish": "stop",
+   "ms": 210.863,
+   "first_ms": 163.926,
+   "n": 383,
+   "reused": 0,
+   "read": 383,
+   "pp_ms": 153.6,
+   "decode_ms": 53.7,
+   "audio_tokens": 1,
+   "vision_tokens": 290,
+   "audio_keys": [
+    "0fc0db54b92677"
+   ],
+   "image_keys": [
+    "a0a51c2b26bc4a",
+    "686259264f0895"
+   ],
+   "pin": 0,
+   "prior_turns": 0
+  },
+  "captured": 39811.5006259,
+  "visual_ready": 39811.5625728,
+  "proposal_ready": 39811.7752191,
+  "box": [
+   631,
+   62,
+   768,
+   85
+  ],
+  "event": {
+   "start": 39811.7887898,
+   "press": 39811.7888469,
+   "release": 39811.7893644,
+   "returned": 39811.7907027,
+   "at": [
+    699,
+    72
+   ],
+   "client": [
+    68,
+    10
+   ],
+   "child": 1315180,
+   "check_ms": 9.915,
+   "check_reads": 1
+  },
+  "outcome": {
+   "effect": true,
+   "before": {
+    "selection": [
+     28,
+     32
+    ],
+    "length": 121
+   },
+   "after": {
+    "selection": [
+     28,
+     32
+    ],
+    "length": 121,
+    "visible": true,
+    "status": "",
+    "changed_status_pixels": 535
+   },
+   "ack": 39811.8124843
+  },
+  "change_ms": 338.51,
+  "trigger_ms": 343.953,
+  "before": "watchRelease_018_previous.png",
+  "screen": "watchRelease_018.png",
+  "video_stats": {
+   "captures": 10,
+   "encoded": 2,
+   "joint": 1,
+   "coalesced": 0,
+   "duplicate": 5,
+   "failures": 0
+  }
+ },
+ {
+  "i": 19,
+  "set": "anchor",
+  "pair": 9,
+  "from_tab": "replace",
+  "to_tab": "find",
+  "width": 2,
+  "phase_ms": 20.185,
+  "source": {
+   "id": 18091,
+   "voice": "Yaoyao",
+   "text": "计数",
+   "lang": "zh",
+   "mode": "direct",
+   "label": "Count",
+   "group": "basic",
+   "split": "test"
+  },
+  "signal": "Count",
+  "gate": "target",
+  "fps": 15,
+  "correct": true,
+  "hit": true,
+  "trigger": 39812.0550629,
+  "observed": 39812.0611093,
+  "visible_ms": 6.046,
+  "camera_ms": 68.491,
+  "encode_ms": 44.638,
+  "temporal_ms": 0.0,
+  "image_serial": 2,
+  "previous_serial": 1,
+  "prediction": {
+   "tag": 1,
+   "point": [
+    698,
+    73
+   ],
+   "partial": false,
+   "decision_ms": 204.402,
+   "sequence": 2,
+   "current_tokens": 250,
+   "joint_tokens": 0,
+   "output": "872,229",
+   "tokens": [
+    23,
+    22,
+    17,
+    11,
+    17,
+    17,
+    24,
+    248046
+   ],
+   "finish": "stop",
+   "ms": 203.527,
+   "first_ms": 154.947,
+   "n": 325,
+   "reused": 0,
+   "read": 325,
+   "pp_ms": 145.6,
+   "decode_ms": 55.0,
+   "audio_tokens": 1,
+   "vision_tokens": 250,
+   "audio_keys": [
+    "0fc0db54b92677"
+   ],
+   "image_keys": [
+    "686259264f0895"
+   ],
+   "pin": 0,
+   "prior_turns": 0
+  },
+  "captured": 39812.1296001,
+  "visual_ready": 39812.1793429,
+  "proposal_ready": 39812.3840446,
+  "box": [
+   631,
+   62,
+   768,
+   85
+  ],
+  "event": {
+   "start": 39812.3977428,
+   "press": 39812.3978044,
+   "release": 39812.398296,
+   "returned": 39812.3995523,
+   "at": [
+    698,
+    73
+   ],
+   "client": [
+    67,
+    11
+   ],
+   "child": 1315180,
+   "check_ms": 10.03,
+   "check_reads": 1
+  },
+  "outcome": {
+   "effect": true,
+   "before": {
+    "selection": [
+     28,
+     32
+    ],
+    "length": 121
+   },
+   "after": {
+    "selection": [
+     28,
+     32
+    ],
+    "length": 121,
+    "visible": true,
+    "status": "",
+    "changed_status_pixels": 535
+   },
+   "ack": 39812.410434
+  },
+  "change_ms": 338.443,
+  "trigger_ms": 344.489,
+  "before": "watchRelease_019_previous.png",
+  "screen": "watchRelease_019.png",
+  "video_stats": {
+   "captures": 11,
+   "encoded": 2,
+   "joint": 0,
+   "coalesced": 0,
+   "duplicate": 5,
+   "failures": 0
+  }
+ },
+ {
+  "i": 20,
+  "set": "anchor",
+  "pair": 10,
+  "from_tab": "find",
+  "to_tab": "replace",
+  "width": 2,
+  "phase_ms": 71.382,
+  "source": {
+   "id": 18038,
+   "voice": "Yaoyao",
+   "text": "你帮我点一下替换",
+   "lang": "zh",
+   "mode": "direct",
+   "label": "Replace",
+   "group": "basic",
+   "split": "test"
+  },
+  "signal": "Replace",
+  "gate": "target",
+  "fps": 15,
+  "correct": true,
+  "hit": true,
+  "trigger": 39812.7317335,
+  "observed": 39812.7373427,
+  "visible_ms": 5.609,
+  "camera_ms": 83.021,
+  "encode_ms": 44.873,
+  "temporal_ms": 0.0,
+  "image_serial": 2,
+  "previous_serial": 1,
+  "prediction": {
+   "tag": 1,
+   "point": [
+    702,
+    71
+   ],
+   "partial": false,
+   "decision_ms": 203.192,
+   "sequence": 2,
+   "current_tokens": 250,
+   "joint_tokens": 0,
+   "output": "877,222",
+   "tokens": [
+    23,
+    22,
+    22,
+    11,
+    17,
+    17,
+    17,
+    248046
+   ],
+   "finish": "stop",
+   "ms": 202.314,
+   "first_ms": 154.819,
+   "n": 325,
+   "reused": 0,
+   "read": 325,
+   "pp_ms": 145.3,
+   "decode_ms": 53.9,
+   "audio_tokens": 1,
+   "vision_tokens": 250,
+   "audio_keys": [
+    "2db007af4e6fef"
+   ],
+   "image_keys": [
+    "33f130f05a133e"
+   ],
+   "pin": 0,
+   "prior_turns": 0
+  },
+  "captured": 39812.8203636,
+  "visual_ready": 39812.8703207,
+  "proposal_ready": 39813.0737291,
+  "box": [
+   631,
+   62,
+   768,
+   85
+  ],
+  "event": {
+   "start": 39813.0893547,
+   "press": 39813.0894151,
+   "release": 39813.0899298,
+   "returned": 39813.0920939,
+   "at": [
+    702,
+    71
+   ],
+   "client": [
+    71,
+    9
+   ],
+   "child": 1315192,
+   "check_ms": 12.703,
+   "check_reads": 1
+  },
+  "outcome": {
+   "effect": true,
+   "before": {
+    "selection": [
+     28,
+     32
+    ],
+    "length": 121
+   },
+   "after": {
+    "selection": [
+     42,
+     46
+    ],
+    "length": 123,
+    "visible": true,
+    "status": ""
+   },
+   "ack": 39813.0929837
+  },
+  "change_ms": 354.751,
+  "trigger_ms": 360.36,
+  "before": "watchRelease_020_previous.png",
+  "screen": "watchRelease_020.png",
+  "video_stats": {
+   "captures": 10,
+   "encoded": 2,
+   "joint": 0,
+   "coalesced": 0,
+   "duplicate": 6,
+   "failures": 0
+  }
+ },
+ {
+  "i": 21,
+  "set": "paired",
+  "pair": 10,
+  "from_tab": "find",
+  "to_tab": "replace",
+  "width": 2,
+  "phase_ms": 71.382,
+  "source": {
+   "id": 18038,
+   "voice": "Yaoyao",
+   "text": "你帮我点一下替换",
+   "lang": "zh",
+   "mode": "direct",
+   "label": "Replace",
+   "group": "basic",
+   "split": "test"
+  },
+  "signal": "Replace",
+  "gate": "target",
+  "fps": 15,
+  "correct": true,
+  "hit": true,
+  "trigger": 39813.3851602,
+  "observed": 39813.3912301,
+  "visible_ms": 6.07,
+  "camera_ms": 84.188,
+  "encode_ms": 45.045,
+  "temporal_ms": 10.706,
+  "image_serial": 2,
+  "previous_serial": 1,
+  "prediction": {
+   "tag": 1,
+   "point": [
+    702,
+    72
+   ],
+   "partial": false,
+   "decision_ms": 236.5,
+   "sequence": 2,
+   "current_tokens": 250,
+   "joint_tokens": 40,
+   "output": "x,y\n876,226",
+   "tokens": [
+    87,
+    7127,
+    198,
+    23,
+    22,
+    21,
+    11,
+    17,
+    17,
+    21,
+    248046
+   ],
+   "finish": "stop",
+   "ms": 235.478,
+   "first_ms": 165.249,
+   "n": 383,
+   "reused": 0,
+   "read": 383,
+   "pp_ms": 155.3,
+   "decode_ms": 76.7,
+   "audio_tokens": 1,
+   "vision_tokens": 290,
+   "audio_keys": [
+    "2db007af4e6fef"
+   ],
+   "image_keys": [
+    "238483ba12a0dc",
+    "33f130f05a133e"
+   ],
+   "pin": 0,
+   "prior_turns": 0
+  },
+  "captured": 39813.4754177,
+  "visual_ready": 39813.5375078,
+  "proposal_ready": 39813.7742108,
+  "box": [
+   631,
+   62,
+   768,
+   85
+  ],
+  "event": {
+   "start": 39813.7892707,
+   "press": 39813.7893333,
+   "release": 39813.7899001,
+   "returned": 39813.792146,
+   "at": [
+    702,
+    72
+   ],
+   "client": [
+    71,
+    10
+   ],
+   "child": 1315192,
+   "check_ms": 12.024,
+   "check_reads": 1
+  },
+  "outcome": {
+   "effect": true,
+   "before": {
+    "selection": [
+     28,
+     32
+    ],
+    "length": 121
+   },
+   "after": {
+    "selection": [
+     42,
+     46
+    ],
+    "length": 123,
+    "visible": true,
+    "status": ""
+   },
+   "ack": 39813.7930088
+  },
+  "change_ms": 400.916,
+  "trigger_ms": 406.986,
+  "before": "watchRelease_021_previous.png",
+  "screen": "watchRelease_021.png",
+  "video_stats": {
+   "captures": 12,
+   "encoded": 2,
+   "joint": 1,
+   "coalesced": 0,
+   "duplicate": 7,
+   "failures": 0
+  }
+ },
+ {
+  "i": 22,
+  "set": "paired",
+  "pair": 11,
+  "from_tab": "replace",
+  "to_tab": "find",
+  "width": 2,
+  "phase_ms": 28.139,
+  "source": {
+   "id": 18187,
+   "voice": "Yaoyao",
+   "text": "查找下一个",
+   "lang": "zh",
+   "mode": "direct",
+   "label": "Find Next",
+   "group": "basic",
+   "split": "test"
+  },
+  "signal": "Find Next",
+  "gate": "target",
+  "fps": 15,
+  "correct": true,
+  "hit": true,
+  "trigger": 39814.0506614,
+  "observed": 39814.0561181,
+  "visible_ms": 5.457,
+  "camera_ms": 52.837,
+  "encode_ms": 44.774,
+  "temporal_ms": 10.321,
+  "image_serial": 2,
+  "previous_serial": 1,
+  "prediction": {
+   "tag": 1,
+   "point": [
+    712,
+    45
+   ],
+   "partial": false,
+   "decision_ms": 211.468,
+   "sequence": 2,
+   "current_tokens": 250,
+   "joint_tokens": 40,
+   "output": "889,142",
+   "tokens": [
+    23,
+    23,
+    24,
+    11,
+    16,
+    19,
+    17,
+    248046
+   ],
+   "finish": "stop",
+   "ms": 210.444,
+   "first_ms": 161.783,
+   "n": 384,
+   "reused": 0,
+   "read": 384,
+   "pp_ms": 151.9,
+   "decode_ms": 54.9,
+   "audio_tokens": 2,
+   "vision_tokens": 290,
+   "audio_keys": [
+    "47104e248b1411"
+   ],
+   "image_keys": [
+    "a0a51c2b26bc4a",
+    "686259264f0895"
+   ],
+   "pin": 0,
+   "prior_turns": 0
+  },
+  "captured": 39814.1089551,
+  "visual_ready": 39814.1701976,
+  "proposal_ready": 39814.3818901,
+  "box": [
+   631,
+   33,
+   768,
+   56
+  ],
+  "event": {
+   "start": 39814.3981534,
+   "press": 39814.3999225,
+   "release": 39814.4005086,
+   "returned": 39814.4013712,
+   "at": [
+    712,
+    45
+   ],
+   "client": [
+    81,
+    12
+   ],
+   "child": 15139506,
+   "check_ms": 12.743,
+   "check_reads": 1
+  },
+  "outcome": {
+   "effect": true,
+   "before": {
+    "selection": [
+     28,
+     32
+    ],
+    "length": 121
+   },
+   "after": {
+    "selection": [
+     40,
+     44
+    ],
+    "length": 121,
+    "visible": true,
+    "status": ""
+   },
+   "ack": 39814.4022288
+  },
+  "change_ms": 345.253,
+  "trigger_ms": 350.71,
+  "before": "watchRelease_022_previous.png",
+  "screen": "watchRelease_022.png",
+  "video_stats": {
+   "captures": 9,
+   "encoded": 2,
+   "joint": 1,
+   "coalesced": 0,
+   "duplicate": 5,
+   "failures": 0
+  }
+ },
+ {
+  "i": 23,
+  "set": "anchor",
+  "pair": 11,
+  "from_tab": "replace",
+  "to_tab": "find",
+  "width": 2,
+  "phase_ms": 28.139,
+  "source": {
+   "id": 18187,
+   "voice": "Yaoyao",
+   "text": "查找下一个",
+   "lang": "zh",
+   "mode": "direct",
+   "label": "Find Next",
+   "group": "basic",
+   "split": "test"
+  },
+  "signal": "Find Next",
+  "gate": "target",
+  "fps": 15,
+  "correct": true,
+  "hit": true,
+  "trigger": 39814.6626137,
+  "observed": 39814.6686259,
+  "visible_ms": 6.012,
+  "camera_ms": 43.828,
+  "encode_ms": 44.539,
+  "temporal_ms": 0.0,
+  "image_serial": 2,
+  "previous_serial": 1,
+  "prediction": {
+   "tag": 1,
+   "point": [
+    704,
+    44
+   ],
+   "partial": false,
+   "decision_ms": 204.102,
+   "sequence": 2,
+   "current_tokens": 250,
+   "joint_tokens": 0,
+   "output": "879,139",
+   "tokens": [
+    23,
+    22,
+    24,
+    11,
+    16,
+    18,
+    24,
+    248046
+   ],
+   "finish": "stop",
+   "ms": 203.175,
+   "first_ms": 154.275,
+   "n": 326,
+   "reused": 0,
+   "read": 326,
+   "pp_ms": 144.6,
+   "decode_ms": 55.3,
+   "audio_tokens": 2,
+   "vision_tokens": 250,
+   "audio_keys": [
+    "47104e248b1411"
+   ],
+   "image_keys": [
+    "686259264f0895"
+   ],
+   "pin": 0,
+   "prior_turns": 0
+  },
+  "captured": 39814.7124536,
+  "visual_ready": 39814.762009,
+  "proposal_ready": 39814.9663629,
+  "box": [
+   631,
+   33,
+   768,
+   56
+  ],
+  "event": {
+   "start": 39814.9805401,
+   "press": 39814.9806733,
+   "release": 39814.9810697,
+   "returned": 39814.9818489,
+   "at": [
+    704,
+    44
+   ],
+   "client": [
+    73,
+    11
+   ],
+   "child": 15139506,
+   "check_ms": 11.189,
+   "check_reads": 1
+  },
+  "outcome": {
+   "effect": true,
+   "before": {
+    "selection": [
+     28,
+     32
+    ],
+    "length": 121
+   },
+   "after": {
+    "selection": [
+     40,
+     44
+    ],
+    "length": 121,
+    "visible": true,
+    "status": ""
+   },
+   "ack": 39814.9832655
+  },
+  "change_ms": 313.223,
+  "trigger_ms": 319.235,
+  "before": "watchRelease_023_previous.png",
+  "screen": "watchRelease_023.png",
+  "video_stats": {
+   "captures": 10,
+   "encoded": 2,
+   "joint": 0,
+   "coalesced": 0,
+   "duplicate": 5,
+   "failures": 0
+  }
+ },
+ {
+  "i": 24,
+  "set": "anchor",
+  "pair": 12,
+  "from_tab": "find",
+  "to_tab": "replace",
+  "width": 3,
+  "phase_ms": 51.287,
+  "source": {
+   "id": 18191,
+   "voice": "Yaoyao",
+   "text": "替换全部",
+   "lang": "zh",
+   "mode": "direct",
+   "label": "Replace All",
+   "group": "basic",
+   "split": "test"
+  },
+  "signal": "Replace All",
+  "gate": "target",
+  "fps": 15,
+  "correct": true,
+  "hit": true,
+  "trigger": 39815.2613389,
+  "observed": 39815.26643,
+  "visible_ms": 5.091,
+  "camera_ms": 37.864,
+  "encode_ms": 38.875,
+  "temporal_ms": 0.0,
+  "image_serial": 2,
+  "previous_serial": 1,
+  "prediction": {
+   "tag": 1,
+   "point": [
+    552,
+    102
+   ],
+   "partial": false,
+   "decision_ms": 198.759,
+   "sequence": 2,
+   "current_tokens": 210,
+   "joint_tokens": 0,
+   "output": "837,321",
+   "tokens": [
+    23,
+    18,
+    22,
+    11,
+    18,
+    17,
+    16,
+    248046
+   ],
+   "finish": "stop",
+   "ms": 197.994,
+   "first_ms": 148.988,
+   "n": 286,
+   "reused": 0,
+   "read": 286,
+   "pp_ms": 139.8,
+   "decode_ms": 55.4,
+   "audio_tokens": 2,
+   "vision_tokens": 210,
+   "audio_keys": [
+    "97acdee47a9602"
+   ],
+   "image_keys": [
+    "a041f52cb33934"
+   ],
+   "pin": 0,
+   "prior_turns": 0
+  },
+  "captured": 39815.3042939,
+  "visual_ready": 39815.3474095,
+  "proposal_ready": 39815.5463729,
+  "box": [
+   490,
+   91,
+   627,
+   114
+  ],
+  "event": {
+   "start": 39815.5601468,
+   "press": 39815.5601945,
+   "release": 39815.5607071,
+   "returned": 39815.5653415,
+   "at": [
+    552,
+    102
+   ],
+   "client": [
+    62,
+    11
+   ],
+   "child": 1446248,
+   "check_ms": 11.329,
+   "check_reads": 1
+  },
+  "outcome": {
+   "effect": true,
+   "before": {
+    "selection": [
+     28,
+     32
+    ],
+    "length": 121
+   },
+   "after": {
+    "selection": [
+     28,
+     28
+    ],
+    "length": 129,
+    "visible": true,
+    "status": ""
+   },
+   "ack": 39815.5660056
+  },
+  "change_ms": 298.911,
+  "trigger_ms": 304.003,
+  "before": "watchRelease_024_previous.png",
+  "screen": "watchRelease_024.png",
+  "video_stats": {
+   "captures": 9,
+   "encoded": 2,
+   "joint": 0,
+   "coalesced": 0,
+   "duplicate": 5,
+   "failures": 0
+  }
+ },
+ {
+  "i": 25,
+  "set": "paired",
+  "pair": 12,
+  "from_tab": "find",
+  "to_tab": "replace",
+  "width": 3,
+  "phase_ms": 51.287,
+  "source": {
+   "id": 18191,
+   "voice": "Yaoyao",
+   "text": "替换全部",
+   "lang": "zh",
+   "mode": "direct",
+   "label": "Replace All",
+   "group": "basic",
+   "split": "test"
+  },
+  "signal": "Replace All",
+  "gate": "target",
+  "fps": 15,
+  "correct": true,
+  "hit": true,
+  "trigger": 39815.8205796,
+  "observed": 39815.8248884,
+  "visible_ms": 4.309,
+  "camera_ms": 39.129,
+  "encode_ms": 39.149,
+  "temporal_ms": 13.559,
+  "image_serial": 2,
+  "previous_serial": 1,
+  "prediction": {
+   "tag": 1,
+   "point": [
+    554,
+    102
+   ],
+   "partial": false,
+   "decision_ms": 219.778,
+   "sequence": 2,
+   "current_tokens": 210,
+   "joint_tokens": 50,
+   "output": "839,321",
+   "tokens": [
+    23,
+    18,
+    24,
+    11,
+    18,
+    17,
+    16,
+    248046
+   ],
+   "finish": "stop",
+   "ms": 218.713,
+   "first_ms": 166.699,
+   "n": 354,
+   "reused": 0,
+   "read": 354,
+   "pp_ms": 153.2,
+   "decode_ms": 62.0,
+   "audio_tokens": 2,
+   "vision_tokens": 260,
+   "audio_keys": [
+    "97acdee47a9602"
+   ],
+   "image_keys": [
+    "f8928148becf73",
+    "a041f52cb33934"
+   ],
+   "pin": 0,
+   "prior_turns": 0
+  },
+  "captured": 39815.8640175,
+  "visual_ready": 39815.921825,
+  "proposal_ready": 39816.1418056,
+  "box": [
+   490,
+   91,
+   627,
+   114
+  ],
+  "event": {
+   "start": 39816.179878,
+   "press": 39816.1800647,
+   "release": 39816.1815734,
+   "returned": 39816.1879909,
+   "at": [
+    554,
+    102
+   ],
+   "client": [
+    64,
+    11
+   ],
+   "child": 1446248,
+   "check_ms": 35.167,
+   "check_reads": 1
+  },
+  "outcome": {
+   "effect": true,
+   "before": {
+    "selection": [
+     28,
+     32
+    ],
+    "length": 121
+   },
+   "after": {
+    "selection": [
+     28,
+     28
+    ],
+    "length": 129,
+    "visible": true,
+    "status": ""
+   },
+   "ack": 39816.1912767
+  },
+  "change_ms": 363.102,
+  "trigger_ms": 367.411,
+  "before": "watchRelease_025_previous.png",
+  "screen": "watchRelease_025.png",
+  "video_stats": {
+   "captures": 10,
+   "encoded": 2,
+   "joint": 1,
+   "coalesced": 0,
+   "duplicate": 5,
+   "failures": 0
+  }
+ },
+ {
+  "i": 26,
+  "set": "paired",
+  "pair": 13,
+  "from_tab": "replace",
+  "to_tab": "find",
+  "width": 3,
+  "phase_ms": 66.907,
+  "source": {
+   "id": 18090,
+   "voice": "Yaoyao",
+   "text": "你帮我点一下计数",
+   "lang": "zh",
+   "mode": "direct",
+   "label": "Count",
+   "group": "basic",
+   "split": "test"
+  },
+  "signal": "Count",
+  "gate": "target",
+  "fps": 15,
+  "correct": true,
+  "hit": true,
+  "trigger": 39816.524516,
+  "observed": 39816.5290975,
+  "visible_ms": 4.582,
+  "camera_ms": 78.756,
+  "encode_ms": 38.666,
+  "temporal_ms": 12.521,
+  "image_serial": 2,
+  "previous_serial": 1,
+  "prediction": {
+   "tag": 1,
+   "point": [
+    556,
+    74
+   ],
+   "partial": false,
+   "decision_ms": 212.57,
+   "sequence": 2,
+   "current_tokens": 210,
+   "joint_tokens": 50,
+   "output": "842,231",
+   "tokens": [
+    23,
+    19,
+    17,
+    11,
+    17,
+    18,
+    16,
+    248046
+   ],
+   "finish": "stop",
+   "ms": 211.654,
+   "first_ms": 162.98,
+   "n": 353,
+   "reused": 0,
+   "read": 353,
+   "pp_ms": 153.0,
+   "decode_ms": 55.1,
+   "audio_tokens": 1,
+   "vision_tokens": 260,
+   "audio_keys": [
+    "8034ae0e9fc95d"
+   ],
+   "image_keys": [
+    "e54db0d3bcb9c4",
+    "f67fdd858007de"
+   ],
+   "pin": 0,
+   "prior_turns": 0
+  },
+  "captured": 39816.6078533,
+  "visual_ready": 39816.664213,
+  "proposal_ready": 39816.8769964,
+  "box": [
+   490,
+   62,
+   627,
+   85
+  ],
+  "event": {
+   "start": 39816.8907278,
+   "press": 39816.8907869,
+   "release": 39816.8913455,
+   "returned": 39816.8925464,
+   "at": [
+    556,
+    74
+   ],
+   "client": [
+    66,
+    12
+   ],
+   "child": 1315180,
+   "check_ms": 10.571,
+   "check_reads": 1
+  },
+  "outcome": {
+   "effect": true,
+   "before": {
+    "selection": [
+     28,
+     32
+    ],
+    "length": 121
+   },
+   "after": {
+    "selection": [
+     28,
+     32
+    ],
+    "length": 121,
+    "visible": true,
+    "status": "",
+    "changed_status_pixels": 535
+   },
+   "ack": 39816.9034068
+  },
+  "change_ms": 363.449,
+  "trigger_ms": 368.03,
+  "before": "watchRelease_026_previous.png",
+  "screen": "watchRelease_026.png",
+  "video_stats": {
+   "captures": 10,
+   "encoded": 2,
+   "joint": 1,
+   "coalesced": 0,
+   "duplicate": 6,
+   "failures": 0
+  }
+ },
+ {
+  "i": 27,
+  "set": "anchor",
+  "pair": 13,
+  "from_tab": "replace",
+  "to_tab": "find",
+  "width": 3,
+  "phase_ms": 66.907,
+  "source": {
+   "id": 18090,
+   "voice": "Yaoyao",
+   "text": "你帮我点一下计数",
+   "lang": "zh",
+   "mode": "direct",
+   "label": "Count",
+   "group": "basic",
+   "split": "test"
+  },
+  "signal": "Count",
+  "gate": "target",
+  "fps": 15,
+  "correct": true,
+  "hit": true,
+  "trigger": 39817.2050159,
+  "observed": 39817.2097631,
+  "visible_ms": 4.747,
+  "camera_ms": 81.202,
+  "encode_ms": 38.421,
+  "temporal_ms": 0.0,
+  "image_serial": 2,
+  "previous_serial": 1,
+  "prediction": {
+   "tag": 1,
+   "point": [
+    553,
+    74
+   ],
+   "partial": false,
+   "decision_ms": 203.225,
+   "sequence": 2,
+   "current_tokens": 210,
+   "joint_tokens": 0,
+   "output": "838,232",
+   "tokens": [
+    23,
+    18,
+    23,
+    11,
+    17,
+    18,
+    17,
+    248046
+   ],
+   "finish": "stop",
+   "ms": 202.476,
+   "first_ms": 153.164,
+   "n": 285,
+   "reused": 0,
+   "read": 285,
+   "pp_ms": 144.1,
+   "decode_ms": 55.8,
+   "audio_tokens": 1,
+   "vision_tokens": 210,
+   "audio_keys": [
+    "8034ae0e9fc95d"
+   ],
+   "image_keys": [
+    "f67fdd858007de"
+   ],
+   "pin": 0,
+   "prior_turns": 0
+  },
+  "captured": 39817.2909653,
+  "visual_ready": 39817.3333835,
+  "proposal_ready": 39817.536817,
+  "box": [
+   490,
+   62,
+   627,
+   85
+  ],
+  "event": {
+   "start": 39817.5492873,
+   "press": 39817.5493343,
+   "release": 39817.5498391,
+   "returned": 39817.5510432,
+   "at": [
+    553,
+    74
+   ],
+   "client": [
+    63,
+    12
+   ],
+   "child": 1315180,
+   "check_ms": 9.347,
+   "check_reads": 1
+  },
+  "outcome": {
+   "effect": true,
+   "before": {
+    "selection": [
+     28,
+     32
+    ],
+    "length": 121
+   },
+   "after": {
+    "selection": [
+     28,
+     32
+    ],
+    "length": 121,
+    "visible": true,
+    "status": "",
+    "changed_status_pixels": 535
+   },
+   "ack": 39817.5613224
+  },
+  "change_ms": 341.28,
+  "trigger_ms": 346.027,
+  "before": "watchRelease_027_previous.png",
+  "screen": "watchRelease_027.png",
+  "video_stats": {
+   "captures": 10,
+   "encoded": 2,
+   "joint": 0,
+   "coalesced": 0,
+   "duplicate": 6,
+   "failures": 0
+  }
+ },
+ {
+  "i": 28,
+  "set": "anchor",
+  "pair": 14,
+  "from_tab": "find",
+  "to_tab": "replace",
+  "width": 3,
+  "phase_ms": 66.078,
+  "source": {
+   "id": 18039,
+   "voice": "Yaoyao",
+   "text": "替换",
+   "lang": "zh",
+   "mode": "direct",
+   "label": "Replace",
+   "group": "basic",
+   "split": "test"
+  },
+  "signal": "Replace",
+  "gate": "target",
+  "fps": 15,
+  "correct": true,
+  "hit": true,
+  "trigger": 39817.843545,
+  "observed": 39817.8740035,
+  "visible_ms": 30.458,
+  "camera_ms": 11.669,
+  "encode_ms": 38.732,
+  "temporal_ms": 0.0,
+  "image_serial": 2,
+  "previous_serial": 1,
+  "prediction": {
+   "tag": 1,
+   "point": [
+    553,
+    71
+   ],
+   "partial": false,
+   "decision_ms": 196.483,
+   "sequence": 2,
+   "current_tokens": 210,
+   "joint_tokens": 0,
+   "output": "838,222",
+   "tokens": [
+    23,
+    18,
+    23,
+    11,
+    17,
+    17,
+    17,
+    248046
+   ],
+   "finish": "stop",
+   "ms": 195.717,
+   "first_ms": 148.414,
+   "n": 285,
+   "reused": 0,
+   "read": 285,
+   "pp_ms": 139.4,
+   "decode_ms": 53.7,
+   "audio_tokens": 1,
+   "vision_tokens": 210,
+   "audio_keys": [
+    "738b9555ba5fca"
+   ],
+   "image_keys": [
+    "a041f52cb33934"
+   ],
+   "pin": 0,
+   "prior_turns": 0
+  },
+  "captured": 39817.8856728,
+  "visual_ready": 39817.9285322,
+  "proposal_ready": 39818.125216,
+  "box": [
+   490,
+   62,
+   627,
+   85
+  ],
+  "event": {
+   "start": 39818.1390943,
+   "press": 39818.139134,
+   "release": 39818.1395814,
+   "returned": 39818.1425228,
+   "at": [
+    553,
+    71
+   ],
+   "client": [
+    63,
+    9
+   ],
+   "child": 1315192,
+   "check_ms": 11.51,
+   "check_reads": 1
+  },
+  "outcome": {
+   "effect": true,
+   "before": {
+    "selection": [
+     28,
+     32
+    ],
+    "length": 121
+   },
+   "after": {
+    "selection": [
+     42,
+     46
+    ],
+    "length": 123,
+    "visible": true,
+    "status": ""
+   },
+   "ack": 39818.1436078
+  },
+  "change_ms": 268.519,
+  "trigger_ms": 298.978,
+  "before": "watchRelease_028_previous.png",
+  "screen": "watchRelease_028.png",
+  "video_stats": {
+   "captures": 9,
+   "encoded": 2,
+   "joint": 0,
+   "coalesced": 0,
+   "duplicate": 5,
+   "failures": 0
+  }
+ },
+ {
+  "i": 29,
+  "set": "paired",
+  "pair": 14,
+  "from_tab": "find",
+  "to_tab": "replace",
+  "width": 3,
+  "phase_ms": 66.078,
+  "source": {
+   "id": 18039,
+   "voice": "Yaoyao",
+   "text": "替换",
+   "lang": "zh",
+   "mode": "direct",
+   "label": "Replace",
+   "group": "basic",
+   "split": "test"
+  },
+  "signal": "Replace",
+  "gate": "target",
+  "fps": 15,
+  "correct": true,
+  "hit": true,
+  "trigger": 39818.4185939,
+  "observed": 39818.4473354,
+  "visible_ms": 28.741,
+  "camera_ms": 10.932,
+  "encode_ms": 39.116,
+  "temporal_ms": 13.008,
+  "image_serial": 2,
+  "previous_serial": 1,
+  "prediction": {
+   "tag": 1,
+   "point": [
+    553,
+    73
+   ],
+   "partial": false,
+   "decision_ms": 235.107,
+   "sequence": 2,
+   "current_tokens": 210,
+   "joint_tokens": 50,
+   "output": "x:838, y:228",
+   "tokens": [
+    87,
+    25,
+    23,
+    18,
+    23,
+    11,
+    374,
+    25,
+    17,
+    17,
+    23,
+    248046
+   ],
+   "finish": "stop",
+   "ms": 234.13,
+   "first_ms": 157.227,
+   "n": 353,
+   "reused": 0,
+   "read": 353,
+   "pp_ms": 147.2,
+   "decode_ms": 83.4,
+   "audio_tokens": 1,
+   "vision_tokens": 260,
+   "audio_keys": [
+    "738b9555ba5fca"
+   ],
+   "image_keys": [
+    "f8928148becf73",
+    "a041f52cb33934"
+   ],
+   "pin": 0,
+   "prior_turns": 0
+  },
+  "captured": 39818.4582677,
+  "visual_ready": 39818.5154583,
+  "proposal_ready": 39818.7507531,
+  "box": [
+   490,
+   62,
+   627,
+   85
+  ],
+  "event": {
+   "start": 39818.7671393,
+   "press": 39818.7672258,
+   "release": 39818.7679044,
+   "returned": 39818.7702771,
+   "at": [
+    553,
+    73
+   ],
+   "client": [
+    63,
+    11
+   ],
+   "child": 1315192,
+   "check_ms": 13.733,
+   "check_reads": 1
+  },
+  "outcome": {
+   "effect": true,
+   "before": {
+    "selection": [
+     28,
+     32
+    ],
+    "length": 121
+   },
+   "after": {
+    "selection": [
+     42,
+     46
+    ],
+    "length": 123,
+    "visible": true,
+    "status": ""
+   },
+   "ack": 39818.7711055
+  },
+  "change_ms": 322.942,
+  "trigger_ms": 351.683,
+  "before": "watchRelease_029_previous.png",
+  "screen": "watchRelease_029.png",
+  "video_stats": {
+   "captures": 10,
+   "encoded": 2,
+   "joint": 1,
+   "coalesced": 0,
+   "duplicate": 6,
+   "failures": 0
+  }
+ },
+ {
+  "i": 30,
+  "set": "paired",
+  "pair": 15,
+  "from_tab": "replace",
+  "to_tab": "find",
+  "width": 3,
+  "phase_ms": 24.24,
+  "source": {
+   "id": 18186,
+   "voice": "Yaoyao",
+   "text": "你帮我点一下查找下一个",
+   "lang": "zh",
+   "mode": "direct",
+   "label": "Find Next",
+   "group": "basic",
+   "split": "test"
+  },
+  "signal": "Find Next",
+  "gate": "target",
+  "fps": 15,
+  "correct": true,
+  "hit": true,
+  "trigger": 39819.028365,
+  "observed": 39819.0336036,
+  "visible_ms": 5.239,
+  "camera_ms": 59.053,
+  "encode_ms": 38.973,
+  "temporal_ms": 12.446,
+  "image_serial": 2,
+  "previous_serial": 1,
+  "prediction": {
+   "tag": 1,
+   "point": [
+    553,
+    45
+   ],
+   "partial": false,
+   "decision_ms": 206.756,
+   "sequence": 2,
+   "current_tokens": 210,
+   "joint_tokens": 50,
+   "output": "838,142",
+   "tokens": [
+    23,
+    18,
+    23,
+    11,
+    16,
+    19,
+    17,
+    248046
+   ],
+   "finish": "stop",
+   "ms": 205.832,
+   "first_ms": 158.706,
+   "n": 354,
+   "reused": 0,
+   "read": 354,
+   "pp_ms": 148.7,
+   "decode_ms": 53.8,
+   "audio_tokens": 2,
+   "vision_tokens": 260,
+   "audio_keys": [
+    "5105fbfb01b5ff"
+   ],
+   "image_keys": [
+    "e54db0d3bcb9c4",
+    "f67fdd858007de"
+   ],
+   "pin": 0,
+   "prior_turns": 0
+  },
+  "captured": 39819.0926566,
+  "visual_ready": 39819.1493221,
+  "proposal_ready": 39819.3562614,
+  "box": [
+   490,
+   33,
+   627,
+   56
+  ],
+  "event": {
+   "start": 39819.3688457,
+   "press": 39819.3689027,
+   "release": 39819.3692615,
+   "returned": 39819.3701277,
+   "at": [
+    553,
+    45
+   ],
+   "client": [
+    63,
+    12
+   ],
+   "child": 15139506,
+   "check_ms": 9.921,
+   "check_reads": 1
+  },
+  "outcome": {
+   "effect": true,
+   "before": {
+    "selection": [
+     28,
+     32
+    ],
+    "length": 121
+   },
+   "after": {
+    "selection": [
+     40,
+     44
+    ],
+    "length": 121,
+    "visible": true,
+    "status": ""
+   },
+   "ack": 39819.371331
+  },
+  "change_ms": 336.524,
+  "trigger_ms": 341.763,
+  "before": "watchRelease_030_previous.png",
+  "screen": "watchRelease_030.png",
+  "video_stats": {
+   "captures": 9,
+   "encoded": 2,
+   "joint": 1,
+   "coalesced": 0,
+   "duplicate": 5,
+   "failures": 0
+  }
+ },
+ {
+  "i": 31,
+  "set": "anchor",
+  "pair": 15,
+  "from_tab": "replace",
+  "to_tab": "find",
+  "width": 3,
+  "phase_ms": 24.24,
+  "source": {
+   "id": 18186,
+   "voice": "Yaoyao",
+   "text": "你帮我点一下查找下一个",
+   "lang": "zh",
+   "mode": "direct",
+   "label": "Find Next",
+   "group": "basic",
+   "split": "test"
+  },
+  "signal": "Find Next",
+  "gate": "target",
+  "fps": 15,
+  "correct": true,
+  "hit": true,
+  "trigger": 39819.6098237,
+  "observed": 39819.6148256,
+  "visible_ms": 5.002,
+  "camera_ms": 65.05,
+  "encode_ms": 39.202,
+  "temporal_ms": 0.0,
+  "image_serial": 2,
+  "previous_serial": 1,
+  "prediction": {
+   "tag": 1,
+   "point": [
+    552,
+    44
+   ],
+   "partial": false,
+   "decision_ms": 197.674,
+   "sequence": 2,
+   "current_tokens": 210,
+   "joint_tokens": 0,
+   "output": "836,139",
+   "tokens": [
+    23,
+    18,
+    21,
+    11,
+    16,
+    18,
+    24,
+    248046
+   ],
+   "finish": "stop",
+   "ms": 196.907,
+   "first_ms": 149.165,
+   "n": 286,
+   "reused": 0,
+   "read": 286,
+   "pp_ms": 140.1,
+   "decode_ms": 54.1,
+   "audio_tokens": 2,
+   "vision_tokens": 210,
+   "audio_keys": [
+    "5105fbfb01b5ff"
+   ],
+   "image_keys": [
+    "f67fdd858007de"
+   ],
+   "pin": 0,
+   "prior_turns": 0
+  },
+  "captured": 39819.6798751,
+  "visual_ready": 39819.7232433,
+  "proposal_ready": 39819.9211331,
+  "box": [
+   490,
+   33,
+   627,
+   56
+  ],
+  "event": {
+   "start": 39819.9342385,
+   "press": 39819.934361,
+   "release": 39819.9347195,
+   "returned": 39819.9354637,
+   "at": [
+    552,
+    44
+   ],
+   "client": [
+    62,
+    11
+   ],
+   "child": 15139506,
+   "check_ms": 10.642,
+   "check_reads": 1
+  },
+  "outcome": {
+   "effect": true,
+   "before": {
+    "selection": [
+     28,
+     32
+    ],
+    "length": 121
+   },
+   "after": {
+    "selection": [
+     40,
+     44
+    ],
+    "length": 121,
+    "visible": true,
+    "status": ""
+   },
+   "ack": 39819.9366056
+  },
+  "change_ms": 320.638,
+  "trigger_ms": 325.64,
+  "before": "watchRelease_031_previous.png",
+  "screen": "watchRelease_031.png",
+  "video_stats": {
+   "captures": 9,
+   "encoded": 2,
+   "joint": 0,
+   "coalesced": 0,
+   "duplicate": 5,
+   "failures": 0
+  }
+ },
+ {
+  "i": 32,
+  "set": "anchor",
+  "pair": 16,
+  "from_tab": "find",
+  "to_tab": "replace",
+  "width": 4,
+  "phase_ms": 77.004,
+  "source": {
+   "id": 18190,
+   "voice": "Yaoyao",
+   "text": "你帮我点一下替换全部",
+   "lang": "zh",
+   "mode": "direct",
+   "label": "Replace All",
+   "group": "basic",
+   "split": "test"
+  },
+  "signal": "Replace All",
+  "gate": "target",
+  "fps": 15,
+  "correct": true,
+  "hit": true,
+  "trigger": 39820.2453629,
+  "observed": 39820.2521144,
+  "visible_ms": 6.751,
+  "camera_ms": 85.179,
+  "encode_ms": 41.343,
+  "temporal_ms": 0.0,
+  "image_serial": 2,
+  "previous_serial": 1,
+  "prediction": {
+   "tag": 1,
+   "point": [
+    636,
+    101
+   ],
+   "partial": false,
+   "decision_ms": 201.404,
+   "sequence": 2,
+   "current_tokens": 230,
+   "joint_tokens": 0,
+   "output": "855,318",
+   "tokens": [
+    23,
+    20,
+    20,
+    11,
+    18,
+    16,
+    23,
+    248046
+   ],
+   "finish": "stop",
+   "ms": 200.499,
+   "first_ms": 152.165,
+   "n": 306,
+   "reused": 0,
+   "read": 306,
+   "pp_ms": 142.8,
+   "decode_ms": 54.8,
+   "audio_tokens": 2,
+   "vision_tokens": 230,
+   "audio_keys": [
+    "85aed2194885cc"
+   ],
+   "image_keys": [
+    "36d7f79dafc6b7"
+   ],
+   "pin": 0,
+   "prior_turns": 0
+  },
+  "captured": 39820.3372931,
+  "visual_ready": 39820.3835686,
+  "proposal_ready": 39820.5851823,
+  "box": [
+   574,
+   91,
+   711,
+   114
+  ],
+  "event": {
+   "start": 39820.6000195,
+   "press": 39820.600098,
+   "release": 39820.6006188,
+   "returned": 39820.6033163,
+   "at": [
+    636,
+    101
+   ],
+   "client": [
+    62,
+    10
+   ],
+   "child": 1446248,
+   "check_ms": 12.115,
+   "check_reads": 1
+  },
+  "outcome": {
+   "effect": true,
+   "before": {
+    "selection": [
+     28,
+     32
+    ],
+    "length": 121
+   },
+   "after": {
+    "selection": [
+     28,
+     28
+    ],
+    "length": 129,
+    "visible": true,
+    "status": ""
+   },
+   "ack": 39820.6039622
+  },
+  "change_ms": 351.202,
+  "trigger_ms": 357.953,
+  "before": "watchRelease_032_previous.png",
+  "screen": "watchRelease_032.png",
+  "video_stats": {
+   "captures": 10,
+   "encoded": 2,
+   "joint": 0,
+   "coalesced": 0,
+   "duplicate": 6,
+   "failures": 0
+  }
+ },
+ {
+  "i": 33,
+  "set": "paired",
+  "pair": 16,
+  "from_tab": "find",
+  "to_tab": "replace",
+  "width": 4,
+  "phase_ms": 77.004,
+  "source": {
+   "id": 18190,
+   "voice": "Yaoyao",
+   "text": "你帮我点一下替换全部",
+   "lang": "zh",
+   "mode": "direct",
+   "label": "Replace All",
+   "group": "basic",
+   "split": "test"
+  },
+  "signal": "Replace All",
+  "gate": "target",
+  "fps": 15,
+  "correct": true,
+  "hit": true,
+  "trigger": 39820.8950226,
+  "observed": 39820.9007799,
+  "visible_ms": 5.757,
+  "camera_ms": 85.158,
+  "encode_ms": 42.178,
+  "temporal_ms": 11.315,
+  "image_serial": 2,
+  "previous_serial": 1,
+  "prediction": {
+   "tag": 1,
+   "point": [
+    635,
+    101
+   ],
+   "partial": false,
+   "decision_ms": 233.093,
+   "sequence": 2,
+   "current_tokens": 230,
+   "joint_tokens": 40,
+   "output": "x,y=853,318",
+   "tokens": [
+    87,
+    7127,
+    28,
+    23,
+    20,
+    18,
+    11,
+    18,
+    16,
+    23,
+    248046
+   ],
+   "finish": "stop",
+   "ms": 232.142,
+   "first_ms": 162.608,
+   "n": 364,
+   "reused": 0,
+   "read": 364,
+   "pp_ms": 152.8,
+   "decode_ms": 76.0,
+   "audio_tokens": 2,
+   "vision_tokens": 270,
+   "audio_keys": [
+    "85aed2194885cc"
+   ],
+   "image_keys": [
+    "34f9fa78e2dd19",
+    "36d7f79dafc6b7"
+   ],
+   "pin": 0,
+   "prior_turns": 0
+  },
+  "captured": 39820.9859378,
+  "visual_ready": 39821.045434,
+  "proposal_ready": 39821.2787441,
+  "box": [
+   574,
+   91,
+   711,
+   114
+  ],
+  "event": {
+   "start": 39821.3141405,
+   "press": 39821.3143488,
+   "release": 39821.3149207,
+   "returned": 39821.3176621,
+   "at": [
+    635,
+    101
+   ],
+   "client": [
+    61,
+    10
+   ],
+   "child": 1446248,
+   "check_ms": 31.624,
+   "check_reads": 1
+  },
+  "outcome": {
+   "effect": true,
+   "before": {
+    "selection": [
+     28,
+     32
+    ],
+    "length": 121
+   },
+   "after": {
+    "selection": [
+     28,
+     28
+    ],
+    "length": 129,
+    "visible": true,
+    "status": ""
+   },
+   "ack": 39821.3183214
+  },
+  "change_ms": 416.882,
+  "trigger_ms": 422.64,
+  "before": "watchRelease_033_previous.png",
+  "screen": "watchRelease_033.png",
+  "video_stats": {
+   "captures": 11,
+   "encoded": 2,
+   "joint": 1,
+   "coalesced": 0,
+   "duplicate": 7,
+   "failures": 0
+  }
+ },
+ {
+  "i": 34,
+  "set": "paired",
+  "pair": 17,
+  "from_tab": "replace",
+  "to_tab": "find",
+  "width": 4,
+  "phase_ms": 70.761,
+  "source": {
+   "id": 18091,
+   "voice": "Yaoyao",
+   "text": "计数",
+   "lang": "zh",
+   "mode": "direct",
+   "label": "Count",
+   "group": "basic",
+   "split": "test"
+  },
+  "signal": "Count",
+  "gate": "target",
+  "fps": 15,
+  "correct": true,
+  "hit": true,
+  "trigger": 39821.613904,
+  "observed": 39821.6473794,
+  "visible_ms": 33.475,
+  "camera_ms": 9.491,
+  "encode_ms": 41.677,
+  "temporal_ms": 11.209,
+  "image_serial": 2,
+  "previous_serial": 1,
+  "prediction": {
+   "tag": 1,
+   "point": [
+    637,
+    73
+   ],
+   "partial": false,
+   "decision_ms": 245.114,
+   "sequence": 2,
+   "current_tokens": 230,
+   "joint_tokens": 40,
+   "output": "856,228",
+   "tokens": [
+    23,
+    20,
+    21,
+    11,
+    17,
+    17,
+    23,
+    248046
+   ],
+   "finish": "stop",
+   "ms": 244.153,
+   "first_ms": 191.32,
+   "n": 363,
+   "reused": 0,
+   "read": 363,
+   "pp_ms": 179.6,
+   "decode_ms": 61.2,
+   "audio_tokens": 1,
+   "vision_tokens": 270,
+   "audio_keys": [
+    "0fc0db54b92677"
+   ],
+   "image_keys": [
+    "ecd0ad0962de15",
+    "aa33068c077da3"
+   ],
+   "pin": 0,
+   "prior_turns": 0
+  },
+  "captured": 39821.6568706,
+  "visual_ready": 39821.7157415,
+  "proposal_ready": 39821.9610864,
+  "box": [
+   574,
+   62,
+   711,
+   85
+  ],
+  "event": {
+   "start": 39821.9753469,
+   "press": 39821.9753983,
+   "release": 39821.9759111,
+   "returned": 39821.9771461,
+   "at": [
+    637,
+    73
+   ],
+   "client": [
+    63,
+    11
+   ],
+   "child": 1315180,
+   "check_ms": 10.804,
+   "check_reads": 1
+  },
+  "outcome": {
+   "effect": true,
+   "before": {
+    "selection": [
+     28,
+     32
+    ],
+    "length": 121
+   },
+   "after": {
+    "selection": [
+     28,
+     32
+    ],
+    "length": 121,
+    "visible": true,
+    "status": "",
+    "changed_status_pixels": 535
+   },
+   "ack": 39821.9871129
+  },
+  "change_ms": 329.767,
+  "trigger_ms": 363.242,
+  "before": "watchRelease_034_previous.png",
+  "screen": "watchRelease_034.png",
+  "video_stats": {
+   "captures": 10,
+   "encoded": 2,
+   "joint": 1,
+   "coalesced": 0,
+   "duplicate": 6,
+   "failures": 0
+  }
+ },
+ {
+  "i": 35,
+  "set": "anchor",
+  "pair": 17,
+  "from_tab": "replace",
+  "to_tab": "find",
+  "width": 4,
+  "phase_ms": 70.761,
+  "source": {
+   "id": 18091,
+   "voice": "Yaoyao",
+   "text": "计数",
+   "lang": "zh",
+   "mode": "direct",
+   "label": "Count",
+   "group": "basic",
+   "split": "test"
+  },
+  "signal": "Count",
+  "gate": "target",
+  "fps": 15,
+  "correct": true,
+  "hit": true,
+  "trigger": 39822.2788563,
+  "observed": 39822.2847948,
+  "visible_ms": 5.938,
+  "camera_ms": 80.477,
+  "encode_ms": 41.631,
+  "temporal_ms": 0.0,
+  "image_serial": 2,
+  "previous_serial": 1,
+  "prediction": {
+   "tag": 1,
+   "point": [
+    641,
+    74
+   ],
+   "partial": false,
+   "decision_ms": 204.228,
+   "sequence": 2,
+   "current_tokens": 230,
+   "joint_tokens": 0,
+   "output": "862,233",
+   "tokens": [
+    23,
+    21,
+    17,
+    11,
+    17,
+    18,
+    18,
+    248046
+   ],
+   "finish": "stop",
+   "ms": 203.409,
+   "first_ms": 154.687,
+   "n": 305,
+   "reused": 0,
+   "read": 305,
+   "pp_ms": 143.8,
+   "decode_ms": 55.2,
+   "audio_tokens": 1,
+   "vision_tokens": 230,
+   "audio_keys": [
+    "0fc0db54b92677"
+   ],
+   "image_keys": [
+    "aa33068c077da3"
+   ],
+   "pin": 0,
+   "prior_turns": 0
+  },
+  "captured": 39822.3652715,
+  "visual_ready": 39822.4117188,
+  "proposal_ready": 39822.616161,
+  "box": [
+   574,
+   62,
+   711,
+   85
+  ],
+  "event": {
+   "start": 39822.6290645,
+   "press": 39822.6291126,
+   "release": 39822.6295919,
+   "returned": 39822.6309086,
+   "at": [
+    641,
+    74
+   ],
+   "client": [
+    67,
+    12
+   ],
+   "child": 1315180,
+   "check_ms": 9.578,
+   "check_reads": 1
+  },
+  "outcome": {
+   "effect": true,
+   "before": {
+    "selection": [
+     28,
+     32
+    ],
+    "length": 121
+   },
+   "after": {
+    "selection": [
+     28,
+     32
+    ],
+    "length": 121,
+    "visible": true,
+    "status": "",
+    "changed_status_pixels": 535
+   },
+   "ack": 39822.6409164
+  },
+  "change_ms": 346.114,
+  "trigger_ms": 352.052,
+  "before": "watchRelease_035_previous.png",
+  "screen": "watchRelease_035.png",
+  "video_stats": {
+   "captures": 10,
+   "encoded": 2,
+   "joint": 0,
+   "coalesced": 0,
+   "duplicate": 6,
+   "failures": 0
+  }
+ },
+ {
+  "i": 36,
+  "set": "anchor",
+  "pair": 18,
+  "from_tab": "find",
+  "to_tab": "replace",
+  "width": 4,
+  "phase_ms": 77.364,
+  "source": {
+   "id": 18038,
+   "voice": "Yaoyao",
+   "text": "你帮我点一下替换",
+   "lang": "zh",
+   "mode": "direct",
+   "label": "Replace",
+   "group": "basic",
+   "split": "test"
+  },
+  "signal": "Replace",
+  "gate": "target",
+  "fps": 15,
+  "correct": true,
+  "hit": true,
+  "trigger": 39822.9377554,
+  "observed": 39822.9429477,
+  "visible_ms": 5.192,
+  "camera_ms": 78.512,
+  "encode_ms": 41.851,
+  "temporal_ms": 0.0,
+  "image_serial": 2,
+  "previous_serial": 1,
+  "prediction": {
+   "tag": 1,
+   "point": [
+    637,
+    74
+   ],
+   "partial": false,
+   "decision_ms": 201.075,
+   "sequence": 2,
+   "current_tokens": 230,
+   "joint_tokens": 0,
+   "output": "856,231",
+   "tokens": [
+    23,
+    20,
+    21,
+    11,
+    17,
+    18,
+    16,
+    248046
+   ],
+   "finish": "stop",
+   "ms": 200.266,
+   "first_ms": 152.787,
+   "n": 305,
+   "reused": 0,
+   "read": 305,
+   "pp_ms": 142.8,
+   "decode_ms": 53.9,
+   "audio_tokens": 1,
+   "vision_tokens": 230,
+   "audio_keys": [
+    "2db007af4e6fef"
+   ],
+   "image_keys": [
+    "36d7f79dafc6b7"
+   ],
+   "pin": 0,
+   "prior_turns": 0
+  },
+  "captured": 39823.0214597,
+  "visual_ready": 39823.0680473,
+  "proposal_ready": 39823.2693265,
+  "box": [
+   574,
+   62,
+   711,
+   85
+  ],
+  "event": {
+   "start": 39823.3094347,
+   "press": 39823.3096207,
+   "release": 39823.3101243,
+   "returned": 39823.3125902,
+   "at": [
+    637,
+    74
+   ],
+   "client": [
+    63,
+    12
+   ],
+   "child": 1315192,
+   "check_ms": 32.912,
+   "check_reads": 3
+  },
+  "outcome": {
+   "effect": true,
+   "before": {
+    "selection": [
+     28,
+     32
+    ],
+    "length": 121
+   },
+   "after": {
+    "selection": [
+     42,
+     46
+    ],
+    "length": 123,
+    "visible": true,
+    "status": ""
+   },
+   "ack": 39823.3147591
+  },
+  "change_ms": 369.643,
+  "trigger_ms": 374.835,
+  "before": "watchRelease_036_previous.png",
+  "screen": "watchRelease_036.png",
+  "video_stats": {
+   "captures": 10,
+   "encoded": 2,
+   "joint": 0,
+   "coalesced": 0,
+   "duplicate": 6,
+   "failures": 0
+  }
+ },
+ {
+  "i": 37,
+  "set": "paired",
+  "pair": 18,
+  "from_tab": "find",
+  "to_tab": "replace",
+  "width": 4,
+  "phase_ms": 77.364,
+  "source": {
+   "id": 18038,
+   "voice": "Yaoyao",
+   "text": "你帮我点一下替换",
+   "lang": "zh",
+   "mode": "direct",
+   "label": "Replace",
+   "group": "basic",
+   "split": "test"
+  },
+  "signal": "Replace",
+  "gate": "target",
+  "fps": 15,
+  "correct": true,
+  "hit": true,
+  "trigger": 39823.6397744,
+  "observed": 39823.6471316,
+  "visible_ms": 7.357,
+  "camera_ms": 71.459,
+  "encode_ms": 41.68,
+  "temporal_ms": 11.193,
+  "image_serial": 3,
+  "previous_serial": 1,
+  "prediction": {
+   "tag": 1,
+   "point": [
+    644,
+    74
+   ],
+   "partial": false,
+   "decision_ms": 238.242,
+   "sequence": 3,
+   "current_tokens": 230,
+   "joint_tokens": 40,
+   "output": "x,y=866,231",
+   "tokens": [
+    87,
+    7127,
+    28,
+    23,
+    21,
+    21,
+    11,
+    17,
+    18,
+    16,
+    248046
+   ],
+   "finish": "stop",
+   "ms": 237.286,
+   "first_ms": 169.545,
+   "n": 363,
+   "reused": 0,
+   "read": 363,
+   "pp_ms": 158.9,
+   "decode_ms": 75.1,
+   "audio_tokens": 1,
+   "vision_tokens": 270,
+   "audio_keys": [
+    "2db007af4e6fef"
+   ],
+   "image_keys": [
+    "f0108adfd54363",
+    "36d7f79dafc6b7"
+   ],
+   "pin": 0,
+   "prior_turns": 0
+  },
+  "captured": 39823.7185903,
+  "visual_ready": 39823.7776846,
+  "proposal_ready": 39824.016137,
+  "box": [
+   574,
+   62,
+   711,
+   85
+  ],
+  "event": {
+   "start": 39824.033175,
+   "press": 39824.0332893,
+   "release": 39824.0338501,
+   "returned": 39824.0361558,
+   "at": [
+    644,
+    74
+   ],
+   "client": [
+    70,
+    12
+   ],
+   "child": 1315192,
+   "check_ms": 12.192,
+   "check_reads": 1
+  },
+  "outcome": {
+   "effect": true,
+   "before": {
+    "selection": [
+     28,
+     32
+    ],
+    "length": 121
+   },
+   "after": {
+    "selection": [
+     42,
+     46
+    ],
+    "length": 123,
+    "visible": true,
+    "status": ""
+   },
+   "ack": 39824.037073
+  },
+  "change_ms": 389.024,
+  "trigger_ms": 396.381,
+  "before": "watchRelease_037_previous.png",
+  "screen": "watchRelease_037.png",
+  "video_stats": {
+   "captures": 13,
+   "encoded": 3,
+   "joint": 2,
+   "coalesced": 0,
+   "duplicate": 6,
+   "failures": 0
+  }
+ },
+ {
+  "i": 38,
+  "set": "paired",
+  "pair": 19,
+  "from_tab": "replace",
+  "to_tab": "find",
+  "width": 4,
+  "phase_ms": 52.38,
+  "source": {
+   "id": 18187,
+   "voice": "Yaoyao",
+   "text": "查找下一个",
+   "lang": "zh",
+   "mode": "direct",
+   "label": "Find Next",
+   "group": "basic",
+   "split": "test"
+  },
+  "signal": "Find Next",
+  "gate": "target",
+  "fps": 15,
+  "correct": true,
+  "hit": true,
+  "trigger": 39824.311808,
+  "observed": 39824.3185864,
+  "visible_ms": 6.778,
+  "camera_ms": 34.657,
+  "encode_ms": 41.598,
+  "temporal_ms": 11.291,
+  "image_serial": 2,
+  "previous_serial": 1,
+  "prediction": {
+   "tag": 1,
+   "point": [
+    647,
+    47
+   ],
+   "partial": false,
+   "decision_ms": 211.137,
+   "sequence": 2,
+   "current_tokens": 230,
+   "joint_tokens": 40,
+   "output": "869,148",
+   "tokens": [
+    23,
+    21,
+    24,
+    11,
+    16,
+    19,
+    23,
+    248046
+   ],
+   "finish": "stop",
+   "ms": 210.182,
+   "first_ms": 160.759,
+   "n": 364,
+   "reused": 0,
+   "read": 364,
+   "pp_ms": 150.1,
+   "decode_ms": 56.2,
+   "audio_tokens": 2,
+   "vision_tokens": 270,
+   "audio_keys": [
+    "47104e248b1411"
+   ],
+   "image_keys": [
+    "ecd0ad0962de15",
+    "aa33068c077da3"
+   ],
+   "pin": 0,
+   "prior_turns": 0
+  },
+  "captured": 39824.3532436,
+  "visual_ready": 39824.4119317,
+  "proposal_ready": 39824.6232829,
+  "box": [
+   574,
+   33,
+   711,
+   56
+  ],
+  "event": {
+   "start": 39824.6356459,
+   "press": 39824.6357937,
+   "release": 39824.6361716,
+   "returned": 39824.6369582,
+   "at": [
+    647,
+    47
+   ],
+   "client": [
+    73,
+    14
+   ],
+   "child": 15139506,
+   "check_ms": 9.517,
+   "check_reads": 1
+  },
+  "outcome": {
+   "effect": true,
+   "before": {
+    "selection": [
+     28,
+     32
+    ],
+    "length": 121
+   },
+   "after": {
+    "selection": [
+     40,
+     44
+    ],
+    "length": 121,
+    "visible": true,
+    "status": ""
+   },
+   "ack": 39824.6381526
+  },
+  "change_ms": 318.372,
+  "trigger_ms": 325.15,
+  "before": "watchRelease_038_previous.png",
+  "screen": "watchRelease_038.png",
+  "video_stats": {
+   "captures": 9,
+   "encoded": 2,
+   "joint": 1,
+   "coalesced": 0,
+   "duplicate": 5,
+   "failures": 0
+  }
+ },
+ {
+  "i": 39,
+  "set": "anchor",
+  "pair": 19,
+  "from_tab": "replace",
+  "to_tab": "find",
+  "width": 4,
+  "phase_ms": 52.38,
+  "source": {
+   "id": 18187,
+   "voice": "Yaoyao",
+   "text": "查找下一个",
+   "lang": "zh",
+   "mode": "direct",
+   "label": "Find Next",
+   "group": "basic",
+   "split": "test"
+  },
+  "signal": "Find Next",
+  "gate": "target",
+  "fps": 15,
+  "correct": true,
+  "hit": true,
+  "trigger": 39824.9245026,
+  "observed": 39824.9303495,
+  "visible_ms": 5.847,
+  "camera_ms": 28.346,
+  "encode_ms": 41.523,
+  "temporal_ms": 0.0,
+  "image_serial": 2,
+  "previous_serial": 1,
+  "prediction": {
+   "tag": 1,
+   "point": [
+    652,
+    45
+   ],
+   "partial": false,
+   "decision_ms": 203.882,
+   "sequence": 2,
+   "current_tokens": 230,
+   "joint_tokens": 0,
+   "output": "877,142",
+   "tokens": [
+    23,
+    22,
+    22,
+    11,
+    16,
+    19,
+    17,
+    248046
+   ],
+   "finish": "stop",
+   "ms": 203.067,
+   "first_ms": 154.422,
+   "n": 306,
+   "reused": 0,
+   "read": 306,
+   "pp_ms": 145.2,
+   "decode_ms": 55.1,
+   "audio_tokens": 2,
+   "vision_tokens": 230,
+   "audio_keys": [
+    "47104e248b1411"
+   ],
+   "image_keys": [
+    "aa33068c077da3"
+   ],
+   "pin": 0,
+   "prior_turns": 0
+  },
+  "captured": 39824.9586951,
+  "visual_ready": 39825.0048669,
+  "proposal_ready": 39825.2089726,
+  "box": [
+   574,
+   33,
+   711,
+   56
+  ],
+  "event": {
+   "start": 39825.2213397,
+   "press": 39825.2214393,
+   "release": 39825.2219394,
+   "returned": 39825.2227835,
+   "at": [
+    652,
+    45
+   ],
+   "client": [
+    78,
+    12
+   ],
+   "child": 15139506,
+   "check_ms": 9.178,
+   "check_reads": 1
+  },
+  "outcome": {
+   "effect": true,
+   "before": {
+    "selection": [
+     28,
+     32
+    ],
+    "length": 121
+   },
+   "after": {
+    "selection": [
+     40,
+     44
+    ],
+    "length": 121,
+    "visible": true,
+    "status": ""
+   },
+   "ack": 39825.2239059
+  },
+  "change_ms": 292.434,
+  "trigger_ms": 298.281,
+  "before": "watchRelease_039_previous.png",
+  "screen": "watchRelease_039.png",
+  "video_stats": {
+   "captures": 9,
+   "encoded": 2,
+   "joint": 0,
+   "coalesced": 0,
+   "duplicate": 5,
+   "failures": 0
+  }
+ }
+]

@@ -1,0 +1,55 @@
+--- a/terminal/tools/vision/own/own_reader.cpp
++++ b/terminal/tools/vision/own/own_reader.cpp
+@@ -92,9 +92,10 @@
+     }
+     std::fprintf(stderr, "strata-vision: own tower (%s, %d layers, width %d) loaded in %.1f s, %s\n", geo.projector.c_str(), geo.layers, geo.width,
+                  std::chrono::duration<double>(clock::now() - load_t0).count(), o.gpu ? "on the GPU" : ("on the CPU, " + std::to_string(threads) + " threads").c_str());
++    const PreparedImage* older=nullptr;
+     auto encode = [&](const PreparedImage& prep, std::vector<float>& rows, int& nx, int& ny, std::string& e) {
+ #ifdef STRATA_VIT_GPU
+-        if (gpu) return gpu->encode(prep, rows, nx, ny, e);
++        if (gpu) return gpu->encode(prep, rows, nx, ny, e, older);
+ #endif
+         if (fast) return fast->encode(prep, threads, rows, nx, ny, e);
+         return cpu->encode(prep, threads, rows, nx, ny, e);
+@@ -120,6 +121,20 @@
+     std::printf("READY %d own\n", geo.out_dim);   // the third word names the reader (a server reads only the start: "READY")
+     std::fflush(stdout);
+ 
++    // Local fixture protocol: an optional suffix "#x,y,w,h" selects an aligned viewport.
++    auto read_frame=[&](const std::string& input, ImageU8& out, std::string& e) {
++        size_t p=input.find('#');
++        if (!image_load_file(input.substr(0,p),out,e))return false;
++        if (p==std::string::npos)return true;
++        int x=0,y=0,w=0,h=0;
++        if (std::sscanf(input.c_str()+p+1,"%d,%d,%d,%d",&x,&y,&w,&h)!=4 || x<0 || y<0 || w<32 || h<32 ||
++            x>out.w-w || y>out.h-h || x%32 || y%32 || w%32 || h%32) { e="bad crop";return false; }
++        ImageU8 box; box.w=w;box.h=h;box.rgb.resize((size_t)w*h*3);
++        for(int k=0;k<h;++k)
++            std::copy_n(out.rgb.data()+((size_t)(y+k)*out.w+x)*3,(size_t)w*3,box.rgb.data()+(size_t)k*w*3);
++        out=std::move(box);
++        return true;
++    };
+     std::string line;
+     while (std::getline(std::cin, line)) {
+         while (!line.empty() && (line.back() == '\r' || line.back() == '\n')) line.pop_back();
+@@ -128,8 +143,17 @@
+         if (!parse_enc(line, img, out)) { std::printf("ERR expected: ENC <image> <output>\n"); std::fflush(stdout); continue; }
+         const auto t0 = clock::now();
+         ImageU8 src;
+-        PreparedImage prep;
+-        if (!image_load_file(img, src, err)) { std::printf("ERR cannot read the image %s\n", img.c_str()); std::fflush(stdout); continue; }
++        PreparedImage prep, prior;
++        older=nullptr;
++        size_t split=img.find('|');
++        if(split!=std::string::npos) {
++            if(!o.gpu || geo.patch_taps!=2 || !read_frame(img.substr(0,split), src, err) ||
++              !prepare_image(src,geo,o.min_tokens,o.max_tokens,prior,err)) {
++                std::printf("ERR first frame, wrong backend or missing time tap\n");std::fflush(stdout);continue;
++            }
++            img=img.substr(split+1);older=&prior;
++        }
++        if (!read_frame(img, src, err)) { std::printf("ERR cannot read the image %s\n", img.c_str()); std::fflush(stdout); continue; }
+         if (!prepare_image(src, geo, o.min_tokens, o.max_tokens, prep, err)) { std::printf("ERR the image could not be preprocessed (%s)\n", err.c_str()); std::fflush(stdout); continue; }
+         const int n_expect = (prep.w / geo.align()) * (prep.h / geo.align());
+         // never silently produce many times the budget (I7, #3690): over the limit (a rounding margin of an eighth) the picture is refused

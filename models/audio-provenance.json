@@ -1,0 +1,11 @@
+{
+  "model": "Qwen/Qwen3-Omni-30B-A3B-Instruct",
+  "revision": "26291f793822fb6be9555850f06dfe95f2d7e695",
+  "tensor_count": 525,
+  "bytes": 1295854336,
+  "source_size": 4997899632,
+  "expected_sha256": "f95d142b727fbd0698f0ed9478e222d4f29467df855e21862e46bd1401049065",
+  "payload_sha256": "a7a81b2bb0079a0b91e9a0f9a2febee1c671ecf22031aa81767bbf0b94d25df5",
+  "source_sha256": "f95d142b727fbd0698f0ed9478e222d4f29467df855e21862e46bd1401049065",
+  "file_sha256": "f1ffe6c494095d2c1d5dc4777c6546b9c2accfa6d459717056909a889ae1e4ff"
+}

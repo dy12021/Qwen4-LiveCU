@@ -1,0 +1,4 @@
+torch>=2.6,<3
+numpy>=1.26,<3
+safetensors>=0.5,<1
+requests>=2.32,<3

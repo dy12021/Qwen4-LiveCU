@@ -1,0 +1,2136 @@
+[
+ {
+  "condition": "native",
+  "expected": "查找下一个",
+  "signal": "Find Next",
+  "box": [
+   455,
+   68,
+   621,
+   103
+  ],
+  "hit": true,
+  "tag": 1,
+  "point": [
+   537,
+   90
+  ],
+  "partial": false,
+  "decision_ms": 269.006,
+  "sequence": 1,
+  "current_tokens": 240,
+  "joint_tokens": 0,
+  "output": "x:828,y:244",
+  "tokens": [
+   87,
+   25,
+   23,
+   17,
+   23,
+   7127,
+   25,
+   17,
+   19,
+   19,
+   248046
+  ],
+  "finish": "stop",
+  "ms": 267.96,
+  "first_ms": 193.854,
+  "n": 316,
+  "reused": 0,
+  "read": 316,
+  "pp_ms": 168.9,
+  "decode_ms": 93.7,
+  "audio_tokens": 2,
+  "vision_tokens": 240,
+  "audio_keys": [
+   "47104e248b1411"
+  ],
+  "image_keys": [
+   "6b0717fdc895a2"
+  ],
+  "pin": 0,
+  "prior_turns": 0
+ },
+ {
+  "condition": "native",
+  "expected": "替换",
+  "signal": "Replace",
+  "box": [
+   455,
+   114,
+   621,
+   149
+  ],
+  "hit": true,
+  "tag": 2,
+  "point": [
+   536,
+   133
+  ],
+  "partial": false,
+  "decision_ms": 208.009,
+  "sequence": 1,
+  "current_tokens": 240,
+  "joint_tokens": 0,
+  "output": "827,362",
+  "tokens": [
+   23,
+   17,
+   22,
+   11,
+   18,
+   21,
+   17,
+   248046
+  ],
+  "finish": "stop",
+  "ms": 207.147,
+  "first_ms": 157.904,
+  "n": 315,
+  "reused": 0,
+  "read": 315,
+  "pp_ms": 148.5,
+  "decode_ms": 55.6,
+  "audio_tokens": 1,
+  "vision_tokens": 240,
+  "audio_keys": [
+   "738b9555ba5fca"
+  ],
+  "image_keys": [
+   "6b0717fdc895a2"
+  ],
+  "pin": 0,
+  "prior_turns": 0
+ },
+ {
+  "condition": "native",
+  "expected": "全部替换",
+  "signal": "Replace All",
+  "box": [
+   455,
+   160,
+   621,
+   195
+  ],
+  "hit": true,
+  "tag": 3,
+  "point": [
+   537,
+   179
+  ],
+  "partial": false,
+  "decision_ms": 209.731,
+  "sequence": 1,
+  "current_tokens": 240,
+  "joint_tokens": 0,
+  "output": "828,486",
+  "tokens": [
+   23,
+   17,
+   23,
+   11,
+   19,
+   23,
+   21,
+   248046
+  ],
+  "finish": "stop",
+  "ms": 208.847,
+  "first_ms": 159.368,
+  "n": 316,
+  "reused": 0,
+  "read": 316,
+  "pp_ms": 149.5,
+  "decode_ms": 56.3,
+  "audio_tokens": 2,
+  "vision_tokens": 240,
+  "audio_keys": [
+   "37a6f5482c4a8a"
+  ],
+  "image_keys": [
+   "6b0717fdc895a2"
+  ],
+  "pin": 0,
+  "prior_turns": 0
+ },
+ {
+  "condition": "native",
+  "expected": "计数",
+  "signal": "Count",
+  "box": [
+   455,
+   206,
+   621,
+   241
+  ],
+  "hit": true,
+  "tag": 4,
+  "point": [
+   537,
+   218
+  ],
+  "partial": false,
+  "decision_ms": 204.658,
+  "sequence": 1,
+  "current_tokens": 240,
+  "joint_tokens": 0,
+  "output": "828,592",
+  "tokens": [
+   23,
+   17,
+   23,
+   11,
+   20,
+   24,
+   17,
+   248046
+  ],
+  "finish": "stop",
+  "ms": 203.78,
+  "first_ms": 154.565,
+  "n": 315,
+  "reused": 0,
+  "read": 315,
+  "pp_ms": 145.2,
+  "decode_ms": 55.6,
+  "audio_tokens": 1,
+  "vision_tokens": 240,
+  "audio_keys": [
+   "0fc0db54b92677"
+  ],
+  "image_keys": [
+   "6b0717fdc895a2"
+  ],
+  "pin": 0,
+  "prior_turns": 0
+ },
+ {
+  "condition": "native",
+  "expected": "重置",
+  "signal": "Reset",
+  "box": [
+   455,
+   252,
+   621,
+   287
+  ],
+  "hit": true,
+  "tag": 5,
+  "point": [
+   535,
+   262
+  ],
+  "partial": false,
+  "decision_ms": 213.961,
+  "sequence": 1,
+  "current_tokens": 240,
+  "joint_tokens": 0,
+  "output": "826,712",
+  "tokens": [
+   23,
+   17,
+   21,
+   11,
+   22,
+   16,
+   17,
+   248046
+  ],
+  "finish": "stop",
+  "ms": 213.102,
+  "first_ms": 160.402,
+  "n": 315,
+  "reused": 0,
+  "read": 315,
+  "pp_ms": 150.3,
+  "decode_ms": 59.8,
+  "audio_tokens": 1,
+  "vision_tokens": 240,
+  "audio_keys": [
+   "95bcd894b0f0fb"
+  ],
+  "image_keys": [
+   "6b0717fdc895a2"
+  ],
+  "pin": 0,
+  "prior_turns": 0
+ },
+ {
+  "condition": "native",
+  "expected": "关闭",
+  "signal": "Close",
+  "box": [
+   455,
+   298,
+   621,
+   333
+  ],
+  "hit": true,
+  "tag": 6,
+  "point": [
+   537,
+   308
+  ],
+  "partial": false,
+  "decision_ms": 207.819,
+  "sequence": 1,
+  "current_tokens": 240,
+  "joint_tokens": 0,
+  "output": "828,838",
+  "tokens": [
+   23,
+   17,
+   23,
+   11,
+   23,
+   18,
+   23,
+   248046
+  ],
+  "finish": "stop",
+  "ms": 206.962,
+  "first_ms": 158.695,
+  "n": 315,
+  "reused": 0,
+  "read": 315,
+  "pp_ms": 149.2,
+  "decode_ms": 54.7,
+  "audio_tokens": 1,
+  "vision_tokens": 240,
+  "audio_keys": [
+   "a731a7642a839b"
+  ],
+  "image_keys": [
+   "6b0717fdc895a2"
+  ],
+  "pin": 0,
+  "prior_turns": 0
+ },
+ {
+  "condition": "native-pin",
+  "expected": "查找下一个",
+  "signal": "Find Next",
+  "box": [
+   455,
+   68,
+   621,
+   103
+  ],
+  "hit": true,
+  "tag": 1,
+  "point": [
+   537,
+   91
+  ],
+  "partial": true,
+  "decision_ms": 279.323,
+  "sequence": 1,
+  "current_tokens": 240,
+  "joint_tokens": 0,
+  "output": "828,246",
+  "tokens": [
+   23,
+   17,
+   23,
+   11,
+   17,
+   19,
+   21,
+   248046
+  ],
+  "finish": "stop",
+  "ms": 278.5,
+  "first_ms": 228.461,
+  "n": 316,
+  "reused": 0,
+  "read": 316,
+  "pp_ms": 219.0,
+  "decode_ms": 56.4,
+  "audio_tokens": 2,
+  "vision_tokens": 240,
+  "audio_keys": [
+   "47104e248b1411"
+  ],
+  "image_keys": [
+   "6b0717fdc895a2"
+  ],
+  "pin": 298,
+  "prior_turns": 0
+ },
+ {
+  "condition": "native-pin",
+  "expected": "替换",
+  "signal": "Replace",
+  "box": [
+   455,
+   114,
+   621,
+   149
+  ],
+  "hit": true,
+  "tag": 2,
+  "point": [
+   536,
+   133
+  ],
+  "partial": true,
+  "decision_ms": 118.841,
+  "sequence": 1,
+  "current_tokens": 240,
+  "joint_tokens": 0,
+  "output": "827,361",
+  "tokens": [
+   23,
+   17,
+   22,
+   11,
+   18,
+   21,
+   16,
+   248046
+  ],
+  "finish": "stop",
+  "ms": 117.944,
+  "first_ms": 69.861,
+  "n": 315,
+  "reused": 298,
+  "read": 17,
+  "pp_ms": 60.2,
+  "decode_ms": 54.6,
+  "audio_tokens": 1,
+  "vision_tokens": 240,
+  "audio_keys": [
+   "738b9555ba5fca"
+  ],
+  "image_keys": [
+   "6b0717fdc895a2"
+  ],
+  "pin": 298,
+  "prior_turns": 0
+ },
+ {
+  "condition": "native-pin",
+  "expected": "全部替换",
+  "signal": "Replace All",
+  "box": [
+   455,
+   160,
+   621,
+   195
+  ],
+  "hit": true,
+  "tag": 3,
+  "point": [
+   538,
+   180
+  ],
+  "partial": true,
+  "decision_ms": 137.505,
+  "sequence": 1,
+  "current_tokens": 240,
+  "joint_tokens": 0,
+  "output": "x=831,y=488",
+  "tokens": [
+   87,
+   28,
+   23,
+   18,
+   16,
+   7127,
+   28,
+   19,
+   23,
+   23,
+   248046
+  ],
+  "finish": "stop",
+  "ms": 136.649,
+  "first_ms": 67.014,
+  "n": 316,
+  "reused": 298,
+  "read": 18,
+  "pp_ms": 57.6,
+  "decode_ms": 76.0,
+  "audio_tokens": 2,
+  "vision_tokens": 240,
+  "audio_keys": [
+   "37a6f5482c4a8a"
+  ],
+  "image_keys": [
+   "6b0717fdc895a2"
+  ],
+  "pin": 298,
+  "prior_turns": 0
+ },
+ {
+  "condition": "native-pin",
+  "expected": "计数",
+  "signal": "Count",
+  "box": [
+   455,
+   206,
+   621,
+   241
+  ],
+  "hit": true,
+  "tag": 4,
+  "point": [
+   537,
+   216
+  ],
+  "partial": true,
+  "decision_ms": 119.344,
+  "sequence": 1,
+  "current_tokens": 240,
+  "joint_tokens": 0,
+  "output": "828,588",
+  "tokens": [
+   23,
+   17,
+   23,
+   11,
+   20,
+   23,
+   23,
+   248046
+  ],
+  "finish": "stop",
+  "ms": 118.503,
+  "first_ms": 68.635,
+  "n": 315,
+  "reused": 298,
+  "read": 17,
+  "pp_ms": 59.1,
+  "decode_ms": 56.3,
+  "audio_tokens": 1,
+  "vision_tokens": 240,
+  "audio_keys": [
+   "0fc0db54b92677"
+  ],
+  "image_keys": [
+   "6b0717fdc895a2"
+  ],
+  "pin": 298,
+  "prior_turns": 0
+ },
+ {
+  "condition": "native-pin",
+  "expected": "重置",
+  "signal": "Reset",
+  "box": [
+   455,
+   252,
+   621,
+   287
+  ],
+  "hit": true,
+  "tag": 5,
+  "point": [
+   536,
+   263
+  ],
+  "partial": true,
+  "decision_ms": 119.279,
+  "sequence": 1,
+  "current_tokens": 240,
+  "joint_tokens": 0,
+  "output": "827,715",
+  "tokens": [
+   23,
+   17,
+   22,
+   11,
+   22,
+   16,
+   20,
+   248046
+  ],
+  "finish": "stop",
+  "ms": 118.416,
+  "first_ms": 68.062,
+  "n": 315,
+  "reused": 298,
+  "read": 17,
+  "pp_ms": 58.7,
+  "decode_ms": 56.7,
+  "audio_tokens": 1,
+  "vision_tokens": 240,
+  "audio_keys": [
+   "95bcd894b0f0fb"
+  ],
+  "image_keys": [
+   "6b0717fdc895a2"
+  ],
+  "pin": 298,
+  "prior_turns": 0
+ },
+ {
+  "condition": "native-pin",
+  "expected": "关闭",
+  "signal": "Close",
+  "box": [
+   455,
+   298,
+   621,
+   333
+  ],
+  "hit": true,
+  "tag": 6,
+  "point": [
+   536,
+   307
+  ],
+  "partial": true,
+  "decision_ms": 119.722,
+  "sequence": 1,
+  "current_tokens": 240,
+  "joint_tokens": 0,
+  "output": "827,833",
+  "tokens": [
+   23,
+   17,
+   22,
+   11,
+   23,
+   18,
+   18,
+   248046
+  ],
+  "finish": "stop",
+  "ms": 118.864,
+  "first_ms": 71.357,
+  "n": 315,
+  "reused": 298,
+  "read": 17,
+  "pp_ms": 60.0,
+  "decode_ms": 55.6,
+  "audio_tokens": 1,
+  "vision_tokens": 240,
+  "audio_keys": [
+   "a731a7642a839b"
+  ],
+  "image_keys": [
+   "6b0717fdc895a2"
+  ],
+  "pin": 298,
+  "prior_turns": 0
+ },
+ {
+  "condition": "oracle",
+  "expected": "查找下一个",
+  "signal": "Find Next",
+  "box": [
+   455,
+   68,
+   621,
+   103
+  ],
+  "hit": true,
+  "tag": 1,
+  "point": [
+   537,
+   89
+  ],
+  "partial": false,
+  "decision_ms": 150.89,
+  "sequence": 1,
+  "current_tokens": 240,
+  "joint_tokens": 0,
+  "output": "x:828,y:243",
+  "tokens": [
+   87,
+   25,
+   23,
+   17,
+   23,
+   7127,
+   25,
+   17,
+   19,
+   18,
+   248046
+  ],
+  "finish": "stop",
+  "ms": 150.087,
+  "first_ms": 79.854,
+  "n": 316,
+  "reused": 298,
+  "read": 18,
+  "pp_ms": 70.0,
+  "decode_ms": 77.2,
+  "audio_tokens": 0,
+  "vision_tokens": 240,
+  "audio_keys": [],
+  "image_keys": [
+   "6b0717fdc895a2"
+  ],
+  "pin": 0,
+  "prior_turns": 0
+ },
+ {
+  "condition": "oracle",
+  "expected": "替换",
+  "signal": "Replace",
+  "box": [
+   455,
+   114,
+   621,
+   149
+  ],
+  "hit": true,
+  "tag": 2,
+  "point": [
+   536,
+   133
+  ],
+  "partial": false,
+  "decision_ms": 126.15,
+  "sequence": 1,
+  "current_tokens": 240,
+  "joint_tokens": 0,
+  "output": "827,362",
+  "tokens": [
+   23,
+   17,
+   22,
+   11,
+   18,
+   21,
+   17,
+   248046
+  ],
+  "finish": "stop",
+  "ms": 125.335,
+  "first_ms": 76.732,
+  "n": 315,
+  "reused": 298,
+  "read": 17,
+  "pp_ms": 67.2,
+  "decode_ms": 55.0,
+  "audio_tokens": 0,
+  "vision_tokens": 240,
+  "audio_keys": [],
+  "image_keys": [
+   "6b0717fdc895a2"
+  ],
+  "pin": 0,
+  "prior_turns": 0
+ },
+ {
+  "condition": "oracle",
+  "expected": "全部替换",
+  "signal": "Replace All",
+  "box": [
+   455,
+   160,
+   621,
+   195
+  ],
+  "hit": true,
+  "tag": 3,
+  "point": [
+   538,
+   180
+  ],
+  "partial": false,
+  "decision_ms": 129.024,
+  "sequence": 1,
+  "current_tokens": 240,
+  "joint_tokens": 0,
+  "output": "831,488",
+  "tokens": [
+   23,
+   18,
+   16,
+   11,
+   19,
+   23,
+   23,
+   248046
+  ],
+  "finish": "stop",
+  "ms": 128.211,
+  "first_ms": 79.467,
+  "n": 316,
+  "reused": 298,
+  "read": 18,
+  "pp_ms": 68.6,
+  "decode_ms": 56.7,
+  "audio_tokens": 0,
+  "vision_tokens": 240,
+  "audio_keys": [],
+  "image_keys": [
+   "6b0717fdc895a2"
+  ],
+  "pin": 0,
+  "prior_turns": 0
+ },
+ {
+  "condition": "oracle",
+  "expected": "计数",
+  "signal": "Count",
+  "box": [
+   455,
+   206,
+   621,
+   241
+  ],
+  "hit": true,
+  "tag": 4,
+  "point": [
+   536,
+   217
+  ],
+  "partial": false,
+  "decision_ms": 129.517,
+  "sequence": 1,
+  "current_tokens": 240,
+  "joint_tokens": 0,
+  "output": "827,590",
+  "tokens": [
+   23,
+   17,
+   22,
+   11,
+   20,
+   24,
+   15,
+   248046
+  ],
+  "finish": "stop",
+  "ms": 128.705,
+  "first_ms": 79.795,
+  "n": 315,
+  "reused": 298,
+  "read": 17,
+  "pp_ms": 70.3,
+  "decode_ms": 55.3,
+  "audio_tokens": 0,
+  "vision_tokens": 240,
+  "audio_keys": [],
+  "image_keys": [
+   "6b0717fdc895a2"
+  ],
+  "pin": 0,
+  "prior_turns": 0
+ },
+ {
+  "condition": "oracle",
+  "expected": "重置",
+  "signal": "Reset",
+  "box": [
+   455,
+   252,
+   621,
+   287
+  ],
+  "hit": true,
+  "tag": 5,
+  "point": [
+   536,
+   262
+  ],
+  "partial": false,
+  "decision_ms": 128.721,
+  "sequence": 1,
+  "current_tokens": 240,
+  "joint_tokens": 0,
+  "output": "827,713",
+  "tokens": [
+   23,
+   17,
+   22,
+   11,
+   22,
+   16,
+   18,
+   248046
+  ],
+  "finish": "stop",
+  "ms": 127.885,
+  "first_ms": 79.343,
+  "n": 315,
+  "reused": 298,
+  "read": 17,
+  "pp_ms": 69.9,
+  "decode_ms": 54.9,
+  "audio_tokens": 0,
+  "vision_tokens": 240,
+  "audio_keys": [],
+  "image_keys": [
+   "6b0717fdc895a2"
+  ],
+  "pin": 0,
+  "prior_turns": 0
+ },
+ {
+  "condition": "oracle",
+  "expected": "关闭",
+  "signal": "Close",
+  "box": [
+   455,
+   298,
+   621,
+   333
+  ],
+  "hit": true,
+  "tag": 6,
+  "point": [
+   537,
+   306
+  ],
+  "partial": false,
+  "decision_ms": 131.531,
+  "sequence": 1,
+  "current_tokens": 240,
+  "joint_tokens": 0,
+  "output": "828,831",
+  "tokens": [
+   23,
+   17,
+   23,
+   11,
+   23,
+   18,
+   16,
+   248046
+  ],
+  "finish": "stop",
+  "ms": 130.716,
+  "first_ms": 81.979,
+  "n": 315,
+  "reused": 298,
+  "read": 17,
+  "pp_ms": 71.3,
+  "decode_ms": 56.4,
+  "audio_tokens": 0,
+  "vision_tokens": 240,
+  "audio_keys": [],
+  "image_keys": [
+   "6b0717fdc895a2"
+  ],
+  "pin": 0,
+  "prior_turns": 0
+ },
+ {
+  "condition": "swap",
+  "expected": "查找下一个",
+  "signal": "Replace",
+  "box": [
+   455,
+   68,
+   621,
+   103
+  ],
+  "hit": false,
+  "tag": 1,
+  "point": [
+   536,
+   133
+  ],
+  "partial": false,
+  "decision_ms": 120.221,
+  "sequence": 1,
+  "current_tokens": 240,
+  "joint_tokens": 0,
+  "output": "827,361",
+  "tokens": [
+   23,
+   17,
+   22,
+   11,
+   18,
+   21,
+   16,
+   248046
+  ],
+  "finish": "stop",
+  "ms": 119.406,
+  "first_ms": 70.578,
+  "n": 315,
+  "reused": 298,
+  "read": 17,
+  "pp_ms": 61.2,
+  "decode_ms": 55.2,
+  "audio_tokens": 1,
+  "vision_tokens": 240,
+  "audio_keys": [
+   "738b9555ba5fca"
+  ],
+  "image_keys": [
+   "6b0717fdc895a2"
+  ],
+  "pin": 0,
+  "prior_turns": 0
+ },
+ {
+  "condition": "swap",
+  "expected": "替换",
+  "signal": "Replace All",
+  "box": [
+   455,
+   114,
+   621,
+   149
+  ],
+  "hit": false,
+  "tag": 2,
+  "point": [
+   538,
+   180
+  ],
+  "partial": false,
+  "decision_ms": 136.528,
+  "sequence": 1,
+  "current_tokens": 240,
+  "joint_tokens": 0,
+  "output": "x=831,y=488",
+  "tokens": [
+   87,
+   28,
+   23,
+   18,
+   16,
+   7127,
+   28,
+   19,
+   23,
+   23,
+   248046
+  ],
+  "finish": "stop",
+  "ms": 135.692,
+  "first_ms": 67.49,
+  "n": 316,
+  "reused": 298,
+  "read": 18,
+  "pp_ms": 57.7,
+  "decode_ms": 74.9,
+  "audio_tokens": 2,
+  "vision_tokens": 240,
+  "audio_keys": [
+   "37a6f5482c4a8a"
+  ],
+  "image_keys": [
+   "6b0717fdc895a2"
+  ],
+  "pin": 0,
+  "prior_turns": 0
+ },
+ {
+  "condition": "swap",
+  "expected": "全部替换",
+  "signal": "Count",
+  "box": [
+   455,
+   160,
+   621,
+   195
+  ],
+  "hit": false,
+  "tag": 3,
+  "point": [
+   537,
+   216
+  ],
+  "partial": false,
+  "decision_ms": 127.613,
+  "sequence": 1,
+  "current_tokens": 240,
+  "joint_tokens": 0,
+  "output": "828,588",
+  "tokens": [
+   23,
+   17,
+   23,
+   11,
+   20,
+   23,
+   23,
+   248046
+  ],
+  "finish": "stop",
+  "ms": 126.783,
+  "first_ms": 75.378,
+  "n": 315,
+  "reused": 298,
+  "read": 17,
+  "pp_ms": 65.9,
+  "decode_ms": 57.8,
+  "audio_tokens": 1,
+  "vision_tokens": 240,
+  "audio_keys": [
+   "0fc0db54b92677"
+  ],
+  "image_keys": [
+   "6b0717fdc895a2"
+  ],
+  "pin": 0,
+  "prior_turns": 0
+ },
+ {
+  "condition": "swap",
+  "expected": "计数",
+  "signal": "Reset",
+  "box": [
+   455,
+   206,
+   621,
+   241
+  ],
+  "hit": false,
+  "tag": 4,
+  "point": [
+   536,
+   263
+  ],
+  "partial": false,
+  "decision_ms": 121.244,
+  "sequence": 1,
+  "current_tokens": 240,
+  "joint_tokens": 0,
+  "output": "827,715",
+  "tokens": [
+   23,
+   17,
+   22,
+   11,
+   22,
+   16,
+   20,
+   248046
+  ],
+  "finish": "stop",
+  "ms": 120.37,
+  "first_ms": 70.152,
+  "n": 315,
+  "reused": 298,
+  "read": 17,
+  "pp_ms": 60.3,
+  "decode_ms": 57.0,
+  "audio_tokens": 1,
+  "vision_tokens": 240,
+  "audio_keys": [
+   "95bcd894b0f0fb"
+  ],
+  "image_keys": [
+   "6b0717fdc895a2"
+  ],
+  "pin": 0,
+  "prior_turns": 0
+ },
+ {
+  "condition": "swap",
+  "expected": "重置",
+  "signal": "Close",
+  "box": [
+   455,
+   252,
+   621,
+   287
+  ],
+  "hit": false,
+  "tag": 5,
+  "point": [
+   536,
+   307
+  ],
+  "partial": false,
+  "decision_ms": 120.278,
+  "sequence": 1,
+  "current_tokens": 240,
+  "joint_tokens": 0,
+  "output": "827,833",
+  "tokens": [
+   23,
+   17,
+   22,
+   11,
+   23,
+   18,
+   18,
+   248046
+  ],
+  "finish": "stop",
+  "ms": 119.459,
+  "first_ms": 70.504,
+  "n": 315,
+  "reused": 298,
+  "read": 17,
+  "pp_ms": 60.6,
+  "decode_ms": 55.8,
+  "audio_tokens": 1,
+  "vision_tokens": 240,
+  "audio_keys": [
+   "a731a7642a839b"
+  ],
+  "image_keys": [
+   "6b0717fdc895a2"
+  ],
+  "pin": 0,
+  "prior_turns": 0
+ },
+ {
+  "condition": "swap",
+  "expected": "关闭",
+  "signal": "Find Next",
+  "box": [
+   455,
+   298,
+   621,
+   333
+  ],
+  "hit": false,
+  "tag": 6,
+  "point": [
+   537,
+   91
+  ],
+  "partial": false,
+  "decision_ms": 117.285,
+  "sequence": 1,
+  "current_tokens": 240,
+  "joint_tokens": 0,
+  "output": "828,246",
+  "tokens": [
+   23,
+   17,
+   23,
+   11,
+   17,
+   19,
+   21,
+   248046
+  ],
+  "finish": "stop",
+  "ms": 116.389,
+  "first_ms": 67.77,
+  "n": 316,
+  "reused": 298,
+  "read": 18,
+  "pp_ms": 58.2,
+  "decode_ms": 55.0,
+  "audio_tokens": 2,
+  "vision_tokens": 240,
+  "audio_keys": [
+   "47104e248b1411"
+  ],
+  "image_keys": [
+   "6b0717fdc895a2"
+  ],
+  "pin": 0,
+  "prior_turns": 0
+ },
+ {
+  "condition": "zero",
+  "expected": "查找下一个",
+  "signal": "",
+  "box": [
+   455,
+   68,
+   621,
+   103
+  ],
+  "hit": false,
+  "tag": 1,
+  "point": [
+   536,
+   262
+  ],
+  "partial": false,
+  "decision_ms": 117.555,
+  "sequence": 1,
+  "current_tokens": 240,
+  "joint_tokens": 0,
+  "output": "827,711",
+  "tokens": [
+   23,
+   17,
+   22,
+   11,
+   22,
+   16,
+   16,
+   248046
+  ],
+  "finish": "stop",
+  "ms": 116.72,
+  "first_ms": 67.775,
+  "n": 316,
+  "reused": 298,
+  "read": 18,
+  "pp_ms": 58.4,
+  "decode_ms": 55.4,
+  "audio_tokens": 2,
+  "vision_tokens": 240,
+  "audio_keys": [
+   "7d0db9038983a6"
+  ],
+  "image_keys": [
+   "6b0717fdc895a2"
+  ],
+  "pin": 0,
+  "prior_turns": 0
+ },
+ {
+  "condition": "zero",
+  "expected": "替换",
+  "signal": "",
+  "box": [
+   455,
+   114,
+   621,
+   149
+  ],
+  "hit": true,
+  "tag": 2,
+  "point": [
+   537,
+   133
+  ],
+  "partial": false,
+  "decision_ms": 118.01,
+  "sequence": 1,
+  "current_tokens": 240,
+  "joint_tokens": 0,
+  "output": "829,361",
+  "tokens": [
+   23,
+   17,
+   24,
+   11,
+   18,
+   21,
+   16,
+   248046
+  ],
+  "finish": "stop",
+  "ms": 117.157,
+  "first_ms": 66.988,
+  "n": 315,
+  "reused": 298,
+  "read": 17,
+  "pp_ms": 57.4,
+  "decode_ms": 56.6,
+  "audio_tokens": 1,
+  "vision_tokens": 240,
+  "audio_keys": [
+   "4c9c284cee6070"
+  ],
+  "image_keys": [
+   "6b0717fdc895a2"
+  ],
+  "pin": 0,
+  "prior_turns": 0
+ },
+ {
+  "condition": "zero",
+  "expected": "全部替换",
+  "signal": "",
+  "box": [
+   455,
+   160,
+   621,
+   195
+  ],
+  "hit": false,
+  "tag": 3,
+  "point": [
+   536,
+   262
+  ],
+  "partial": false,
+  "decision_ms": 116.894,
+  "sequence": 1,
+  "current_tokens": 240,
+  "joint_tokens": 0,
+  "output": "827,711",
+  "tokens": [
+   23,
+   17,
+   22,
+   11,
+   22,
+   16,
+   16,
+   248046
+  ],
+  "finish": "stop",
+  "ms": 116.062,
+  "first_ms": 65.746,
+  "n": 316,
+  "reused": 298,
+  "read": 18,
+  "pp_ms": 56.3,
+  "decode_ms": 56.8,
+  "audio_tokens": 2,
+  "vision_tokens": 240,
+  "audio_keys": [
+   "7d0db9038983a6"
+  ],
+  "image_keys": [
+   "6b0717fdc895a2"
+  ],
+  "pin": 0,
+  "prior_turns": 0
+ },
+ {
+  "condition": "zero",
+  "expected": "计数",
+  "signal": "",
+  "box": [
+   455,
+   206,
+   621,
+   241
+  ],
+  "hit": false,
+  "tag": 4,
+  "point": [
+   537,
+   133
+  ],
+  "partial": false,
+  "decision_ms": 119.582,
+  "sequence": 1,
+  "current_tokens": 240,
+  "joint_tokens": 0,
+  "output": "829,361",
+  "tokens": [
+   23,
+   17,
+   24,
+   11,
+   18,
+   21,
+   16,
+   248046
+  ],
+  "finish": "stop",
+  "ms": 118.733,
+  "first_ms": 69.37,
+  "n": 315,
+  "reused": 298,
+  "read": 17,
+  "pp_ms": 59.4,
+  "decode_ms": 56.3,
+  "audio_tokens": 1,
+  "vision_tokens": 240,
+  "audio_keys": [
+   "4c9c284cee6070"
+  ],
+  "image_keys": [
+   "6b0717fdc895a2"
+  ],
+  "pin": 0,
+  "prior_turns": 0
+ },
+ {
+  "condition": "zero",
+  "expected": "重置",
+  "signal": "",
+  "box": [
+   455,
+   252,
+   621,
+   287
+  ],
+  "hit": false,
+  "tag": 5,
+  "point": [
+   537,
+   133
+  ],
+  "partial": false,
+  "decision_ms": 116.296,
+  "sequence": 1,
+  "current_tokens": 240,
+  "joint_tokens": 0,
+  "output": "829,361",
+  "tokens": [
+   23,
+   17,
+   24,
+   11,
+   18,
+   21,
+   16,
+   248046
+  ],
+  "finish": "stop",
+  "ms": 115.469,
+  "first_ms": 68.05,
+  "n": 315,
+  "reused": 298,
+  "read": 17,
+  "pp_ms": 58.6,
+  "decode_ms": 53.9,
+  "audio_tokens": 1,
+  "vision_tokens": 240,
+  "audio_keys": [
+   "4c9c284cee6070"
+  ],
+  "image_keys": [
+   "6b0717fdc895a2"
+  ],
+  "pin": 0,
+  "prior_turns": 0
+ },
+ {
+  "condition": "zero",
+  "expected": "关闭",
+  "signal": "",
+  "box": [
+   455,
+   298,
+   621,
+   333
+  ],
+  "hit": false,
+  "tag": 6,
+  "point": [
+   537,
+   133
+  ],
+  "partial": false,
+  "decision_ms": 119.199,
+  "sequence": 1,
+  "current_tokens": 240,
+  "joint_tokens": 0,
+  "output": "829,361",
+  "tokens": [
+   23,
+   17,
+   24,
+   11,
+   18,
+   21,
+   16,
+   248046
+  ],
+  "finish": "stop",
+  "ms": 118.372,
+  "first_ms": 71.267,
+  "n": 315,
+  "reused": 298,
+  "read": 17,
+  "pp_ms": 60.0,
+  "decode_ms": 55.0,
+  "audio_tokens": 1,
+  "vision_tokens": 240,
+  "audio_keys": [
+   "4c9c284cee6070"
+  ],
+  "image_keys": [
+   "6b0717fdc895a2"
+  ],
+  "pin": 0,
+  "prior_turns": 0
+ },
+ {
+  "condition": "Chinese",
+  "expected": "查找下一个",
+  "signal": "点击查找下一个",
+  "box": [
+   455,
+   68,
+   621,
+   103
+  ],
+  "hit": true,
+  "tag": 1,
+  "point": [
+   536,
+   89
+  ],
+  "partial": false,
+  "decision_ms": 224.194,
+  "sequence": 1,
+  "current_tokens": 240,
+  "joint_tokens": 0,
+  "output": "827,243",
+  "tokens": [
+   23,
+   17,
+   22,
+   11,
+   17,
+   19,
+   18,
+   248046
+  ],
+  "finish": "stop",
+  "ms": 223.233,
+  "first_ms": 175.397,
+  "n": 316,
+  "reused": 0,
+  "read": 316,
+  "pp_ms": 165.6,
+  "decode_ms": 54.7,
+  "audio_tokens": 0,
+  "vision_tokens": 240,
+  "audio_keys": [],
+  "image_keys": [
+   "6b0717fdc895a2"
+  ],
+  "pin": 0,
+  "prior_turns": 0
+ },
+ {
+  "condition": "Chinese",
+  "expected": "替换",
+  "signal": "点击替换",
+  "box": [
+   455,
+   114,
+   621,
+   149
+  ],
+  "hit": true,
+  "tag": 2,
+  "point": [
+   535,
+   133
+  ],
+  "partial": false,
+  "decision_ms": 223.227,
+  "sequence": 1,
+  "current_tokens": 240,
+  "joint_tokens": 0,
+  "output": "826, 361",
+  "tokens": [
+   23,
+   17,
+   21,
+   11,
+   220,
+   18,
+   21,
+   16,
+   248046
+  ],
+  "finish": "stop",
+  "ms": 222.285,
+  "first_ms": 165.148,
+  "n": 315,
+  "reused": 0,
+  "read": 315,
+  "pp_ms": 155.5,
+  "decode_ms": 63.5,
+  "audio_tokens": 0,
+  "vision_tokens": 240,
+  "audio_keys": [],
+  "image_keys": [
+   "6b0717fdc895a2"
+  ],
+  "pin": 0,
+  "prior_turns": 0
+ },
+ {
+  "condition": "Chinese",
+  "expected": "全部替换",
+  "signal": "点击全部替换",
+  "box": [
+   455,
+   160,
+   621,
+   195
+  ],
+  "hit": true,
+  "tag": 3,
+  "point": [
+   536,
+   179
+  ],
+  "partial": false,
+  "decision_ms": 213.052,
+  "sequence": 1,
+  "current_tokens": 240,
+  "joint_tokens": 0,
+  "output": "827,487",
+  "tokens": [
+   23,
+   17,
+   22,
+   11,
+   19,
+   23,
+   22,
+   248046
+  ],
+  "finish": "stop",
+  "ms": 212.184,
+  "first_ms": 163.54,
+  "n": 316,
+  "reused": 0,
+  "read": 316,
+  "pp_ms": 153.8,
+  "decode_ms": 55.3,
+  "audio_tokens": 0,
+  "vision_tokens": 240,
+  "audio_keys": [],
+  "image_keys": [
+   "6b0717fdc895a2"
+  ],
+  "pin": 0,
+  "prior_turns": 0
+ },
+ {
+  "condition": "Chinese",
+  "expected": "计数",
+  "signal": "点击计数",
+  "box": [
+   455,
+   206,
+   621,
+   241
+  ],
+  "hit": true,
+  "tag": 4,
+  "point": [
+   537,
+   218
+  ],
+  "partial": false,
+  "decision_ms": 224.774,
+  "sequence": 1,
+  "current_tokens": 240,
+  "joint_tokens": 0,
+  "output": "828, 592",
+  "tokens": [
+   23,
+   17,
+   23,
+   11,
+   220,
+   20,
+   24,
+   17,
+   248046
+  ],
+  "finish": "stop",
+  "ms": 223.868,
+  "first_ms": 168.048,
+  "n": 315,
+  "reused": 0,
+  "read": 315,
+  "pp_ms": 158.1,
+  "decode_ms": 62.2,
+  "audio_tokens": 0,
+  "vision_tokens": 240,
+  "audio_keys": [],
+  "image_keys": [
+   "6b0717fdc895a2"
+  ],
+  "pin": 0,
+  "prior_turns": 0
+ },
+ {
+  "condition": "Chinese",
+  "expected": "重置",
+  "signal": "点击重置",
+  "box": [
+   455,
+   252,
+   621,
+   287
+  ],
+  "hit": true,
+  "tag": 5,
+  "point": [
+   536,
+   263
+  ],
+  "partial": false,
+  "decision_ms": 220.532,
+  "sequence": 1,
+  "current_tokens": 240,
+  "joint_tokens": 0,
+  "output": "827, 715",
+  "tokens": [
+   23,
+   17,
+   22,
+   11,
+   220,
+   22,
+   16,
+   20,
+   248046
+  ],
+  "finish": "stop",
+  "ms": 219.677,
+  "first_ms": 163.367,
+  "n": 315,
+  "reused": 0,
+  "read": 315,
+  "pp_ms": 153.8,
+  "decode_ms": 62.8,
+  "audio_tokens": 0,
+  "vision_tokens": 240,
+  "audio_keys": [],
+  "image_keys": [
+   "6b0717fdc895a2"
+  ],
+  "pin": 0,
+  "prior_turns": 0
+ },
+ {
+  "condition": "Chinese",
+  "expected": "关闭",
+  "signal": "点击关闭",
+  "box": [
+   455,
+   298,
+   621,
+   333
+  ],
+  "hit": true,
+  "tag": 6,
+  "point": [
+   536,
+   306
+  ],
+  "partial": false,
+  "decision_ms": 220.795,
+  "sequence": 1,
+  "current_tokens": 240,
+  "joint_tokens": 0,
+  "output": "827, 831",
+  "tokens": [
+   23,
+   17,
+   22,
+   11,
+   220,
+   23,
+   18,
+   16,
+   248046
+  ],
+  "finish": "stop",
+  "ms": 219.941,
+  "first_ms": 163.612,
+  "n": 315,
+  "reused": 0,
+  "read": 315,
+  "pp_ms": 153.9,
+  "decode_ms": 63.0,
+  "audio_tokens": 0,
+  "vision_tokens": 240,
+  "audio_keys": [],
+  "image_keys": [
+   "6b0717fdc895a2"
+  ],
+  "pin": 0,
+  "prior_turns": 0
+ },
+ {
+  "condition": "zh-prompt",
+  "expected": "查找下一个",
+  "signal": "Find Next",
+  "box": [
+   455,
+   68,
+   621,
+   103
+  ],
+  "hit": false,
+  "tag": 1,
+  "point": null,
+  "partial": false,
+  "decision_ms": 166.63,
+  "sequence": 1,
+  "current_tokens": 240,
+  "joint_tokens": 0,
+  "output": "NONE",
+  "tokens": [
+   43910,
+   248046
+  ],
+  "finish": "stop",
+  "ms": 165.605,
+  "first_ms": 158.363,
+  "n": 332,
+  "reused": 0,
+  "read": 332,
+  "pp_ms": 148.7,
+  "decode_ms": 13.9,
+  "audio_tokens": 2,
+  "vision_tokens": 240,
+  "audio_keys": [
+   "47104e248b1411"
+  ],
+  "image_keys": [
+   "6b0717fdc895a2"
+  ],
+  "pin": 0,
+  "prior_turns": 0
+ },
+ {
+  "condition": "zh-prompt",
+  "expected": "替换",
+  "signal": "Replace",
+  "box": [
+   455,
+   114,
+   621,
+   149
+  ],
+  "hit": false,
+  "tag": 2,
+  "point": null,
+  "partial": false,
+  "decision_ms": 268.231,
+  "sequence": 1,
+  "current_tokens": 240,
+  "joint_tokens": 0,
+  "output": "{\n    \"point\": [\n        828,\n       ",
+  "tokens": [
+   90,
+   198,
+   262,
+   328,
+   2680,
+   763,
+   498,
+   198,
+   285,
+   220,
+   23,
+   17,
+   23,
+   11,
+   198,
+   285
+  ],
+  "finish": "length",
+  "ms": 267.392,
+  "first_ms": 158.685,
+  "n": 331,
+  "reused": 0,
+  "read": 331,
+  "pp_ms": 149.3,
+  "decode_ms": 115.1,
+  "audio_tokens": 1,
+  "vision_tokens": 240,
+  "audio_keys": [
+   "738b9555ba5fca"
+  ],
+  "image_keys": [
+   "6b0717fdc895a2"
+  ],
+  "pin": 0,
+  "prior_turns": 0
+ },
+ {
+  "condition": "zh-prompt",
+  "expected": "全部替换",
+  "signal": "Replace All",
+  "box": [
+   455,
+   160,
+   621,
+   195
+  ],
+  "hit": true,
+  "tag": 3,
+  "point": [
+   551,
+   180
+  ],
+  "partial": false,
+  "decision_ms": 233.269,
+  "sequence": 1,
+  "current_tokens": 240,
+  "joint_tokens": 0,
+  "output": "x:850,y:488",
+  "tokens": [
+   87,
+   25,
+   23,
+   20,
+   15,
+   7127,
+   25,
+   19,
+   23,
+   23,
+   248046
+  ],
+  "finish": "stop",
+  "ms": 232.399,
+  "first_ms": 159.261,
+  "n": 332,
+  "reused": 0,
+  "read": 332,
+  "pp_ms": 149.8,
+  "decode_ms": 79.5,
+  "audio_tokens": 2,
+  "vision_tokens": 240,
+  "audio_keys": [
+   "37a6f5482c4a8a"
+  ],
+  "image_keys": [
+   "6b0717fdc895a2"
+  ],
+  "pin": 0,
+  "prior_turns": 0
+ },
+ {
+  "condition": "zh-prompt",
+  "expected": "计数",
+  "signal": "Count",
+  "box": [
+   455,
+   206,
+   621,
+   241
+  ],
+  "hit": false,
+  "tag": 4,
+  "point": null,
+  "partial": false,
+  "decision_ms": 266.884,
+  "sequence": 1,
+  "current_tokens": 240,
+  "joint_tokens": 0,
+  "output": "{\n  \"point_2d\": [830, 5",
+  "tokens": [
+   90,
+   198,
+   220,
+   328,
+   2680,
+   62,
+   17,
+   67,
+   763,
+   498,
+   23,
+   18,
+   15,
+   11,
+   220,
+   20
+  ],
+  "finish": "length",
+  "ms": 266.065,
+  "first_ms": 159.466,
+  "n": 331,
+  "reused": 0,
+  "read": 331,
+  "pp_ms": 149.6,
+  "decode_ms": 113.6,
+  "audio_tokens": 1,
+  "vision_tokens": 240,
+  "audio_keys": [
+   "0fc0db54b92677"
+  ],
+  "image_keys": [
+   "6b0717fdc895a2"
+  ],
+  "pin": 0,
+  "prior_turns": 0
+ },
+ {
+  "condition": "zh-prompt",
+  "expected": "重置",
+  "signal": "Reset",
+  "box": [
+   455,
+   252,
+   621,
+   287
+  ],
+  "hit": false,
+  "tag": 5,
+  "point": null,
+  "partial": false,
+  "decision_ms": 263.083,
+  "sequence": 1,
+  "current_tokens": 240,
+  "joint_tokens": 0,
+  "output": "{\n    \"point_2d\": [830, 7",
+  "tokens": [
+   90,
+   198,
+   262,
+   328,
+   2680,
+   62,
+   17,
+   67,
+   763,
+   498,
+   23,
+   18,
+   15,
+   11,
+   220,
+   22
+  ],
+  "finish": "length",
+  "ms": 262.26,
+  "first_ms": 158.972,
+  "n": 331,
+  "reused": 0,
+  "read": 331,
+  "pp_ms": 149.5,
+  "decode_ms": 109.8,
+  "audio_tokens": 1,
+  "vision_tokens": 240,
+  "audio_keys": [
+   "95bcd894b0f0fb"
+  ],
+  "image_keys": [
+   "6b0717fdc895a2"
+  ],
+  "pin": 0,
+  "prior_turns": 0
+ },
+ {
+  "condition": "zh-prompt",
+  "expected": "关闭",
+  "signal": "Close",
+  "box": [
+   455,
+   298,
+   621,
+   333
+  ],
+  "hit": false,
+  "tag": 6,
+  "point": null,
+  "partial": false,
+  "decision_ms": 167.58,
+  "sequence": 1,
+  "current_tokens": 240,
+  "joint_tokens": 0,
+  "output": "NONE",
+  "tokens": [
+   43910,
+   248046
+  ],
+  "finish": "stop",
+  "ms": 166.555,
+  "first_ms": 159.112,
+  "n": 331,
+  "reused": 0,
+  "read": 331,
+  "pp_ms": 149.4,
+  "decode_ms": 14.0,
+  "audio_tokens": 1,
+  "vision_tokens": 240,
+  "audio_keys": [
+   "a731a7642a839b"
+  ],
+  "image_keys": [
+   "6b0717fdc895a2"
+  ],
+  "pin": 0,
+  "prior_turns": 0
+ }
+]

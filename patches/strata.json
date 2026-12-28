@@ -1,0 +1,40 @@
+{
+  "commit": "464a7bde8c67caf98a65a971fa8bc9856720941c",
+  "files": {
+    "engine/src/program/generate.cpp": {
+      "src": "c8f2e465f72cfd75a405b4aa752df497fb9344544092dc044c2ae31f6a43ab18",
+      "out": "2f02be528dab35e71bb56c8061effcfef9720204f5a01a096fa78b62b07b5d75",
+      "patch": "generate.cpp.patch"
+    },
+    "engine/src/program/pd.inc": {
+      "src": null,
+      "out": "f913a87c9e6c3be0640950c79f7b407dfac3fc788f4de84262906b741c42d6ae",
+      "patch": "pd.inc.patch"
+    },
+    "terminal/tools/vision/own/own_reader.cpp": {
+      "src": "8af3384cea8c9f663111ca39a92d443c5ccb709cad7bf50e42eb108fabdf57c5",
+      "out": "e2effbcdf3a7aa91cd171b5f2f9b262ca5461e75e0efeeb4bf951f26bd7ed297",
+      "patch": "own_reader.cpp.patch"
+    },
+    "terminal/tools/vision/own/vit_gpu.cu": {
+      "src": "bdcc0c450613adabe4702f0d74a7a7ad778f421843d77dd6067477763c1df656",
+      "out": "87b7c4b545c829c712668c0f346b07b76ab89675fec7dc1a78dc6e080c55d57d",
+      "patch": "vit_gpu.cu.patch"
+    },
+    "terminal/tools/vision/own/vit_gpu.h": {
+      "src": "87c3de75803a086bd65ddb55fc9ad3b7eb3ed371bd2db62d659556a9df4ebeac",
+      "out": "364429e7313b3120314e56941849b1ad2893f72957117ef137f54dc1a205d84a",
+      "patch": "vit_gpu.h.patch"
+    }
+  },
+  "trees": {
+    "engine/": {
+      "files": 3709,
+      "sha256": "e59da04f8a6d6bcb1d73345a370c7a4fab7e04d8b5419b67395aa1ab7905680e"
+    },
+    "terminal/tools/vision/own/": {
+      "files": 50,
+      "sha256": "c1188d17c274fcfb2906c3b80fb87c49b592c4d05ff7a95d577b98a848253586"
+    }
+  }
+}

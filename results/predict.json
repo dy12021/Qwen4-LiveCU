@@ -1,0 +1,43 @@
+{
+  "mode": "direct",
+  "diagnostic": "Count",
+  "disposition": "target",
+  "metrics": {
+    "min_cos": 0.9997773766517639,
+    "min_gap": 0.4478020668029785,
+    "length_score": 1.0,
+    "aux_agrees": true,
+    "units": 1,
+    "frames": 11,
+    "domain": 0.9999897480010986,
+    "encoder_ms": 165.029,
+    "total_ms": 326.438
+  },
+  "executed": false,
+  "embedding_shape": [
+    1,
+    2048
+  ],
+  "prediction": {
+    "output": "828,228",
+    "finish": "stop",
+    "point": [
+      511,
+      73
+    ],
+    "normalized": [
+      828,
+      228
+    ],
+    "resolution": [
+      617,
+      319
+    ],
+    "audio_tokens": 1,
+    "image_tokens": 190,
+    "temporal_tokens": 50,
+    "decision_ms": 247.675,
+    "image_ms": 259.061,
+    "temporal_ms": 15.825
+  }
+}

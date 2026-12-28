@@ -1,0 +1,36 @@
+# Qwen4 LiveCU
+
+[中文](README.md) · [Hugging Face](https://huggingface.co/dy12021/Qwen4-LiveCU) · [ModelScope](https://modelscope.cn/models/dy12021/Qwen4-LiveCU) · [335 recorded trials](report.html)
+
+Say "查找下一个" (Find Next) and follow up with "再点一次" (do that again). LiveCU streams a selected window and short voice instructions into a Qwen4 session. Continuing a phrase can invalidate a pending action. A physical click already sent to a window cannot be undone by an interruption.
+
+## Try the audio adapter
+
+Use Python 3.11. A CPU is sufficient to produce vectors. Supply your own 16 kHz mono PCM16 WAV, 20 ms to 7 seconds long.
+
+```bash
+python -m pip install -r requirements-audio.txt
+python scripts/fetch.py --hub hf --tower
+python predict.py --device cpu --wav command.wav --vectors new.npy
+```
+
+Use `--hub ms` for ModelScope. The downloader checks SHA-256 against [the local manifest](livecu_config.json). It downloads 99.59 MB of adapter assets plus about 1.30 GB for the frozen audio encoder. The default Chinese command adapter maps Qwen3-Omni audio representations to up to ten vectors of dimension 2048. It uses prototype diagnostics and a rejection network. There is no ASR text in the native input path.
+
+## Desktop runtime
+
+See [Windows setup](REPRODUCE.md#engine) for the full build. The tested system runs the Strata Qwen4-35B-A3B UD-Q4_K_M pack with the language layers split across two 20 GB RTX 3080 GPUs. The included patches extend a pinned MIT-licensed engine and vision reader. The optional ASR-assisted mode requires separate dependencies.
+
+The desktop app starts with the microphone off. Run the sample generator on Windows with Mandarin voices installed, launch `run.cmd`, open the practice document and try "查找下一个". The orange position is provisional. The green one can be approved with Ctrl+Enter. Automatic clicking is limited to the in-memory practice document in supported modes. External windows always need confirmation. Stop/Esc is scoped to the focused console.
+
+For a reproducible test, see [private desktop demos](REPRODUCE.md#demos). The test scripts open a separate non-interactive desktop and a disposable copy of Notepad++. A script drives the tab change and measures effects. The model sees window pixels and audio-derived features. Control rectangles are reserved for scoring.
+
+## Evidence and limits
+
+- Warm, command ready before window appearance. The correct window effect was observed on 177 of 180 trials. Median latency on successes was 162.8 ms from first visible content to handled mouse release.
+- At 15 Hz, both current-only and paired-plus-current inputs passed 20 of 20 tab changes. Medians were 313.7 ms and 348.1 ms respectively.
+- Twelve short Mandarin recordings by one speaker yielded 12 successful actions. Median time from speech end to window acknowledgement was 768.7 ms.
+- In a separate synthetic challenge, the default adapter correctly accepted 86 of 228 positives and proposed actions on 4 of 312 negatives. The broader adapter reached 154 positives and 25 false proposals.
+
+This is a constrained pointing prototype. It does not support general dialogue, speech output, arbitrary command names or autonomous desktop workflows. Never use it for consequential actions. Test only in disposable windows.
+
+Original work is Apache-2.0. See [NOTICE](NOTICE) and [Strata MIT license](patches/LICENSE-Strata).

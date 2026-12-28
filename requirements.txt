@@ -1,0 +1,10 @@
+# Windows, CPython 3.11. Install the CUDA-enabled wheel of torch separately.
+-r requirements-audio.txt
+Pillow>=9.5,<13
+PyAudio==0.2.14
+av>=14,<18
+pywin32>=308
+scipy>=1.13,<2
+opencv-python>=4.10,<5
+psutil>=6,<8
+regex>=2024.11.6

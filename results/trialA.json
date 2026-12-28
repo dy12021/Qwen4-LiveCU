@@ -1,0 +1,4586 @@
+[
+ {
+  "i": 0,
+  "set": "editor",
+  "block": 0,
+  "step": 0,
+  "window": "find",
+  "source": {
+   "id": 18090,
+   "voice": "Yaoyao",
+   "text": "你帮我点一下计数",
+   "lang": "zh",
+   "mode": "direct",
+   "label": "Count",
+   "group": "basic",
+   "split": "test"
+  },
+  "signal": "Count",
+  "confidence": {
+   "min_cos": 0.999829888343811,
+   "min_gap": 0.4497750997543335,
+   "length_score": 1.0,
+   "aux_agrees": true,
+   "units": 1,
+   "frames": 28,
+   "encoder_ms": 8.341,
+   "total_ms": 13.632
+  },
+  "gate": "target",
+  "correct": true,
+  "origin": 35952.8034843,
+  "first_change": 35952.8088919,
+  "observer_ms": 5.408,
+  "capture_start": 35952.8109407,
+  "captured": 35952.8218032,
+  "capture_ms": 10.862,
+  "vision_ms": 35.395,
+  "visual_ready": 35952.8592083,
+  "rect": [
+   364,
+   336,
+   617,
+   319
+  ],
+  "prediction": {
+   "tag": 1,
+   "point": [
+    513,
+    74
+   ],
+   "partial": false,
+   "decision_ms": 202.751,
+   "sequence": 1,
+   "current_tokens": 190,
+   "joint_tokens": 0,
+   "output": "831,231",
+   "tokens": [
+    23,
+    18,
+    16,
+    11,
+    17,
+    18,
+    16,
+    248046
+   ],
+   "finish": "stop",
+   "ms": 202.039,
+   "first_ms": 152.433,
+   "n": 265,
+   "reused": 0,
+   "read": 265,
+   "pp_ms": 143.2,
+   "decode_ms": 56.4,
+   "audio_tokens": 1,
+   "vision_tokens": 190,
+   "audio_keys": [
+    "85bdf6f898e577"
+   ],
+   "image_keys": [
+    "1bd31775bc8369"
+   ],
+   "prior_turns": 0
+  },
+  "proposal_ready": 35953.0619716,
+  "box": [
+   447,
+   62,
+   584,
+   85
+  ],
+  "hit": true,
+  "event": {
+   "start": 35953.0759983,
+   "press": 35953.0760799,
+   "release": 35953.0767555,
+   "returned": 35953.0783161,
+   "at": [
+    513,
+    74
+   ],
+   "client": [
+    66,
+    12
+   ],
+   "child": 659748,
+   "check_ms": 9.239
+  },
+  "outcome": {
+   "effect": true,
+   "before": {
+    "selection": [
+     28,
+     32
+    ],
+    "length": 121
+   },
+   "after": {
+    "selection": [
+     28,
+     32
+    ],
+    "length": 121,
+    "visible": true,
+    "status": "",
+    "changed_status_pixels": 535
+   },
+   "ack": 35953.0894517
+  },
+  "change_ms": 269.424,
+  "trigger_ms": 274.832,
+  "action_ms": 267.864,
+  "return_ms": 1.561,
+  "confirm_ms": 280.56,
+  "frame": "trialA_000_onset.png",
+  "screen": "trialA_000.png"
+ },
+ {
+  "i": 1,
+  "set": "editor",
+  "block": 0,
+  "step": 1,
+  "window": "replace",
+  "source": {
+   "id": 18190,
+   "voice": "Yaoyao",
+   "text": "你帮我点一下替换全部",
+   "lang": "zh",
+   "mode": "direct",
+   "label": "Replace All",
+   "group": "basic",
+   "split": "test"
+  },
+  "signal": "Replace All",
+  "confidence": {
+   "min_cos": 0.9999306797981262,
+   "min_gap": 0.303067684173584,
+   "length_score": 0.9999992847442627,
+   "aux_agrees": true,
+   "units": 2,
+   "frames": 28,
+   "encoder_ms": 10.003,
+   "total_ms": 17.766
+  },
+  "gate": "target",
+  "correct": true,
+  "origin": 35953.1422898,
+  "first_change": 35953.1471836,
+  "observer_ms": 4.894,
+  "capture_start": 35953.1493634,
+  "captured": 35953.159777,
+  "capture_ms": 10.414,
+  "vision_ms": 35.758,
+  "visual_ready": 35953.1975079,
+  "rect": [
+   364,
+   336,
+   617,
+   319
+  ],
+  "prediction": {
+   "tag": 2,
+   "point": [
+    513,
+    100
+   ],
+   "partial": false,
+   "decision_ms": 184.158,
+   "sequence": 1,
+   "current_tokens": 190,
+   "joint_tokens": 0,
+   "output": "831,315",
+   "tokens": [
+    23,
+    18,
+    16,
+    11,
+    18,
+    16,
+    20,
+    248046
+   ],
+   "finish": "stop",
+   "ms": 182.875,
+   "first_ms": 138.012,
+   "n": 491,
+   "reused": 272,
+   "read": 219,
+   "pp_ms": 126.5,
+   "decode_ms": 51.4,
+   "audio_tokens": 3,
+   "vision_tokens": 380,
+   "audio_keys": [
+    "85bdf6f898e577",
+    "54beb1ef053908"
+   ],
+   "image_keys": [
+    "1bd31775bc8369",
+    "f2c24a2513bccb"
+   ],
+   "prior_turns": 1
+  },
+  "proposal_ready": 35953.3816774,
+  "box": [
+   447,
+   91,
+   584,
+   114
+  ],
+  "hit": true,
+  "event": {
+   "start": 35953.3945561,
+   "press": 35953.3948242,
+   "release": 35953.3959954,
+   "returned": 35953.4012385,
+   "at": [
+    513,
+    100
+   ],
+   "client": [
+    66,
+    9
+   ],
+   "child": 659782,
+   "check_ms": 10.335
+  },
+  "outcome": {
+   "effect": true,
+   "before": {
+    "selection": [
+     28,
+     32
+    ],
+    "length": 121
+   },
+   "after": {
+    "selection": [
+     28,
+     28
+    ],
+    "length": 129,
+    "visible": true,
+    "status": ""
+   },
+   "ack": 35953.401886
+  },
+  "change_ms": 254.055,
+  "trigger_ms": 258.949,
+  "action_ms": 248.812,
+  "return_ms": 5.243,
+  "confirm_ms": 254.702,
+  "frame": "trialA_001_onset.png",
+  "screen": "trialA_001.png"
+ },
+ {
+  "i": 2,
+  "set": "editor",
+  "block": 0,
+  "step": 2,
+  "window": "replace",
+  "source": {
+   "id": 18186,
+   "voice": "Yaoyao",
+   "text": "你帮我点一下查找下一个",
+   "lang": "zh",
+   "mode": "direct",
+   "label": "Find Next",
+   "group": "basic",
+   "split": "test"
+  },
+  "signal": "Find Next",
+  "confidence": {
+   "min_cos": 0.9998283386230469,
+   "min_gap": 0.3459893465042114,
+   "length_score": 1.0,
+   "aux_agrees": true,
+   "units": 2,
+   "frames": 29,
+   "encoder_ms": 7.02,
+   "total_ms": 9.409
+  },
+  "gate": "target",
+  "correct": true,
+  "origin": 35953.4522699,
+  "first_change": 35953.4573248,
+  "observer_ms": 5.055,
+  "capture_start": 35953.4594001,
+  "captured": 35953.469855,
+  "capture_ms": 10.455,
+  "vision_ms": 35.479,
+  "visual_ready": 35953.5072286,
+  "rect": [
+   364,
+   336,
+   617,
+   319
+  ],
+  "prediction": {
+   "tag": 3,
+   "point": [
+    513,
+    42
+   ],
+   "partial": false,
+   "decision_ms": 170.216,
+   "sequence": 1,
+   "current_tokens": 190,
+   "joint_tokens": 0,
+   "output": "831,131",
+   "tokens": [
+    23,
+    18,
+    16,
+    11,
+    16,
+    18,
+    16,
+    248046
+   ],
+   "finish": "stop",
+   "ms": 168.335,
+   "first_ms": 137.624,
+   "n": 717,
+   "reused": 498,
+   "read": 219,
+   "pp_ms": 123.9,
+   "decode_ms": 37.1,
+   "audio_tokens": 5,
+   "vision_tokens": 570,
+   "audio_keys": [
+    "85bdf6f898e577",
+    "54beb1ef053908",
+    "9186f056c9d616"
+   ],
+   "image_keys": [
+    "1bd31775bc8369",
+    "f2c24a2513bccb",
+    "f2c24a2513bccb"
+   ],
+   "prior_turns": 2
+  },
+  "proposal_ready": 35953.6774556,
+  "box": [
+   447,
+   33,
+   584,
+   56
+  ],
+  "hit": true,
+  "event": {
+   "start": 35953.6914533,
+   "press": 35953.6915307,
+   "release": 35953.6920597,
+   "returned": 35953.6928872,
+   "at": [
+    513,
+    42
+   ],
+   "client": [
+    66,
+    9
+   ],
+   "child": 2429210,
+   "check_ms": 11.55
+  },
+  "outcome": {
+   "effect": true,
+   "before": {
+    "selection": [
+     28,
+     32
+    ],
+    "length": 121
+   },
+   "after": {
+    "selection": [
+     40,
+     44
+    ],
+    "length": 121,
+    "visible": true,
+    "status": ""
+   },
+   "ack": 35953.6941555
+  },
+  "change_ms": 235.562,
+  "trigger_ms": 240.617,
+  "action_ms": 234.735,
+  "return_ms": 0.828,
+  "confirm_ms": 236.831,
+  "frame": "trialA_002_onset.png",
+  "screen": "trialA_002.png"
+ },
+ {
+  "i": 3,
+  "set": "editor",
+  "block": 0,
+  "step": 3,
+  "window": "replace",
+  "source": {
+   "id": 18030,
+   "voice": "Yaoyao",
+   "text": "你帮我点一下关闭",
+   "lang": "zh",
+   "mode": "direct",
+   "label": "Close",
+   "group": "basic",
+   "split": "test"
+  },
+  "signal": "Close",
+  "confidence": {
+   "min_cos": 0.9999768733978271,
+   "min_gap": 0.4451988935470581,
+   "length_score": 1.0,
+   "aux_agrees": true,
+   "units": 1,
+   "frames": 23,
+   "encoder_ms": 6.865,
+   "total_ms": 9.268
+  },
+  "gate": "target",
+  "correct": true,
+  "origin": 35953.7382385,
+  "first_change": 35953.7429452,
+  "observer_ms": 4.707,
+  "capture_start": 35953.7449344,
+  "captured": 35953.7555298,
+  "capture_ms": 10.595,
+  "vision_ms": 35.757,
+  "visual_ready": 35953.7933059,
+  "rect": [
+   364,
+   336,
+   617,
+   319
+  ],
+  "prediction": {
+   "tag": 4,
+   "point": [
+    513,
+    168
+   ],
+   "partial": false,
+   "decision_ms": 173.778,
+   "sequence": 1,
+   "current_tokens": 190,
+   "joint_tokens": 0,
+   "output": "831,527",
+   "tokens": [
+    23,
+    18,
+    16,
+    11,
+    20,
+    17,
+    22,
+    248046
+   ],
+   "finish": "stop",
+   "ms": 171.288,
+   "first_ms": 138.56,
+   "n": 942,
+   "reused": 724,
+   "read": 218,
+   "pp_ms": 122.9,
+   "decode_ms": 39.1,
+   "audio_tokens": 6,
+   "vision_tokens": 760,
+   "audio_keys": [
+    "85bdf6f898e577",
+    "54beb1ef053908",
+    "9186f056c9d616",
+    "5d975b51f114bb"
+   ],
+   "image_keys": [
+    "1bd31775bc8369",
+    "f2c24a2513bccb",
+    "f2c24a2513bccb",
+    "8da3b57f2e6b99"
+   ],
+   "prior_turns": 3
+  },
+  "proposal_ready": 35953.9670934,
+  "box": [
+   447,
+   160,
+   584,
+   183
+  ],
+  "hit": true,
+  "event": {
+   "start": 35953.9803474,
+   "press": 35953.9804119,
+   "release": 35953.9809942,
+   "returned": 35953.9816521,
+   "at": [
+    513,
+    168
+   ],
+   "client": [
+    66,
+    8
+   ],
+   "child": 7213544,
+   "check_ms": 10.8
+  },
+  "outcome": {
+   "effect": true,
+   "before": {
+    "selection": [
+     28,
+     32
+    ],
+    "length": 121
+   },
+   "after": {
+    "selection": [
+     28,
+     32
+    ],
+    "length": 121,
+    "visible": false
+   },
+   "ack": 35953.9817293
+  },
+  "change_ms": 238.707,
+  "trigger_ms": 243.414,
+  "action_ms": 238.049,
+  "return_ms": 0.658,
+  "confirm_ms": 238.784,
+  "frame": "trialA_003_onset.png",
+  "screen": "trialA_003.png"
+ },
+ {
+  "i": 4,
+  "set": "editor",
+  "block": 0,
+  "step": 4,
+  "window": "replace",
+  "source": {
+   "id": 18038,
+   "voice": "Yaoyao",
+   "text": "你帮我点一下替换",
+   "lang": "zh",
+   "mode": "direct",
+   "label": "Replace",
+   "group": "basic",
+   "split": "test"
+  },
+  "signal": "Replace",
+  "confidence": {
+   "min_cos": 0.9999901056289673,
+   "min_gap": 0.5126675367355347,
+   "length_score": 1.0,
+   "aux_agrees": true,
+   "units": 1,
+   "frames": 29,
+   "encoder_ms": 10.786,
+   "total_ms": 14.278
+  },
+  "gate": "target",
+  "correct": true,
+  "origin": 35954.0262998,
+  "first_change": 35954.0318755,
+  "observer_ms": 5.576,
+  "capture_start": 35954.0340232,
+  "captured": 35954.0546814,
+  "capture_ms": 20.658,
+  "vision_ms": 35.709,
+  "visual_ready": 35954.0924195,
+  "rect": [
+   364,
+   336,
+   617,
+   319
+  ],
+  "prediction": {
+   "tag": 5,
+   "point": [
+    513,
+    69
+   ],
+   "partial": false,
+   "decision_ms": 206.559,
+   "sequence": 1,
+   "current_tokens": 190,
+   "joint_tokens": 0,
+   "output": "831,215",
+   "tokens": [
+    23,
+    18,
+    16,
+    11,
+    17,
+    16,
+    20,
+    248046
+   ],
+   "finish": "stop",
+   "ms": 203.505,
+   "first_ms": 139.258,
+   "n": 1167,
+   "reused": 949,
+   "read": 218,
+   "pp_ms": 123.1,
+   "decode_ms": 70.4,
+   "audio_tokens": 7,
+   "vision_tokens": 950,
+   "audio_keys": [
+    "85bdf6f898e577",
+    "54beb1ef053908",
+    "9186f056c9d616",
+    "5d975b51f114bb",
+    "3d66ebcb707a53"
+   ],
+   "image_keys": [
+    "1bd31775bc8369",
+    "f2c24a2513bccb",
+    "f2c24a2513bccb",
+    "8da3b57f2e6b99",
+    "4209a7e59989b2"
+   ],
+   "prior_turns": 4
+  },
+  "proposal_ready": 35954.2989884,
+  "box": [
+   447,
+   62,
+   584,
+   85
+  ],
+  "hit": true,
+  "event": {
+   "start": 35954.3127501,
+   "press": 35954.3128035,
+   "release": 35954.3134741,
+   "returned": 35954.3158617,
+   "at": [
+    513,
+    69
+   ],
+   "client": [
+    66,
+    7
+   ],
+   "child": 659766,
+   "check_ms": 11.294
+  },
+  "outcome": {
+   "effect": true,
+   "before": {
+    "selection": [
+     28,
+     32
+    ],
+    "length": 121
+   },
+   "after": {
+    "selection": [
+     42,
+     46
+    ],
+    "length": 123,
+    "visible": true,
+    "status": ""
+   },
+   "ack": 35954.3168687
+  },
+  "change_ms": 283.986,
+  "trigger_ms": 289.562,
+  "action_ms": 281.599,
+  "return_ms": 2.388,
+  "confirm_ms": 284.993,
+  "frame": "trialA_004_onset.png",
+  "screen": "trialA_004.png"
+ },
+ {
+  "i": 5,
+  "set": "editor",
+  "block": 0,
+  "step": 5,
+  "window": "find",
+  "source": {
+   "id": 18187,
+   "voice": "Yaoyao",
+   "text": "查找下一个",
+   "lang": "zh",
+   "mode": "direct",
+   "label": "Find Next",
+   "group": "basic",
+   "split": "test"
+  },
+  "signal": "Find Next",
+  "confidence": {
+   "min_cos": 0.9998868703842163,
+   "min_gap": 0.34413743019104004,
+   "length_score": 0.9999998807907104,
+   "aux_agrees": true,
+   "units": 2,
+   "frames": 19,
+   "encoder_ms": 10.6,
+   "total_ms": 16.264
+  },
+  "gate": "target",
+  "correct": true,
+  "origin": 35954.3699674,
+  "first_change": 35954.3747055,
+  "observer_ms": 4.738,
+  "capture_start": 35954.3767276,
+  "captured": 35954.3862352,
+  "capture_ms": 9.508,
+  "vision_ms": 35.685,
+  "visual_ready": 35954.4241027,
+  "rect": [
+   364,
+   336,
+   617,
+   319
+  ],
+  "prediction": {
+   "tag": 6,
+   "point": [
+    513,
+    42
+   ],
+   "partial": false,
+   "decision_ms": 163.511,
+   "sequence": 1,
+   "current_tokens": 190,
+   "joint_tokens": 0,
+   "output": "831,131",
+   "tokens": [
+    23,
+    18,
+    16,
+    11,
+    16,
+    18,
+    16,
+    248046
+   ],
+   "finish": "stop",
+   "ms": 159.682,
+   "first_ms": 139.126,
+   "n": 1393,
+   "reused": 1174,
+   "read": 219,
+   "pp_ms": 117.5,
+   "decode_ms": 27.5,
+   "audio_tokens": 9,
+   "vision_tokens": 1140,
+   "audio_keys": [
+    "85bdf6f898e577",
+    "54beb1ef053908",
+    "9186f056c9d616",
+    "5d975b51f114bb",
+    "3d66ebcb707a53",
+    "6ce23ccc20d96b"
+   ],
+   "image_keys": [
+    "1bd31775bc8369",
+    "f2c24a2513bccb",
+    "f2c24a2513bccb",
+    "8da3b57f2e6b99",
+    "4209a7e59989b2",
+    "1bd31775bc8369"
+   ],
+   "prior_turns": 5
+  },
+  "proposal_ready": 35954.5876263,
+  "box": [
+   447,
+   33,
+   584,
+   56
+  ],
+  "hit": true,
+  "event": {
+   "start": 35954.5999635,
+   "press": 35954.6000936,
+   "release": 35954.6005536,
+   "returned": 35954.6014047,
+   "at": [
+    513,
+    42
+   ],
+   "client": [
+    66,
+    9
+   ],
+   "child": 2429210,
+   "check_ms": 9.983
+  },
+  "outcome": {
+   "effect": true,
+   "before": {
+    "selection": [
+     28,
+     32
+    ],
+    "length": 121
+   },
+   "after": {
+    "selection": [
+     40,
+     44
+    ],
+    "length": 121,
+    "visible": true,
+    "status": ""
+   },
+   "ack": 35954.602564
+  },
+  "change_ms": 226.699,
+  "trigger_ms": 231.437,
+  "action_ms": 225.848,
+  "return_ms": 0.851,
+  "confirm_ms": 227.859,
+  "frame": "trialA_005_onset.png",
+  "screen": "trialA_005.png"
+ },
+ {
+  "i": 6,
+  "set": "dialog",
+  "block": 0,
+  "step": 0,
+  "window": "question",
+  "source": {
+   "id": 18050,
+   "voice": "Yaoyao",
+   "text": "你帮我点一下否",
+   "lang": "zh",
+   "mode": "direct",
+   "label": "No",
+   "group": "basic",
+   "split": "test"
+  },
+  "signal": "No",
+  "confidence": {
+   "min_cos": 0.9996324777603149,
+   "min_gap": 0.7462732791900635,
+   "length_score": 1.0,
+   "aux_agrees": true,
+   "units": 1,
+   "frames": 21,
+   "encoder_ms": 7.208,
+   "total_ms": 11.625
+  },
+  "gate": "target",
+  "correct": false,
+  "origin": 35954.6240123,
+  "first_change": 35954.6359256,
+  "observer_ms": 11.913,
+  "capture_start": 35954.6364212,
+  "captured": 35954.6380734,
+  "capture_ms": 1.652,
+  "vision_ms": 9.901,
+  "visual_ready": 35954.6484897,
+  "rect": [
+   803,
+   489,
+   333,
+   140
+  ],
+  "prediction": {
+   "tag": 1,
+   "point": [
+    194,
+    114
+   ],
+   "partial": false,
+   "decision_ms": 150.491,
+   "sequence": 1,
+   "current_tokens": 40,
+   "joint_tokens": 0,
+   "output": "583,813",
+   "tokens": [
+    20,
+    23,
+    18,
+    11,
+    23,
+    16,
+    18,
+    248046
+   ],
+   "finish": "stop",
+   "ms": 150.273,
+   "first_ms": 100.686,
+   "n": 115,
+   "reused": 0,
+   "read": 115,
+   "pp_ms": 93.1,
+   "decode_ms": 56.1,
+   "audio_tokens": 1,
+   "vision_tokens": 40,
+   "audio_keys": [
+    "0cf6aedfc06742"
+   ],
+   "image_keys": [
+    "92b7e92f48e0bb"
+   ],
+   "prior_turns": 0
+  },
+  "proposal_ready": 35954.7989919,
+  "box": [
+   128,
+   100,
+   216,
+   128
+  ],
+  "hit": true,
+  "error": "Screen changed before click",
+  "frame": "trialA_006_onset.png",
+  "screen": "trialA_006.png"
+ },
+ {
+  "i": 7,
+  "set": "dialog",
+  "block": 0,
+  "step": 1,
+  "window": "question",
+  "source": {
+   "id": 18028,
+   "voice": "Yaoyao",
+   "text": "你帮我点一下取消",
+   "lang": "zh",
+   "mode": "direct",
+   "label": "Cancel",
+   "group": "basic",
+   "split": "test"
+  },
+  "signal": "Cancel",
+  "confidence": {
+   "min_cos": 0.9998726844787598,
+   "min_gap": 0.5360581874847412,
+   "length_score": 1.0,
+   "aux_agrees": true,
+   "units": 1,
+   "frames": 21,
+   "encoder_ms": 6.872,
+   "total_ms": 9.401
+  },
+  "gate": "target",
+  "correct": true,
+  "origin": 35954.8162313,
+  "first_change": 35954.8210289,
+  "observer_ms": 4.798,
+  "capture_start": 35954.8216084,
+  "captured": 35954.8235001,
+  "capture_ms": 1.892,
+  "vision_ms": 10.019,
+  "visual_ready": 35954.834041,
+  "rect": [
+   803,
+   489,
+   333,
+   140
+  ],
+  "prediction": {
+   "tag": 2,
+   "point": [
+    289,
+    114
+   ],
+   "partial": false,
+   "decision_ms": 150.262,
+   "sequence": 1,
+   "current_tokens": 40,
+   "joint_tokens": 0,
+   "output": "868,813",
+   "tokens": [
+    23,
+    21,
+    23,
+    11,
+    23,
+    16,
+    18,
+    248046
+   ],
+   "finish": "stop",
+   "ms": 150.04,
+   "first_ms": 99.657,
+   "n": 115,
+   "reused": 0,
+   "read": 115,
+   "pp_ms": 92.0,
+   "decode_ms": 56.9,
+   "audio_tokens": 1,
+   "vision_tokens": 40,
+   "audio_keys": [
+    "df68bf22940235"
+   ],
+   "image_keys": [
+    "c4824d9b4c90b3"
+   ],
+   "prior_turns": 0
+  },
+  "proposal_ready": 35954.9843126,
+  "box": [
+   226,
+   100,
+   314,
+   128
+  ],
+  "hit": true,
+  "event": {
+   "start": 35954.9869195,
+   "press": 35954.986996,
+   "release": 35954.9872534,
+   "returned": 35954.9877562,
+   "at": [
+    289,
+    114
+   ],
+   "client": [
+    63,
+    14
+   ],
+   "child": 2625186,
+   "check_ms": 1.922
+  },
+  "outcome": {
+   "effect": true,
+   "result": 2,
+   "expected": 2,
+   "ack": 35954.9886238
+  },
+  "change_ms": 166.727,
+  "trigger_ms": 171.525,
+  "action_ms": 166.225,
+  "return_ms": 0.503,
+  "confirm_ms": 167.595,
+  "frame": "trialA_007_onset.png",
+  "screen": "trialA_007.png"
+ },
+ {
+  "i": 8,
+  "set": "dialog",
+  "block": 0,
+  "step": 2,
+  "window": "notice",
+  "source": {
+   "id": 18124,
+   "voice": "Yaoyao",
+   "text": "你帮我点一下忽略",
+   "lang": "zh",
+   "mode": "direct",
+   "label": "Ignore",
+   "group": "basic",
+   "split": "test"
+  },
+  "signal": "Ignore",
+  "confidence": {
+   "min_cos": 0.9998425841331482,
+   "min_gap": 0.4893670678138733,
+   "length_score": 1.0,
+   "aux_agrees": true,
+   "units": 1,
+   "frames": 28,
+   "encoder_ms": 6.611,
+   "total_ms": 9.572
+  },
+  "gate": "target",
+  "correct": true,
+  "origin": 35955.002526,
+  "first_change": 35955.0071509,
+  "observer_ms": 4.625,
+  "capture_start": 35955.0076788,
+  "captured": 35955.0345894,
+  "capture_ms": 26.911,
+  "vision_ms": 9.727,
+  "visual_ready": 35955.0448768,
+  "rect": [
+   803,
+   489,
+   333,
+   140
+  ],
+  "prediction": {
+   "tag": 3,
+   "point": [
+    289,
+    114
+   ],
+   "partial": false,
+   "decision_ms": 109.409,
+   "sequence": 1,
+   "current_tokens": 40,
+   "joint_tokens": 0,
+   "output": "868,813",
+   "tokens": [
+    23,
+    21,
+    23,
+    11,
+    23,
+    16,
+    18,
+    248046
+   ],
+   "finish": "stop",
+   "ms": 109.058,
+   "first_ms": 89.68,
+   "n": 190,
+   "reused": 122,
+   "read": 68,
+   "pp_ms": 81.7,
+   "decode_ms": 25.9,
+   "audio_tokens": 2,
+   "vision_tokens": 80,
+   "audio_keys": [
+    "df68bf22940235",
+    "adfecf39124dd1"
+   ],
+   "image_keys": [
+    "c4824d9b4c90b3",
+    "8eef8bb9299a2b"
+   ],
+   "prior_turns": 1
+  },
+  "proposal_ready": 35955.1542968,
+  "box": [
+   226,
+   100,
+   314,
+   128
+  ],
+  "hit": true,
+  "event": {
+   "start": 35955.156654,
+   "press": 35955.1566965,
+   "release": 35955.1569331,
+   "returned": 35955.1574189,
+   "at": [
+    289,
+    114
+   ],
+   "client": [
+    63,
+    14
+   ],
+   "child": 921816,
+   "check_ms": 1.725
+  },
+  "outcome": {
+   "effect": true,
+   "result": 5,
+   "expected": 5,
+   "ack": 35955.1582761
+  },
+  "change_ms": 150.268,
+  "trigger_ms": 154.893,
+  "action_ms": 149.782,
+  "return_ms": 0.486,
+  "confirm_ms": 151.125,
+  "frame": "trialA_008_onset.png",
+  "screen": "trialA_008.png"
+ },
+ {
+  "i": 9,
+  "set": "dialog",
+  "block": 0,
+  "step": 3,
+  "window": "confirm",
+  "source": {
+   "id": 18046,
+   "voice": "Yaoyao",
+   "text": "你帮我点一下确定",
+   "lang": "zh",
+   "mode": "direct",
+   "label": "OK",
+   "group": "basic",
+   "split": "test"
+  },
+  "signal": "OK",
+  "confidence": {
+   "min_cos": 0.9999948143959045,
+   "min_gap": 0.5184612274169922,
+   "length_score": 1.0,
+   "aux_agrees": true,
+   "units": 1,
+   "frames": 24,
+   "encoder_ms": 6.993,
+   "total_ms": 11.443
+  },
+  "gate": "target",
+  "correct": true,
+  "origin": 35955.1733136,
+  "first_change": 35955.1820631,
+  "observer_ms": 8.75,
+  "capture_start": 35955.1826149,
+  "captured": 35955.1839976,
+  "capture_ms": 1.383,
+  "vision_ms": 9.593,
+  "visual_ready": 35955.1941085,
+  "rect": [
+   785,
+   489,
+   366,
+   140
+  ],
+  "prediction": {
+   "tag": 4,
+   "point": [
+    215,
+    114
+   ],
+   "partial": false,
+   "decision_ms": 134.838,
+   "sequence": 1,
+   "current_tokens": 44,
+   "joint_tokens": 0,
+   "output": "587,813",
+   "tokens": [
+    20,
+    23,
+    22,
+    11,
+    23,
+    16,
+    18,
+    248046
+   ],
+   "finish": "stop",
+   "ms": 134.347,
+   "first_ms": 88.506,
+   "n": 269,
+   "reused": 197,
+   "read": 72,
+   "pp_ms": 80.0,
+   "decode_ms": 52.4,
+   "audio_tokens": 3,
+   "vision_tokens": 124,
+   "audio_keys": [
+    "df68bf22940235",
+    "adfecf39124dd1",
+    "edd418d7dab4cd"
+   ],
+   "image_keys": [
+    "c4824d9b4c90b3",
+    "8eef8bb9299a2b",
+    "30c3ca49363736"
+   ],
+   "prior_turns": 2
+  },
+  "proposal_ready": 35955.3289563,
+  "box": [
+   161,
+   100,
+   249,
+   128
+  ],
+  "hit": true,
+  "event": {
+   "start": 35955.3312241,
+   "press": 35955.3312888,
+   "release": 35955.3314491,
+   "returned": 35955.3319351,
+   "at": [
+    215,
+    114
+   ],
+   "client": [
+    54,
+    14
+   ],
+   "child": 2362028,
+   "check_ms": 1.582
+  },
+  "outcome": {
+   "effect": true,
+   "result": 1,
+   "expected": 1,
+   "ack": 35955.3328192
+  },
+  "change_ms": 149.872,
+  "trigger_ms": 158.622,
+  "action_ms": 149.386,
+  "return_ms": 0.486,
+  "confirm_ms": 150.756,
+  "frame": "trialA_009_onset.png",
+  "screen": "trialA_009.png"
+ },
+ {
+  "i": 10,
+  "set": "dialog",
+  "block": 0,
+  "step": 4,
+  "window": "error",
+  "source": {
+   "id": 18122,
+   "voice": "Yaoyao",
+   "text": "你帮我点一下重试",
+   "lang": "zh",
+   "mode": "direct",
+   "label": "Retry",
+   "group": "basic",
+   "split": "test"
+  },
+  "signal": "Retry",
+  "confidence": {
+   "min_cos": 0.9998998641967773,
+   "min_gap": 0.5336326360702515,
+   "length_score": 1.0,
+   "aux_agrees": true,
+   "units": 1,
+   "frames": 25,
+   "encoder_ms": 7.148,
+   "total_ms": 11.648
+  },
+  "gate": "target",
+  "correct": true,
+  "origin": 35955.3483529,
+  "first_change": 35955.3532983,
+  "observer_ms": 4.945,
+  "capture_start": 35955.3535819,
+  "captured": 35955.3551007,
+  "capture_ms": 1.519,
+  "vision_ms": 8.899,
+  "visual_ready": 35955.3642552,
+  "rect": [
+   825,
+   489,
+   284,
+   140
+  ],
+  "prediction": {
+   "tag": 5,
+   "point": [
+    121,
+    114
+   ],
+   "partial": false,
+   "decision_ms": 128.999,
+   "sequence": 1,
+   "current_tokens": 36,
+   "joint_tokens": 0,
+   "output": "427,813",
+   "tokens": [
+    19,
+    17,
+    22,
+    11,
+    23,
+    16,
+    18,
+    248046
+   ],
+   "finish": "stop",
+   "ms": 128.391,
+   "first_ms": 89.656,
+   "n": 340,
+   "reused": 276,
+   "read": 64,
+   "pp_ms": 80.5,
+   "decode_ms": 45.6,
+   "audio_tokens": 4,
+   "vision_tokens": 160,
+   "audio_keys": [
+    "df68bf22940235",
+    "adfecf39124dd1",
+    "edd418d7dab4cd",
+    "4aa6bd05731de5"
+   ],
+   "image_keys": [
+    "c4824d9b4c90b3",
+    "8eef8bb9299a2b",
+    "30c3ca49363736",
+    "8fe8cfb93ae7e0"
+   ],
+   "prior_turns": 3
+  },
+  "proposal_ready": 35955.4932637,
+  "box": [
+   81,
+   100,
+   169,
+   128
+  ],
+  "hit": true,
+  "event": {
+   "start": 35955.4951869,
+   "press": 35955.4952287,
+   "release": 35955.4953804,
+   "returned": 35955.4960943,
+   "at": [
+    121,
+    114
+   ],
+   "client": [
+    40,
+    14
+   ],
+   "child": 2821794,
+   "check_ms": 1.401
+  },
+  "outcome": {
+   "effect": true,
+   "result": 4,
+   "expected": 4,
+   "ack": 35955.4969672
+  },
+  "change_ms": 142.796,
+  "trigger_ms": 147.741,
+  "action_ms": 142.082,
+  "return_ms": 0.714,
+  "confirm_ms": 143.669,
+  "frame": "trialA_010_onset.png",
+  "screen": "trialA_010.png"
+ },
+ {
+  "i": 11,
+  "set": "dialog",
+  "block": 0,
+  "step": 5,
+  "window": "question",
+  "source": {
+   "id": 18048,
+   "voice": "Yaoyao",
+   "text": "你帮我点一下是",
+   "lang": "zh",
+   "mode": "direct",
+   "label": "Yes",
+   "group": "basic",
+   "split": "test"
+  },
+  "signal": "Yes",
+  "confidence": {
+   "min_cos": 0.9998863339424133,
+   "min_gap": 0.7433933019638062,
+   "length_score": 0.9999982118606567,
+   "aux_agrees": true,
+   "units": 1,
+   "frames": 23,
+   "encoder_ms": 10.235,
+   "total_ms": 14.158
+  },
+  "gate": "target",
+  "correct": true,
+  "origin": 35955.5148618,
+  "first_change": 35955.5207926,
+  "observer_ms": 5.931,
+  "capture_start": 35955.5213497,
+  "captured": 35955.5227776,
+  "capture_ms": 1.428,
+  "vision_ms": 9.806,
+  "visual_ready": 35955.5330821,
+  "rect": [
+   803,
+   489,
+   333,
+   140
+  ],
+  "prediction": {
+   "tag": 6,
+   "point": [
+    62,
+    114
+   ],
+   "partial": false,
+   "decision_ms": 119.869,
+   "sequence": 1,
+   "current_tokens": 40,
+   "joint_tokens": 0,
+   "output": "187,813",
+   "tokens": [
+    16,
+    23,
+    22,
+    11,
+    23,
+    16,
+    18,
+    248046
+   ],
+   "finish": "stop",
+   "ms": 119.106,
+   "first_ms": 87.242,
+   "n": 415,
+   "reused": 347,
+   "read": 68,
+   "pp_ms": 77.4,
+   "decode_ms": 39.0,
+   "audio_tokens": 5,
+   "vision_tokens": 200,
+   "audio_keys": [
+    "df68bf22940235",
+    "adfecf39124dd1",
+    "edd418d7dab4cd",
+    "4aa6bd05731de5",
+    "225bb27dc34c0d"
+   ],
+   "image_keys": [
+    "c4824d9b4c90b3",
+    "8eef8bb9299a2b",
+    "30c3ca49363736",
+    "8fe8cfb93ae7e0",
+    "1a814f8f8b3a89"
+   ],
+   "prior_turns": 4
+  },
+  "proposal_ready": 35955.6529615,
+  "box": [
+   32,
+   100,
+   120,
+   128
+  ],
+  "hit": true,
+  "event": {
+   "start": 35955.655152,
+   "press": 35955.6552305,
+   "release": 35955.6554087,
+   "returned": 35955.6559635,
+   "at": [
+    62,
+    114
+   ],
+   "client": [
+    30,
+    14
+   ],
+   "child": 2493100,
+   "check_ms": 1.554
+  },
+  "outcome": {
+   "effect": true,
+   "result": 6,
+   "expected": 6,
+   "ack": 35955.6568119
+  },
+  "change_ms": 135.171,
+  "trigger_ms": 141.102,
+  "action_ms": 134.616,
+  "return_ms": 0.555,
+  "confirm_ms": 136.019,
+  "frame": "trialA_011_onset.png",
+  "screen": "trialA_011.png"
+ },
+ {
+  "i": 12,
+  "set": "human",
+  "block": 0,
+  "step": 0,
+  "window": "question",
+  "source": {
+   "id": 3786,
+   "voice": "caa4779f",
+   "text": "no",
+   "lang": "en",
+   "mode": "word",
+   "label": "No",
+   "group": "basic",
+   "split": "english"
+  },
+  "signal": "No",
+  "confidence": {
+   "units": 1,
+   "min_cos": 0.9997508525848389,
+   "min_gap": 0.7472623586654663,
+   "frames": 13,
+   "encoder_ms": 11.206,
+   "total_ms": 13.528
+  },
+  "gate": "target",
+  "correct": true,
+  "origin": 35955.673608,
+  "first_change": 35955.6784554,
+  "observer_ms": 4.847,
+  "capture_start": 35955.6790824,
+  "captured": 35955.6807009,
+  "capture_ms": 1.618,
+  "vision_ms": 9.669,
+  "visual_ready": 35955.6908362,
+  "rect": [
+   803,
+   489,
+   333,
+   140
+  ],
+  "prediction": {
+   "tag": 1,
+   "point": [
+    192,
+    113
+   ],
+   "partial": false,
+   "decision_ms": 148.885,
+   "sequence": 1,
+   "current_tokens": 40,
+   "joint_tokens": 0,
+   "output": "577,810",
+   "tokens": [
+    20,
+    22,
+    22,
+    11,
+    23,
+    16,
+    15,
+    248046
+   ],
+   "finish": "stop",
+   "ms": 148.669,
+   "first_ms": 99.649,
+   "n": 115,
+   "reused": 0,
+   "read": 115,
+   "pp_ms": 91.2,
+   "decode_ms": 56.3,
+   "audio_tokens": 1,
+   "vision_tokens": 40,
+   "audio_keys": [
+    "9ace2ba358f325"
+   ],
+   "image_keys": [
+    "92b7e92f48e0bb"
+   ],
+   "prior_turns": 0
+  },
+  "proposal_ready": 35955.8397306,
+  "box": [
+   128,
+   100,
+   216,
+   128
+  ],
+  "hit": true,
+  "event": {
+   "start": 35955.8419918,
+   "press": 35955.8420555,
+   "release": 35955.8423014,
+   "returned": 35955.8427102,
+   "at": [
+    192,
+    113
+   ],
+   "client": [
+    64,
+    13
+   ],
+   "child": 2952866,
+   "check_ms": 1.544
+  },
+  "outcome": {
+   "effect": true,
+   "result": 7,
+   "expected": 7,
+   "ack": 35955.8435267
+  },
+  "change_ms": 164.255,
+  "trigger_ms": 169.102,
+  "action_ms": 163.846,
+  "return_ms": 0.409,
+  "confirm_ms": 165.071,
+  "frame": "trialA_012_onset.png",
+  "screen": "trialA_012.png"
+ },
+ {
+  "i": 13,
+  "set": "human",
+  "block": 0,
+  "step": 1,
+  "window": "question",
+  "source": {
+   "id": 3060,
+   "voice": "1851e33b",
+   "text": "no",
+   "lang": "en",
+   "mode": "word",
+   "label": "No",
+   "group": "basic",
+   "split": "english"
+  },
+  "signal": "No",
+  "confidence": {
+   "units": 1,
+   "min_cos": 0.9999521970748901,
+   "min_gap": 0.74730384349823,
+   "frames": 7,
+   "encoder_ms": 10.435,
+   "total_ms": 12.731
+  },
+  "gate": "target",
+  "correct": false,
+  "origin": 35955.8594822,
+  "first_change": 35955.8654938,
+  "observer_ms": 6.012,
+  "capture_start": 35955.8660292,
+  "captured": 35955.867324,
+  "capture_ms": 1.295,
+  "vision_ms": 9.819,
+  "visual_ready": 35955.8776346,
+  "rect": [
+   803,
+   489,
+   333,
+   140
+  ],
+  "prediction": {
+   "tag": 2,
+   "point": [
+    192,
+    113
+   ],
+   "partial": false,
+   "decision_ms": 108.275,
+   "sequence": 1,
+   "current_tokens": 40,
+   "joint_tokens": 0,
+   "output": "577,810",
+   "tokens": [
+    20,
+    22,
+    22,
+    11,
+    23,
+    16,
+    15,
+    248046
+   ],
+   "finish": "stop",
+   "ms": 107.924,
+   "first_ms": 88.079,
+   "n": 190,
+   "reused": 122,
+   "read": 68,
+   "pp_ms": 79.8,
+   "decode_ms": 26.6,
+   "audio_tokens": 2,
+   "vision_tokens": 80,
+   "audio_keys": [
+    "9ace2ba358f325",
+    "6c580393397b3a"
+   ],
+   "image_keys": [
+    "92b7e92f48e0bb",
+    "611c0f63c46122"
+   ],
+   "prior_turns": 1
+  },
+  "proposal_ready": 35955.9859186,
+  "box": [
+   128,
+   100,
+   216,
+   128
+  ],
+  "hit": true,
+  "error": "Screen changed before click",
+  "frame": "trialA_013_onset.png",
+  "screen": "trialA_013.png"
+ },
+ {
+  "i": 14,
+  "set": "human",
+  "block": 0,
+  "step": 2,
+  "window": "question",
+  "source": {
+   "id": 7434,
+   "voice": "7be9f58a",
+   "text": "yes",
+   "lang": "en",
+   "mode": "word",
+   "label": "Yes",
+   "group": "basic",
+   "split": "english"
+  },
+  "signal": "Yes",
+  "confidence": {
+   "units": 1,
+   "min_cos": 0.9998719692230225,
+   "min_gap": 0.7424068450927734,
+   "frames": 13,
+   "encoder_ms": 7.418,
+   "total_ms": 8.504
+  },
+  "gate": "target",
+  "correct": true,
+  "origin": 35956.001137,
+  "first_change": 35956.0061355,
+  "observer_ms": 4.999,
+  "capture_start": 35956.0067175,
+  "captured": 35956.0081227,
+  "capture_ms": 1.405,
+  "vision_ms": 9.665,
+  "visual_ready": 35956.0182737,
+  "rect": [
+   803,
+   489,
+   333,
+   140
+  ],
+  "prediction": {
+   "tag": 3,
+   "point": [
+    70,
+    113
+   ],
+   "partial": false,
+   "decision_ms": 165.441,
+   "sequence": 1,
+   "current_tokens": 40,
+   "joint_tokens": 0,
+   "output": "211,810",
+   "tokens": [
+    17,
+    16,
+    16,
+    11,
+    23,
+    16,
+    15,
+    248046
+   ],
+   "finish": "stop",
+   "ms": 165.093,
+   "first_ms": 119.402,
+   "n": 190,
+   "reused": 0,
+   "read": 190,
+   "pp_ms": 111.0,
+   "decode_ms": 52.2,
+   "audio_tokens": 2,
+   "vision_tokens": 80,
+   "audio_keys": [
+    "9ace2ba358f325",
+    "644fb6df92f508"
+   ],
+   "image_keys": [
+    "92b7e92f48e0bb",
+    "a122b46c4395c5"
+   ],
+   "prior_turns": 1
+  },
+  "proposal_ready": 35956.183725,
+  "box": [
+   32,
+   100,
+   120,
+   128
+  ],
+  "hit": true,
+  "event": {
+   "start": 35956.1861275,
+   "press": 35956.1861977,
+   "release": 35956.1863824,
+   "returned": 35956.1868902,
+   "at": [
+    70,
+    113
+   ],
+   "client": [
+    38,
+    13
+   ],
+   "child": 5835754,
+   "check_ms": 1.73
+  },
+  "outcome": {
+   "effect": true,
+   "result": 6,
+   "expected": 6,
+   "ack": 35956.1877442
+  },
+  "change_ms": 180.755,
+  "trigger_ms": 185.753,
+  "action_ms": 180.247,
+  "return_ms": 0.508,
+  "confirm_ms": 181.609,
+  "frame": "trialA_014_onset.png",
+  "screen": "trialA_014.png"
+ },
+ {
+  "i": 15,
+  "set": "human",
+  "block": 0,
+  "step": 3,
+  "window": "question",
+  "source": {
+   "id": 3250,
+   "voice": "42beb5eb",
+   "text": "no",
+   "lang": "en",
+   "mode": "word",
+   "label": "No",
+   "group": "basic",
+   "split": "english"
+  },
+  "signal": "No",
+  "confidence": {
+   "units": 1,
+   "min_cos": 0.9999647736549377,
+   "min_gap": 0.7468321323394775,
+   "frames": 9,
+   "encoder_ms": 10.296,
+   "total_ms": 12.544
+  },
+  "gate": "target",
+  "correct": true,
+  "origin": 35956.2035057,
+  "first_change": 35956.2084551,
+  "observer_ms": 4.949,
+  "capture_start": 35956.2093209,
+  "captured": 35956.210883,
+  "capture_ms": 1.562,
+  "vision_ms": 9.735,
+  "visual_ready": 35956.2212044,
+  "rect": [
+   785,
+   489,
+   366,
+   140
+  ],
+  "prediction": {
+   "tag": 4,
+   "point": [
+    211,
+    113
+   ],
+   "partial": false,
+   "decision_ms": 110.401,
+   "sequence": 1,
+   "current_tokens": 44,
+   "joint_tokens": 0,
+   "output": "577,810",
+   "tokens": [
+    20,
+    22,
+    22,
+    11,
+    23,
+    16,
+    15,
+    248046
+   ],
+   "finish": "stop",
+   "ms": 109.913,
+   "first_ms": 89.333,
+   "n": 269,
+   "reused": 197,
+   "read": 72,
+   "pp_ms": 80.9,
+   "decode_ms": 27.1,
+   "audio_tokens": 3,
+   "vision_tokens": 124,
+   "audio_keys": [
+    "9ace2ba358f325",
+    "644fb6df92f508",
+    "81278a837b07db"
+   ],
+   "image_keys": [
+    "92b7e92f48e0bb",
+    "a122b46c4395c5",
+    "f2344cee173b0e"
+   ],
+   "prior_turns": 2
+  },
+  "proposal_ready": 35956.3316148,
+  "box": [
+   161,
+   100,
+   249,
+   128
+  ],
+  "hit": true,
+  "event": {
+   "start": 35956.3339571,
+   "press": 35956.3340302,
+   "release": 35956.3342788,
+   "returned": 35956.334689,
+   "at": [
+    211,
+    113
+   ],
+   "client": [
+    50,
+    13
+   ],
+   "child": 1380568,
+   "check_ms": 1.628
+  },
+  "outcome": {
+   "effect": true,
+   "result": 7,
+   "expected": 7,
+   "ack": 35956.3356057
+  },
+  "change_ms": 126.234,
+  "trigger_ms": 131.183,
+  "action_ms": 125.824,
+  "return_ms": 0.41,
+  "confirm_ms": 127.151,
+  "frame": "trialA_015_onset.png",
+  "screen": "trialA_015.png"
+ },
+ {
+  "i": 16,
+  "set": "human",
+  "block": 0,
+  "step": 4,
+  "window": "question",
+  "source": {
+   "id": 7615,
+   "voice": "ac4b3fc3",
+   "text": "yes",
+   "lang": "en",
+   "mode": "word",
+   "label": "Yes",
+   "group": "basic",
+   "split": "english"
+  },
+  "signal": "Yes",
+  "confidence": {
+   "units": 1,
+   "min_cos": 0.9999395608901978,
+   "min_gap": 0.7415583729743958,
+   "frames": 8,
+   "encoder_ms": 10.081,
+   "total_ms": 12.335
+  },
+  "gate": "target",
+  "correct": true,
+  "origin": 35956.3511436,
+  "first_change": 35956.3562047,
+  "observer_ms": 5.061,
+  "capture_start": 35956.3567402,
+  "captured": 35956.3581569,
+  "capture_ms": 1.417,
+  "vision_ms": 9.99,
+  "visual_ready": 35956.3686228,
+  "rect": [
+   803,
+   489,
+   333,
+   140
+  ],
+  "prediction": {
+   "tag": 5,
+   "point": [
+    70,
+    113
+   ],
+   "partial": false,
+   "decision_ms": 109.173,
+   "sequence": 1,
+   "current_tokens": 40,
+   "joint_tokens": 0,
+   "output": "211,810",
+   "tokens": [
+    17,
+    16,
+    16,
+    11,
+    23,
+    16,
+    15,
+    248046
+   ],
+   "finish": "stop",
+   "ms": 108.555,
+   "first_ms": 88.062,
+   "n": 344,
+   "reused": 276,
+   "read": 68,
+   "pp_ms": 79.3,
+   "decode_ms": 27.0,
+   "audio_tokens": 4,
+   "vision_tokens": 164,
+   "audio_keys": [
+    "9ace2ba358f325",
+    "644fb6df92f508",
+    "81278a837b07db",
+    "1a9dfe6693f9f2"
+   ],
+   "image_keys": [
+    "92b7e92f48e0bb",
+    "a122b46c4395c5",
+    "f2344cee173b0e",
+    "3f2ffdc4107a59"
+   ],
+   "prior_turns": 3
+  },
+  "proposal_ready": 35956.4778059,
+  "box": [
+   32,
+   100,
+   120,
+   128
+  ],
+  "hit": true,
+  "event": {
+   "start": 35956.4801144,
+   "press": 35956.4801777,
+   "release": 35956.4803666,
+   "returned": 35956.4808912,
+   "at": [
+    70,
+    113
+   ],
+   "client": [
+    38,
+    13
+   ],
+   "child": 5966826,
+   "check_ms": 1.619
+  },
+  "outcome": {
+   "effect": true,
+   "result": 6,
+   "expected": 6,
+   "ack": 35956.4817543
+  },
+  "change_ms": 124.686,
+  "trigger_ms": 129.748,
+  "action_ms": 124.162,
+  "return_ms": 0.525,
+  "confirm_ms": 125.55,
+  "frame": "trialA_016_onset.png",
+  "screen": "trialA_016.png"
+ },
+ {
+  "i": 17,
+  "set": "human",
+  "block": 0,
+  "step": 5,
+  "window": "question",
+  "source": {
+   "id": 7087,
+   "voice": "2039b9c1",
+   "text": "yes",
+   "lang": "en",
+   "mode": "word",
+   "label": "Yes",
+   "group": "basic",
+   "split": "english"
+  },
+  "signal": "Yes",
+  "confidence": {
+   "units": 1,
+   "min_cos": 0.9999138116836548,
+   "min_gap": 0.7441127300262451,
+   "frames": 10,
+   "encoder_ms": 9.798,
+   "total_ms": 12.035
+  },
+  "gate": "target",
+  "correct": false,
+  "origin": 35956.4971625,
+  "first_change": 35956.5164611,
+  "observer_ms": 19.299,
+  "capture_start": 35956.5170256,
+  "captured": 35956.5219863,
+  "capture_ms": 4.961,
+  "vision_ms": 10.005,
+  "visual_ready": 35956.532504,
+  "rect": [
+   803,
+   489,
+   333,
+   140
+  ],
+  "prediction": {
+   "tag": 6,
+   "point": [
+    70,
+    113
+   ],
+   "partial": false,
+   "decision_ms": 108.944,
+   "sequence": 1,
+   "current_tokens": 40,
+   "joint_tokens": 0,
+   "output": "211,810",
+   "tokens": [
+    17,
+    16,
+    16,
+    11,
+    23,
+    16,
+    15,
+    248046
+   ],
+   "finish": "stop",
+   "ms": 108.184,
+   "first_ms": 88.575,
+   "n": 419,
+   "reused": 351,
+   "read": 68,
+   "pp_ms": 79.4,
+   "decode_ms": 26.0,
+   "audio_tokens": 5,
+   "vision_tokens": 204,
+   "audio_keys": [
+    "9ace2ba358f325",
+    "644fb6df92f508",
+    "81278a837b07db",
+    "1a9dfe6693f9f2",
+    "1a370e6cf31bbb"
+   ],
+   "image_keys": [
+    "92b7e92f48e0bb",
+    "a122b46c4395c5",
+    "f2344cee173b0e",
+    "3f2ffdc4107a59",
+    "95d8606a7eb55c"
+   ],
+   "prior_turns": 4
+  },
+  "proposal_ready": 35956.6414575,
+  "box": [
+   32,
+   100,
+   120,
+   128
+  ],
+  "hit": true,
+  "error": "Screen changed before click",
+  "frame": "trialA_017_onset.png",
+  "screen": "trialA_017.png"
+ },
+ {
+  "i": 18,
+  "set": "editor",
+  "block": 1,
+  "step": 0,
+  "window": "find",
+  "source": {
+   "id": 18091,
+   "voice": "Yaoyao",
+   "text": "计数",
+   "lang": "zh",
+   "mode": "direct",
+   "label": "Count",
+   "group": "basic",
+   "split": "test"
+  },
+  "signal": "Count",
+  "confidence": {
+   "min_cos": 0.9997824430465698,
+   "min_gap": 0.44920098781585693,
+   "length_score": 1.0,
+   "aux_agrees": true,
+   "units": 1,
+   "frames": 11,
+   "encoder_ms": 10.035,
+   "total_ms": 14.295
+  },
+  "gate": "target",
+  "correct": true,
+  "origin": 35956.6949294,
+  "first_change": 35956.6997579,
+  "observer_ms": 4.829,
+  "capture_start": 35956.7019049,
+  "captured": 35956.7119642,
+  "capture_ms": 10.059,
+  "vision_ms": 40.869,
+  "visual_ready": 35956.7549439,
+  "rect": [
+   364,
+   336,
+   707,
+   319
+  ],
+  "prediction": {
+   "tag": 1,
+   "point": [
+    602,
+    72
+   ],
+   "partial": false,
+   "decision_ms": 202.256,
+   "sequence": 1,
+   "current_tokens": 220,
+   "joint_tokens": 0,
+   "output": "851,226",
+   "tokens": [
+    23,
+    20,
+    16,
+    11,
+    17,
+    17,
+    21,
+    248046
+   ],
+   "finish": "stop",
+   "ms": 201.494,
+   "first_ms": 151.46,
+   "n": 295,
+   "reused": 0,
+   "read": 295,
+   "pp_ms": 142.3,
+   "decode_ms": 56.5,
+   "audio_tokens": 1,
+   "vision_tokens": 220,
+   "audio_keys": [
+    "d7d8bf6efd7b15"
+   ],
+   "image_keys": [
+    "d1ad953230148b"
+   ],
+   "prior_turns": 0
+  },
+  "proposal_ready": 35956.9572097,
+  "box": [
+   537,
+   62,
+   674,
+   85
+  ],
+  "hit": true,
+  "event": {
+   "start": 35956.9710927,
+   "press": 35956.9711587,
+   "release": 35956.9717309,
+   "returned": 35956.9731049,
+   "at": [
+    602,
+    72
+   ],
+   "client": [
+    65,
+    10
+   ],
+   "child": 659748,
+   "check_ms": 10.625
+  },
+  "outcome": {
+   "effect": true,
+   "before": {
+    "selection": [
+     28,
+     32
+    ],
+    "length": 121
+   },
+   "after": {
+    "selection": [
+     28,
+     32
+    ],
+    "length": 121,
+    "visible": true,
+    "status": "",
+    "changed_status_pixels": 535
+   },
+   "ack": 35956.9838476
+  },
+  "change_ms": 273.347,
+  "trigger_ms": 278.175,
+  "action_ms": 271.973,
+  "return_ms": 1.374,
+  "confirm_ms": 284.09,
+  "frame": "trialA_018_onset.png",
+  "screen": "trialA_018.png"
+ },
+ {
+  "i": 19,
+  "set": "editor",
+  "block": 1,
+  "step": 1,
+  "window": "replace",
+  "source": {
+   "id": 18039,
+   "voice": "Yaoyao",
+   "text": "替换",
+   "lang": "zh",
+   "mode": "direct",
+   "label": "Replace",
+   "group": "basic",
+   "split": "test"
+  },
+  "signal": "Replace",
+  "confidence": {
+   "min_cos": 0.9999792575836182,
+   "min_gap": 0.5133664011955261,
+   "length_score": 0.9999998807907104,
+   "aux_agrees": true,
+   "units": 1,
+   "frames": 8,
+   "encoder_ms": 13.178,
+   "total_ms": 19.234
+  },
+  "gate": "target",
+  "correct": true,
+  "origin": 35957.0381634,
+  "first_change": 35957.0434892,
+  "observer_ms": 5.326,
+  "capture_start": 35957.0457975,
+  "captured": 35957.0564415,
+  "capture_ms": 10.644,
+  "vision_ms": 40.985,
+  "visual_ready": 35957.0997478,
+  "rect": [
+   364,
+   336,
+   707,
+   319
+  ],
+  "prediction": {
+   "tag": 2,
+   "point": [
+    602,
+    72
+   ],
+   "partial": false,
+   "decision_ms": 155.628,
+   "sequence": 1,
+   "current_tokens": 220,
+   "joint_tokens": 0,
+   "output": "851,226",
+   "tokens": [
+    23,
+    20,
+    16,
+    11,
+    17,
+    17,
+    21,
+    248046
+   ],
+   "finish": "stop",
+   "ms": 154.102,
+   "first_ms": 133.259,
+   "n": 550,
+   "reused": 302,
+   "read": 248,
+   "pp_ms": 122.1,
+   "decode_ms": 27.2,
+   "audio_tokens": 2,
+   "vision_tokens": 440,
+   "audio_keys": [
+    "d7d8bf6efd7b15",
+    "1afdaefc58fbc8"
+   ],
+   "image_keys": [
+    "d1ad953230148b",
+    "6dc06f4229335e"
+   ],
+   "prior_turns": 1
+  },
+  "proposal_ready": 35957.2553857,
+  "box": [
+   537,
+   62,
+   674,
+   85
+  ],
+  "hit": true,
+  "event": {
+   "start": 35957.2683242,
+   "press": 35957.2683742,
+   "release": 35957.2689574,
+   "returned": 35957.2712957,
+   "at": [
+    602,
+    72
+   ],
+   "client": [
+    65,
+    10
+   ],
+   "child": 659766,
+   "check_ms": 10.345
+  },
+  "outcome": {
+   "effect": true,
+   "before": {
+    "selection": [
+     28,
+     32
+    ],
+    "length": 121
+   },
+   "after": {
+    "selection": [
+     42,
+     46
+    ],
+    "length": 123,
+    "visible": true,
+    "status": ""
+   },
+   "ack": 35957.2722765
+  },
+  "change_ms": 227.806,
+  "trigger_ms": 233.132,
+  "action_ms": 225.468,
+  "return_ms": 2.338,
+  "confirm_ms": 228.787,
+  "frame": "trialA_019_onset.png",
+  "screen": "trialA_019.png"
+ },
+ {
+  "i": 20,
+  "set": "editor",
+  "block": 1,
+  "step": 2,
+  "window": "find",
+  "source": {
+   "id": 18186,
+   "voice": "Yaoyao",
+   "text": "你帮我点一下查找下一个",
+   "lang": "zh",
+   "mode": "direct",
+   "label": "Find Next",
+   "group": "basic",
+   "split": "test"
+  },
+  "signal": "Find Next",
+  "confidence": {
+   "min_cos": 0.9998283386230469,
+   "min_gap": 0.3459893465042114,
+   "length_score": 1.0,
+   "aux_agrees": true,
+   "units": 2,
+   "frames": 29,
+   "encoder_ms": 6.968,
+   "total_ms": 9.642
+  },
+  "gate": "target",
+  "correct": true,
+  "origin": 35957.3209734,
+  "first_change": 35957.3263048,
+  "observer_ms": 5.331,
+  "capture_start": 35957.3285651,
+  "captured": 35957.3382962,
+  "capture_ms": 9.731,
+  "vision_ms": 40.838,
+  "visual_ready": 35957.3813558,
+  "rect": [
+   364,
+   336,
+   707,
+   319
+  ],
+  "prediction": {
+   "tag": 3,
+   "point": [
+    602,
+    44
+   ],
+   "partial": false,
+   "decision_ms": 166.476,
+   "sequence": 1,
+   "current_tokens": 220,
+   "joint_tokens": 0,
+   "output": "851,139",
+   "tokens": [
+    23,
+    20,
+    16,
+    11,
+    16,
+    18,
+    24,
+    248046
+   ],
+   "finish": "stop",
+   "ms": 164.289,
+   "first_ms": 132.765,
+   "n": 806,
+   "reused": 557,
+   "read": 249,
+   "pp_ms": 119.3,
+   "decode_ms": 38.1,
+   "audio_tokens": 4,
+   "vision_tokens": 660,
+   "audio_keys": [
+    "d7d8bf6efd7b15",
+    "1afdaefc58fbc8",
+    "9186f056c9d616"
+   ],
+   "image_keys": [
+    "d1ad953230148b",
+    "6dc06f4229335e",
+    "d1ad953230148b"
+   ],
+   "prior_turns": 2
+  },
+  "proposal_ready": 35957.5478425,
+  "box": [
+   537,
+   33,
+   674,
+   56
+  ],
+  "hit": true,
+  "event": {
+   "start": 35957.5620063,
+   "press": 35957.5620589,
+   "release": 35957.5624958,
+   "returned": 35957.5634509,
+   "at": [
+    602,
+    44
+   ],
+   "client": [
+    65,
+    11
+   ],
+   "child": 2429210,
+   "check_ms": 11.582
+  },
+  "outcome": {
+   "effect": true,
+   "before": {
+    "selection": [
+     28,
+     32
+    ],
+    "length": 121
+   },
+   "after": {
+    "selection": [
+     40,
+     44
+    ],
+    "length": 121,
+    "visible": true,
+    "status": ""
+   },
+   "ack": 35957.5646761
+  },
+  "change_ms": 237.146,
+  "trigger_ms": 242.478,
+  "action_ms": 236.191,
+  "return_ms": 0.955,
+  "confirm_ms": 238.371,
+  "frame": "trialA_020_onset.png",
+  "screen": "trialA_020.png"
+ },
+ {
+  "i": 21,
+  "set": "editor",
+  "block": 1,
+  "step": 3,
+  "window": "replace",
+  "source": {
+   "id": 18187,
+   "voice": "Yaoyao",
+   "text": "查找下一个",
+   "lang": "zh",
+   "mode": "direct",
+   "label": "Find Next",
+   "group": "basic",
+   "split": "test"
+  },
+  "signal": "Find Next",
+  "confidence": {
+   "min_cos": 0.9998868703842163,
+   "min_gap": 0.34413743019104004,
+   "length_score": 0.9999998807907104,
+   "aux_agrees": true,
+   "units": 2,
+   "frames": 19,
+   "encoder_ms": 6.888,
+   "total_ms": 9.304
+  },
+  "gate": "target",
+  "correct": true,
+  "origin": 35957.6105601,
+  "first_change": 35957.6153682,
+  "observer_ms": 4.808,
+  "capture_start": 35957.6175637,
+  "captured": 35957.6280626,
+  "capture_ms": 10.499,
+  "vision_ms": 41.057,
+  "visual_ready": 35957.6714107,
+  "rect": [
+   364,
+   336,
+   707,
+   319
+  ],
+  "prediction": {
+   "tag": 4,
+   "point": [
+    602,
+    44
+   ],
+   "partial": false,
+   "decision_ms": 160.34,
+   "sequence": 1,
+   "current_tokens": 220,
+   "joint_tokens": 0,
+   "output": "851,139",
+   "tokens": [
+    23,
+    20,
+    16,
+    11,
+    16,
+    18,
+    24,
+    248046
+   ],
+   "finish": "stop",
+   "ms": 157.506,
+   "first_ms": 136.976,
+   "n": 1062,
+   "reused": 813,
+   "read": 249,
+   "pp_ms": 121.9,
+   "decode_ms": 26.7,
+   "audio_tokens": 6,
+   "vision_tokens": 880,
+   "audio_keys": [
+    "d7d8bf6efd7b15",
+    "1afdaefc58fbc8",
+    "9186f056c9d616",
+    "6ce23ccc20d96b"
+   ],
+   "image_keys": [
+    "d1ad953230148b",
+    "6dc06f4229335e",
+    "d1ad953230148b",
+    "6dc06f4229335e"
+   ],
+   "prior_turns": 3
+  },
+  "proposal_ready": 35957.831761,
+  "box": [
+   537,
+   33,
+   674,
+   56
+  ],
+  "hit": true,
+  "event": {
+   "start": 35957.8458568,
+   "press": 35957.8459132,
+   "release": 35957.8463537,
+   "returned": 35957.8473148,
+   "at": [
+    602,
+    44
+   ],
+   "client": [
+    65,
+    11
+   ],
+   "child": 2429210,
+   "check_ms": 11.532
+  },
+  "outcome": {
+   "effect": true,
+   "before": {
+    "selection": [
+     28,
+     32
+    ],
+    "length": 121
+   },
+   "after": {
+    "selection": [
+     40,
+     44
+    ],
+    "length": 121,
+    "visible": true,
+    "status": ""
+   },
+   "ack": 35957.8484882
+  },
+  "change_ms": 231.947,
+  "trigger_ms": 236.755,
+  "action_ms": 230.985,
+  "return_ms": 0.961,
+  "confirm_ms": 233.12,
+  "frame": "trialA_021_onset.png",
+  "screen": "trialA_021.png"
+ },
+ {
+  "i": 22,
+  "set": "editor",
+  "block": 1,
+  "step": 4,
+  "window": "replace",
+  "source": {
+   "id": 18191,
+   "voice": "Yaoyao",
+   "text": "替换全部",
+   "lang": "zh",
+   "mode": "direct",
+   "label": "Replace All",
+   "group": "basic",
+   "split": "test"
+  },
+  "signal": "Replace All",
+  "confidence": {
+   "min_cos": 0.9999375343322754,
+   "min_gap": 0.3024933338165283,
+   "length_score": 0.9999997615814209,
+   "aux_agrees": true,
+   "units": 2,
+   "frames": 14,
+   "encoder_ms": 8.689,
+   "total_ms": 14.7
+  },
+  "gate": "target",
+  "correct": true,
+  "origin": 35957.9000621,
+  "first_change": 35957.9053763,
+  "observer_ms": 5.314,
+  "capture_start": 35957.9076139,
+  "captured": 35957.9193282,
+  "capture_ms": 11.714,
+  "vision_ms": 40.604,
+  "visual_ready": 35957.9622252,
+  "rect": [
+   364,
+   336,
+   707,
+   319
+  ],
+  "prediction": {
+   "tag": 5,
+   "point": [
+    602,
+    100
+   ],
+   "partial": false,
+   "decision_ms": 173.255,
+   "sequence": 1,
+   "current_tokens": 220,
+   "joint_tokens": 0,
+   "output": "851,315",
+   "tokens": [
+    23,
+    20,
+    16,
+    11,
+    18,
+    16,
+    20,
+    248046
+   ],
+   "finish": "stop",
+   "ms": 169.743,
+   "first_ms": 138.593,
+   "n": 1318,
+   "reused": 1069,
+   "read": 249,
+   "pp_ms": 120.8,
+   "decode_ms": 37.3,
+   "audio_tokens": 8,
+   "vision_tokens": 1100,
+   "audio_keys": [
+    "d7d8bf6efd7b15",
+    "1afdaefc58fbc8",
+    "9186f056c9d616",
+    "6ce23ccc20d96b",
+    "b588b97fec830e"
+   ],
+   "image_keys": [
+    "d1ad953230148b",
+    "6dc06f4229335e",
+    "d1ad953230148b",
+    "6dc06f4229335e",
+    "22c8aac27f99e9"
+   ],
+   "prior_turns": 4
+  },
+  "proposal_ready": 35958.1354911,
+  "box": [
+   537,
+   91,
+   674,
+   114
+  ],
+  "hit": true,
+  "event": {
+   "start": 35958.1488562,
+   "press": 35958.1489044,
+   "release": 35958.1495153,
+   "returned": 35958.1522973,
+   "at": [
+    602,
+    100
+   ],
+   "client": [
+    65,
+    9
+   ],
+   "child": 659782,
+   "check_ms": 10.773
+  },
+  "outcome": {
+   "effect": true,
+   "before": {
+    "selection": [
+     28,
+     32
+    ],
+    "length": 121
+   },
+   "after": {
+    "selection": [
+     28,
+     28
+    ],
+    "length": 129,
+    "visible": true,
+    "status": ""
+   },
+   "ack": 35958.1529963
+  },
+  "change_ms": 246.921,
+  "trigger_ms": 252.235,
+  "action_ms": 244.139,
+  "return_ms": 2.782,
+  "confirm_ms": 247.62,
+  "frame": "trialA_022_onset.png",
+  "screen": "trialA_022.png"
+ },
+ {
+  "i": 23,
+  "set": "editor",
+  "block": 1,
+  "step": 5,
+  "window": "replace",
+  "source": {
+   "id": 18031,
+   "voice": "Yaoyao",
+   "text": "关闭",
+   "lang": "zh",
+   "mode": "direct",
+   "label": "Close",
+   "group": "basic",
+   "split": "test"
+  },
+  "signal": "Close",
+  "confidence": {
+   "min_cos": 0.9999573826789856,
+   "min_gap": 0.44750815629959106,
+   "length_score": 1.0,
+   "aux_agrees": true,
+   "units": 1,
+   "frames": 8,
+   "encoder_ms": 8.766,
+   "total_ms": 11.205
+  },
+  "gate": "target",
+  "correct": true,
+  "origin": 35958.2021992,
+  "first_change": 35958.2070108,
+  "observer_ms": 4.812,
+  "capture_start": 35958.2092138,
+  "captured": 35958.2197619,
+  "capture_ms": 10.548,
+  "vision_ms": 41.099,
+  "visual_ready": 35958.2632797,
+  "rect": [
+   364,
+   336,
+   707,
+   319
+  ],
+  "prediction": {
+   "tag": 6,
+   "point": [
+    602,
+    171
+   ],
+   "partial": false,
+   "decision_ms": 186.514,
+   "sequence": 1,
+   "current_tokens": 220,
+   "joint_tokens": 0,
+   "output": "851,536",
+   "tokens": [
+    23,
+    20,
+    16,
+    11,
+    20,
+    18,
+    21,
+    248046
+   ],
+   "finish": "stop",
+   "ms": 182.321,
+   "first_ms": 149.059,
+   "n": 1573,
+   "reused": 1325,
+   "read": 248,
+   "pp_ms": 129.4,
+   "decode_ms": 39.5,
+   "audio_tokens": 9,
+   "vision_tokens": 1320,
+   "audio_keys": [
+    "d7d8bf6efd7b15",
+    "1afdaefc58fbc8",
+    "9186f056c9d616",
+    "6ce23ccc20d96b",
+    "b588b97fec830e",
+    "50cf67fb463c6b"
+   ],
+   "image_keys": [
+    "d1ad953230148b",
+    "6dc06f4229335e",
+    "d1ad953230148b",
+    "6dc06f4229335e",
+    "22c8aac27f99e9",
+    "6dc06f4229335e"
+   ],
+   "prior_turns": 5
+  },
+  "proposal_ready": 35958.4498034,
+  "box": [
+   537,
+   160,
+   674,
+   183
+  ],
+  "hit": true,
+  "event": {
+   "start": 35958.4635375,
+   "press": 35958.4635921,
+   "release": 35958.4642871,
+   "returned": 35958.4649566,
+   "at": [
+    602,
+    171
+   ],
+   "client": [
+    65,
+    11
+   ],
+   "child": 7213544,
+   "check_ms": 11.129
+  },
+  "outcome": {
+   "effect": true,
+   "before": {
+    "selection": [
+     28,
+     32
+    ],
+    "length": 121
+   },
+   "after": {
+    "selection": [
+     28,
+     32
+    ],
+    "length": 121,
+    "visible": false
+   },
+   "ack": 35958.4650418
+  },
+  "change_ms": 257.946,
+  "trigger_ms": 262.757,
+  "action_ms": 257.276,
+  "return_ms": 0.669,
+  "confirm_ms": 258.031,
+  "frame": "trialA_023_onset.png",
+  "screen": "trialA_023.png"
+ },
+ {
+  "i": 24,
+  "set": "dialog",
+  "block": 1,
+  "step": 0,
+  "window": "question",
+  "source": {
+   "id": 18029,
+   "voice": "Yaoyao",
+   "text": "取消",
+   "lang": "zh",
+   "mode": "direct",
+   "label": "Cancel",
+   "group": "basic",
+   "split": "test"
+  },
+  "signal": "Cancel",
+  "confidence": {
+   "min_cos": 0.9999365210533142,
+   "min_gap": 0.5361219048500061,
+   "length_score": 1.0,
+   "aux_agrees": true,
+   "units": 1,
+   "frames": 10,
+   "encoder_ms": 8.485,
+   "total_ms": 12.947
+  },
+  "gate": "target",
+  "correct": true,
+  "origin": 35958.4849118,
+  "first_change": 35958.4899917,
+  "observer_ms": 5.08,
+  "capture_start": 35958.4905575,
+  "captured": 35958.492229,
+  "capture_ms": 1.672,
+  "vision_ms": 9.468,
+  "visual_ready": 35958.5022529,
+  "rect": [
+   785,
+   489,
+   366,
+   140
+  ],
+  "prediction": {
+   "tag": 1,
+   "point": [
+    320,
+    114
+   ],
+   "partial": false,
+   "decision_ms": 155.534,
+   "sequence": 1,
+   "current_tokens": 44,
+   "joint_tokens": 0,
+   "output": "873,812",
+   "tokens": [
+    23,
+    22,
+    18,
+    11,
+    23,
+    16,
+    17,
+    248046
+   ],
+   "finish": "stop",
+   "ms": 155.304,
+   "first_ms": 106.084,
+   "n": 119,
+   "reused": 0,
+   "read": 119,
+   "pp_ms": 98.3,
+   "decode_ms": 55.9,
+   "audio_tokens": 1,
+   "vision_tokens": 44,
+   "audio_keys": [
+    "7cd72204f771af"
+   ],
+   "image_keys": [
+    "f2344cee173b0e"
+   ],
+   "prior_turns": 0
+  },
+  "proposal_ready": 35958.6577966,
+  "box": [
+   257,
+   100,
+   345,
+   128
+  ],
+  "hit": true,
+  "event": {
+   "start": 35958.660264,
+   "press": 35958.6603296,
+   "release": 35958.6605631,
+   "returned": 35958.6609865,
+   "at": [
+    320,
+    114
+   ],
+   "client": [
+    63,
+    14
+   ],
+   "child": 1577176,
+   "check_ms": 1.675
+  },
+  "outcome": {
+   "effect": true,
+   "result": 2,
+   "expected": 2,
+   "ack": 35958.6618229
+  },
+  "change_ms": 170.995,
+  "trigger_ms": 176.075,
+  "action_ms": 170.571,
+  "return_ms": 0.423,
+  "confirm_ms": 171.831,
+  "frame": "trialA_024_onset.png",
+  "screen": "trialA_024.png"
+ },
+ {
+  "i": 25,
+  "set": "dialog",
+  "block": 1,
+  "step": 1,
+  "window": "notice",
+  "source": {
+   "id": 18125,
+   "voice": "Yaoyao",
+   "text": "忽略",
+   "lang": "zh",
+   "mode": "direct",
+   "label": "Ignore",
+   "group": "basic",
+   "split": "test"
+  },
+  "signal": "Ignore",
+  "confidence": {
+   "min_cos": 0.9996769428253174,
+   "min_gap": 0.4903132915496826,
+   "length_score": 1.0,
+   "aux_agrees": true,
+   "units": 1,
+   "frames": 8,
+   "encoder_ms": 6.936,
+   "total_ms": 9.269
+  },
+  "gate": "target",
+  "correct": true,
+  "origin": 35958.6753506,
+  "first_change": 35958.6799882,
+  "observer_ms": 4.638,
+  "capture_start": 35958.6805948,
+  "captured": 35958.6825358,
+  "capture_ms": 1.941,
+  "vision_ms": 9.968,
+  "visual_ready": 35958.6930533,
+  "rect": [
+   803,
+   489,
+   333,
+   140
+  ],
+  "prediction": {
+   "tag": 2,
+   "point": [
+    291,
+    114
+   ],
+   "partial": false,
+   "decision_ms": 114.985,
+   "sequence": 1,
+   "current_tokens": 40,
+   "joint_tokens": 0,
+   "output": "873,812",
+   "tokens": [
+    23,
+    22,
+    18,
+    11,
+    23,
+    16,
+    17,
+    248046
+   ],
+   "finish": "stop",
+   "ms": 114.627,
+   "first_ms": 94.112,
+   "n": 194,
+   "reused": 126,
+   "read": 68,
+   "pp_ms": 85.9,
+   "decode_ms": 27.3,
+   "audio_tokens": 2,
+   "vision_tokens": 84,
+   "audio_keys": [
+    "7cd72204f771af",
+    "bcf87536c44624"
+   ],
+   "image_keys": [
+    "f2344cee173b0e",
+    "84162546480005"
+   ],
+   "prior_turns": 1
+  },
+  "proposal_ready": 35958.8080479,
+  "box": [
+   226,
+   100,
+   314,
+   128
+  ],
+  "hit": true,
+  "event": {
+   "start": 35958.8104262,
+   "press": 35958.8104814,
+   "release": 35958.8107026,
+   "returned": 35958.8111033,
+   "at": [
+    291,
+    114
+   ],
+   "client": [
+    65,
+    14
+   ],
+   "child": 3411618,
+   "check_ms": 1.697
+  },
+  "outcome": {
+   "effect": true,
+   "result": 5,
+   "expected": 5,
+   "ack": 35958.8120008
+  },
+  "change_ms": 131.115,
+  "trigger_ms": 135.753,
+  "action_ms": 130.714,
+  "return_ms": 0.401,
+  "confirm_ms": 132.013,
+  "frame": "trialA_025_onset.png",
+  "screen": "trialA_025.png"
+ },
+ {
+  "i": 26,
+  "set": "dialog",
+  "block": 1,
+  "step": 2,
+  "window": "error",
+  "source": {
+   "id": 18123,
+   "voice": "Yaoyao",
+   "text": "重试",
+   "lang": "zh",
+   "mode": "direct",
+   "label": "Retry",
+   "group": "basic",
+   "split": "test"
+  },
+  "signal": "Retry",
+  "confidence": {
+   "min_cos": 0.9999008774757385,
+   "min_gap": 0.5362454056739807,
+   "length_score": 1.0,
+   "aux_agrees": true,
+   "units": 1,
+   "frames": 9,
+   "encoder_ms": 6.6,
+   "total_ms": 11.06
+  },
+  "gate": "target",
+  "correct": true,
+  "origin": 35958.8272646,
+  "first_change": 35958.831833,
+  "observer_ms": 4.568,
+  "capture_start": 35958.8320769,
+  "captured": 35958.8335301,
+  "capture_ms": 1.453,
+  "vision_ms": 7.164,
+  "visual_ready": 35958.8409173,
+  "rect": [
+   850,
+   489,
+   235,
+   140
+  ],
+  "prediction": {
+   "tag": 3,
+   "point": [
+    63,
+    114
+   ],
+   "partial": false,
+   "decision_ms": 132.882,
+   "sequence": 1,
+   "current_tokens": 28,
+   "joint_tokens": 0,
+   "output": "270,812",
+   "tokens": [
+    17,
+    22,
+    15,
+    11,
+    23,
+    16,
+    17,
+    248046
+   ],
+   "finish": "stop",
+   "ms": 132.431,
+   "first_ms": 85.563,
+   "n": 257,
+   "reused": 201,
+   "read": 56,
+   "pp_ms": 77.0,
+   "decode_ms": 53.5,
+   "audio_tokens": 3,
+   "vision_tokens": 112,
+   "audio_keys": [
+    "7cd72204f771af",
+    "bcf87536c44624",
+    "0b502323239ad9"
+   ],
+   "image_keys": [
+    "f2344cee173b0e",
+    "84162546480005",
+    "e333f786ade80a"
+   ],
+   "prior_turns": 2
+  },
+  "proposal_ready": 35958.973809,
+  "box": [
+   32,
+   100,
+   120,
+   128
+  ],
+  "hit": true,
+  "event": {
+   "start": 35958.975488,
+   "press": 35958.9755322,
+   "release": 35958.9756904,
+   "returned": 35958.9762149,
+   "at": [
+    63,
+    114
+   ],
+   "client": [
+    31,
+    14
+   ],
+   "child": 6228970,
+   "check_ms": 1.319
+  },
+  "outcome": {
+   "effect": true,
+   "result": 4,
+   "expected": 4,
+   "ack": 35958.9770664
+  },
+  "change_ms": 144.382,
+  "trigger_ms": 148.95,
+  "action_ms": 143.857,
+  "return_ms": 0.524,
+  "confirm_ms": 145.233,
+  "frame": "trialA_026_onset.png",
+  "screen": "trialA_026.png"
+ },
+ {
+  "i": 27,
+  "set": "dialog",
+  "block": 1,
+  "step": 3,
+  "window": "confirm",
+  "source": {
+   "id": 18047,
+   "voice": "Yaoyao",
+   "text": "确定",
+   "lang": "zh",
+   "mode": "direct",
+   "label": "OK",
+   "group": "basic",
+   "split": "test"
+  },
+  "signal": "OK",
+  "confidence": {
+   "min_cos": 0.9999932646751404,
+   "min_gap": 0.5189695358276367,
+   "length_score": 1.0,
+   "aux_agrees": true,
+   "units": 1,
+   "frames": 9,
+   "encoder_ms": 10.622,
+   "total_ms": 13.181
+  },
+  "gate": "target",
+  "correct": true,
+  "origin": 35958.9944668,
+  "first_change": 35959.000398,
+  "observer_ms": 5.931,
+  "capture_start": 35959.0009134,
+  "captured": 35959.0023136,
+  "capture_ms": 1.4,
+  "vision_ms": 9.797,
+  "visual_ready": 35959.012573,
+  "rect": [
+   811,
+   489,
+   313,
+   140
+  ],
+  "prediction": {
+   "tag": 4,
+   "point": [
+    176,
+    114
+   ],
+   "partial": false,
+   "decision_ms": 137.614,
+   "sequence": 1,
+   "current_tokens": 40,
+   "joint_tokens": 0,
+   "output": "562,812",
+   "tokens": [
+    20,
+    21,
+    17,
+    11,
+    23,
+    16,
+    17,
+    248046
+   ],
+   "finish": "stop",
+   "ms": 137.016,
+   "first_ms": 91.073,
+   "n": 332,
+   "reused": 264,
+   "read": 68,
+   "pp_ms": 82.2,
+   "decode_ms": 52.5,
+   "audio_tokens": 4,
+   "vision_tokens": 152,
+   "audio_keys": [
+    "7cd72204f771af",
+    "bcf87536c44624",
+    "0b502323239ad9",
+    "0804c4dd43d80a"
+   ],
+   "image_keys": [
+    "f2344cee173b0e",
+    "84162546480005",
+    "e333f786ade80a",
+    "68f4cb2d0cb61f"
+   ],
+   "prior_turns": 3
+  },
+  "proposal_ready": 35959.1501971,
+  "box": [
+   110,
+   100,
+   198,
+   128
+  ],
+  "hit": true,
+  "event": {
+   "start": 35959.1525372,
+   "press": 35959.1526113,
+   "release": 35959.1527888,
+   "returned": 35959.1534565,
+   "at": [
+    176,
+    114
+   ],
+   "client": [
+    66,
+    14
+   ],
+   "child": 1773784,
+   "check_ms": 1.679
+  },
+  "outcome": {
+   "effect": true,
+   "result": 1,
+   "expected": 1,
+   "ack": 35959.1543963
+  },
+  "change_ms": 153.059,
+  "trigger_ms": 158.99,
+  "action_ms": 152.391,
+  "return_ms": 0.668,
+  "confirm_ms": 153.998,
+  "frame": "trialA_027_onset.png",
+  "screen": "trialA_027.png"
+ },
+ {
+  "i": 28,
+  "set": "dialog",
+  "block": 1,
+  "step": 4,
+  "window": "question",
+  "source": {
+   "id": 18049,
+   "voice": "Yaoyao",
+   "text": "是",
+   "lang": "zh",
+   "mode": "direct",
+   "label": "Yes",
+   "group": "basic",
+   "split": "test"
+  },
+  "signal": "Yes",
+  "confidence": {
+   "min_cos": 0.9998036026954651,
+   "min_gap": 0.7436349391937256,
+   "length_score": 1.0,
+   "aux_agrees": true,
+   "units": 1,
+   "frames": 7,
+   "encoder_ms": 10.242,
+   "total_ms": 14.506
+  },
+  "gate": "target",
+  "correct": true,
+  "origin": 35959.1735639,
+  "first_change": 35959.1785747,
+  "observer_ms": 5.011,
+  "capture_start": 35959.1791207,
+  "captured": 35959.1806474,
+  "capture_ms": 1.527,
+  "vision_ms": 9.614,
+  "visual_ready": 35959.190749,
+  "rect": [
+   803,
+   489,
+   333,
+   140
+  ],
+  "prediction": {
+   "tag": 5,
+   "point": [
+    83,
+    114
+   ],
+   "partial": false,
+   "decision_ms": 133.295,
+   "sequence": 1,
+   "current_tokens": 40,
+   "joint_tokens": 0,
+   "output": "250,812",
+   "tokens": [
+    17,
+    20,
+    15,
+    11,
+    23,
+    16,
+    17,
+    248046
+   ],
+   "finish": "stop",
+   "ms": 132.586,
+   "first_ms": 90.114,
+   "n": 407,
+   "reused": 339,
+   "read": 68,
+   "pp_ms": 81.0,
+   "decode_ms": 49.0,
+   "audio_tokens": 5,
+   "vision_tokens": 192,
+   "audio_keys": [
+    "7cd72204f771af",
+    "bcf87536c44624",
+    "0b502323239ad9",
+    "0804c4dd43d80a",
+    "0ac7f2b36e51a2"
+   ],
+   "image_keys": [
+    "f2344cee173b0e",
+    "84162546480005",
+    "e333f786ade80a",
+    "68f4cb2d0cb61f",
+    "ae10d752e8ef67"
+   ],
+   "prior_turns": 4
+  },
+  "proposal_ready": 35959.3240549,
+  "box": [
+   32,
+   100,
+   120,
+   128
+  ],
+  "hit": true,
+  "event": {
+   "start": 35959.3263242,
+   "press": 35959.3263979,
+   "release": 35959.326576,
+   "returned": 35959.3270968,
+   "at": [
+    83,
+    114
+   ],
+   "client": [
+    51,
+    14
+   ],
+   "child": 6360042,
+   "check_ms": 1.612
+  },
+  "outcome": {
+   "effect": true,
+   "result": 6,
+   "expected": 6,
+   "ack": 35959.3280509
+  },
+  "change_ms": 148.522,
+  "trigger_ms": 153.533,
+  "action_ms": 148.001,
+  "return_ms": 0.521,
+  "confirm_ms": 149.476,
+  "frame": "trialA_028_onset.png",
+  "screen": "trialA_028.png"
+ },
+ {
+  "i": 29,
+  "set": "dialog",
+  "block": 1,
+  "step": 5,
+  "window": "question",
+  "source": {
+   "id": 18051,
+   "voice": "Yaoyao",
+   "text": "否",
+   "lang": "zh",
+   "mode": "direct",
+   "label": "No",
+   "group": "basic",
+   "split": "test"
+  },
+  "signal": "No",
+  "confidence": {
+   "min_cos": 0.9993909001350403,
+   "min_gap": 0.7440358400344849,
+   "length_score": 1.0,
+   "aux_agrees": true,
+   "units": 1,
+   "frames": 5,
+   "encoder_ms": 10.248,
+   "total_ms": 14.578
+  },
+  "gate": "target",
+  "correct": true,
+  "origin": 35959.3470214,
+  "first_change": 35959.3518299,
+  "observer_ms": 4.809,
+  "capture_start": 35959.3524106,
+  "captured": 35959.3538927,
+  "capture_ms": 1.482,
+  "vision_ms": 10.025,
+  "visual_ready": 35959.3644575,
+  "rect": [
+   803,
+   489,
+   333,
+   140
+  ],
+  "prediction": {
+   "tag": 6,
+   "point": [
+    187,
+    114
+   ],
+   "partial": false,
+   "decision_ms": 111.66,
+   "sequence": 1,
+   "current_tokens": 40,
+   "joint_tokens": 0,
+   "output": "562,812",
+   "tokens": [
+    20,
+    21,
+    17,
+    11,
+    23,
+    16,
+    17,
+    248046
+   ],
+   "finish": "stop",
+   "ms": 110.819,
+   "first_ms": 90.6,
+   "n": 482,
+   "reused": 414,
+   "read": 68,
+   "pp_ms": 81.1,
+   "decode_ms": 26.6,
+   "audio_tokens": 6,
+   "vision_tokens": 232,
+   "audio_keys": [
+    "7cd72204f771af",
+    "bcf87536c44624",
+    "0b502323239ad9",
+    "0804c4dd43d80a",
+    "0ac7f2b36e51a2",
+    "606be5e07eb88e"
+   ],
+   "image_keys": [
+    "f2344cee173b0e",
+    "84162546480005",
+    "e333f786ade80a",
+    "68f4cb2d0cb61f",
+    "ae10d752e8ef67",
+    "92b7e92f48e0bb"
+   ],
+   "prior_turns": 5
+  },
+  "proposal_ready": 35959.4761279,
+  "box": [
+   128,
+   100,
+   216,
+   128
+  ],
+  "hit": true,
+  "event": {
+   "start": 35959.4783648,
+   "press": 35959.478426,
+   "release": 35959.4787211,
+   "returned": 35959.4793818,
+   "at": [
+    187,
+    114
+   ],
+   "client": [
+    59,
+    14
+   ],
+   "child": 1904856,
+   "check_ms": 1.56
+  },
+  "outcome": {
+   "effect": true,
+   "result": 7,
+   "expected": 7,
+   "ack": 35959.4802718
+  },
+  "change_ms": 127.552,
+  "trigger_ms": 132.36,
+  "action_ms": 126.891,
+  "return_ms": 0.661,
+  "confirm_ms": 128.442,
+  "frame": "trialA_029_onset.png",
+  "screen": "trialA_029.png"
+ },
+ {
+  "i": 30,
+  "set": "human",
+  "block": 1,
+  "step": 0,
+  "window": "question",
+  "source": {
+   "id": 7846,
+   "voice": "e0344f60",
+   "text": "yes",
+   "lang": "en",
+   "mode": "word",
+   "label": "Yes",
+   "group": "basic",
+   "split": "english"
+  },
+  "signal": "Yes",
+  "confidence": {
+   "units": 1,
+   "min_cos": 0.9999259114265442,
+   "min_gap": 0.7439296245574951,
+   "frames": 6,
+   "encoder_ms": 9.674,
+   "total_ms": 10.778
+  },
+  "gate": "target",
+  "correct": true,
+  "origin": 35959.4956046,
+  "first_change": 35959.5004201,
+  "observer_ms": 4.815,
+  "capture_start": 35959.5010696,
+  "captured": 35959.5025039,
+  "capture_ms": 1.434,
+  "vision_ms": 9.502,
+  "visual_ready": 35959.5124941,
+  "rect": [
+   785,
+   489,
+   366,
+   140
+  ],
+  "prediction": {
+   "tag": 1,
+   "point": [
+    91,
+    114
+   ],
+   "partial": false,
+   "decision_ms": 149.02,
+   "sequence": 1,
+   "current_tokens": 44,
+   "joint_tokens": 0,
+   "output": "248,813",
+   "tokens": [
+    17,
+    19,
+    23,
+    11,
+    23,
+    16,
+    18,
+    248046
+   ],
+   "finish": "stop",
+   "ms": 148.788,
+   "first_ms": 100.623,
+   "n": 119,
+   "reused": 0,
+   "read": 119,
+   "pp_ms": 92.5,
+   "decode_ms": 55.2,
+   "audio_tokens": 1,
+   "vision_tokens": 44,
+   "audio_keys": [
+    "3e32432685806d"
+   ],
+   "image_keys": [
+    "f2344cee173b0e"
+   ],
+   "prior_turns": 0
+  },
+  "proposal_ready": 35959.6615235,
+  "box": [
+   65,
+   100,
+   153,
+   128
+  ],
+  "hit": true,
+  "event": {
+   "start": 35959.6638797,
+   "press": 35959.663941,
+   "release": 35959.6641171,
+   "returned": 35959.6647357,
+   "at": [
+    91,
+    114
+   ],
+   "client": [
+    26,
+    14
+   ],
+   "child": 6491114,
+   "check_ms": 1.64
+  },
+  "outcome": {
+   "effect": true,
+   "result": 6,
+   "expected": 6,
+   "ack": 35959.6657227
+  },
+  "change_ms": 164.316,
+  "trigger_ms": 169.131,
+  "action_ms": 163.697,
+  "return_ms": 0.619,
+  "confirm_ms": 165.303,
+  "frame": "trialA_030_onset.png",
+  "screen": "trialA_030.png"
+ },
+ {
+  "i": 31,
+  "set": "human",
+  "block": 1,
+  "step": 1,
+  "window": "question",
+  "source": {
+   "id": 3523,
+   "voice": "8830e17f",
+   "text": "no",
+   "lang": "en",
+   "mode": "word",
+   "label": "No",
+   "group": "basic",
+   "split": "english"
+  },
+  "signal": "No",
+  "confidence": {
+   "units": 1,
+   "min_cos": 0.9999575614929199,
+   "min_gap": 0.7426179647445679,
+   "frames": 8,
+   "encoder_ms": 6.66,
+   "total_ms": 7.759
+  },
+  "gate": "target",
+  "correct": true,
+  "origin": 35959.6777509,
+  "first_change": 35959.6826321,
+  "observer_ms": 4.881,
+  "capture_start": 35959.6832227,
+  "captured": 35959.6847232,
+  "capture_ms": 1.501,
+  "vision_ms": 9.826,
+  "visual_ready": 35959.6951049,
+  "rect": [
+   803,
+   489,
+   333,
+   140
+  ],
+  "prediction": {
+   "tag": 2,
+   "point": [
+    166,
+    114
+   ],
+   "partial": false,
+   "decision_ms": 134.135,
+   "sequence": 1,
+   "current_tokens": 40,
+   "joint_tokens": 0,
+   "output": "500,813",
+   "tokens": [
+    20,
+    15,
+    15,
+    11,
+    23,
+    16,
+    18,
+    248046
+   ],
+   "finish": "stop",
+   "ms": 133.775,
+   "first_ms": 87.841,
+   "n": 194,
+   "reused": 126,
+   "read": 68,
+   "pp_ms": 79.6,
+   "decode_ms": 52.7,
+   "audio_tokens": 2,
+   "vision_tokens": 84,
+   "audio_keys": [
+    "3e32432685806d",
+    "bacfc166d3e710"
+   ],
+   "image_keys": [
+    "f2344cee173b0e",
+    "3f2ffdc4107a59"
+   ],
+   "prior_turns": 1
+  },
+  "proposal_ready": 35959.8292494,
+  "box": [
+   128,
+   100,
+   216,
+   128
+  ],
+  "hit": true,
+  "event": {
+   "start": 35959.8323533,
+   "press": 35959.8324184,
+   "release": 35959.8326841,
+   "returned": 35959.8331601,
+   "at": [
+    166,
+    114
+   ],
+   "client": [
+    38,
+    14
+   ],
+   "child": 2035928,
+   "check_ms": 2.409
+  },
+  "outcome": {
+   "effect": true,
+   "result": 7,
+   "expected": 7,
+   "ack": 35959.8340749
+  },
+  "change_ms": 150.528,
+  "trigger_ms": 155.409,
+  "action_ms": 150.052,
+  "return_ms": 0.476,
+  "confirm_ms": 151.443,
+  "frame": "trialA_031_onset.png",
+  "screen": "trialA_031.png"
+ },
+ {
+  "i": 32,
+  "set": "human",
+  "block": 1,
+  "step": 2,
+  "window": "question",
+  "source": {
+   "id": 3622,
+   "voice": "a1a59b72",
+   "text": "no",
+   "lang": "en",
+   "mode": "word",
+   "label": "No",
+   "group": "basic",
+   "split": "english"
+  },
+  "signal": "No",
+  "confidence": {
+   "units": 1,
+   "min_cos": 0.9999494552612305,
+   "min_gap": 0.7488784790039062,
+   "frames": 11,
+   "encoder_ms": 9.919,
+   "total_ms": 12.181
+  },
+  "gate": "target",
+  "correct": true,
+  "origin": 35959.8513243,
+  "first_change": 35959.8583429,
+  "observer_ms": 7.019,
+  "capture_start": 35959.8588708,
+  "captured": 35959.8602776,
+  "capture_ms": 1.407,
+  "vision_ms": 9.686,
+  "visual_ready": 35959.8704453,
+  "rect": [
+   803,
+   489,
+   333,
+   140
+  ],
+  "prediction": {
+   "tag": 3,
+   "point": [
+    166,
+    114
+   ],
+   "partial": false,
+   "decision_ms": 108.677,
+   "sequence": 1,
+   "current_tokens": 40,
+   "joint_tokens": 0,
+   "output": "500,813",
+   "tokens": [
+    20,
+    15,
+    15,
+    11,
+    23,
+    16,
+    18,
+    248046
+   ],
+   "finish": "stop",
+   "ms": 108.174,
+   "first_ms": 88.172,
+   "n": 269,
+   "reused": 201,
+   "read": 68,
+   "pp_ms": 79.4,
+   "decode_ms": 26.9,
+   "audio_tokens": 3,
+   "vision_tokens": 124,
+   "audio_keys": [
+    "3e32432685806d",
+    "bacfc166d3e710",
+    "6873a4910328eb"
+   ],
+   "image_keys": [
+    "f2344cee173b0e",
+    "3f2ffdc4107a59",
+    "1a814f8f8b3a89"
+   ],
+   "prior_turns": 2
+  },
+  "proposal_ready": 35959.9791329,
+  "box": [
+   128,
+   100,
+   216,
+   128
+  ],
+  "hit": true,
+  "event": {
+   "start": 35959.9812978,
+   "press": 35959.9813468,
+   "release": 35959.9815794,
+   "returned": 35959.9820722,
+   "at": [
+    166,
+    114
+   ],
+   "client": [
+    38,
+    14
+   ],
+   "child": 3870370,
+   "check_ms": 1.511
+  },
+  "outcome": {
+   "effect": true,
+   "result": 7,
+   "expected": 7,
+   "ack": 35959.9829278
+  },
+  "change_ms": 123.729,
+  "trigger_ms": 130.748,
+  "action_ms": 123.237,
+  "return_ms": 0.493,
+  "confirm_ms": 124.585,
+  "frame": "trialA_032_onset.png",
+  "screen": "trialA_032.png"
+ },
+ {
+  "i": 33,
+  "set": "human",
+  "block": 1,
+  "step": 3,
+  "window": "question",
+  "source": {
+   "id": 7147,
+   "voice": "311fde72",
+   "text": "yes",
+   "lang": "en",
+   "mode": "word",
+   "label": "Yes",
+   "group": "basic",
+   "split": "english"
+  },
+  "signal": "Yes",
+  "confidence": {
+   "units": 1,
+   "min_cos": 0.9998756647109985,
+   "min_gap": 0.7424485683441162,
+   "frames": 12,
+   "encoder_ms": 9.768,
+   "total_ms": 12.023
+  },
+  "gate": "target",
+  "correct": true,
+  "origin": 35959.9992706,
+  "first_change": 35960.0040014,
+  "observer_ms": 4.731,
+  "capture_start": 35960.0045388,
+  "captured": 35960.006156,
+  "capture_ms": 1.617,
+  "vision_ms": 9.837,
+  "visual_ready": 35960.0165196,
+  "rect": [
+   803,
+   489,
+   333,
+   140
+  ],
+  "prediction": {
+   "tag": 4,
+   "point": [
+    83,
+    114
+   ],
+   "partial": false,
+   "decision_ms": 108.662,
+   "sequence": 1,
+   "current_tokens": 40,
+   "joint_tokens": 0,
+   "output": "248,813",
+   "tokens": [
+    17,
+    19,
+    23,
+    11,
+    23,
+    16,
+    18,
+    248046
+   ],
+   "finish": "stop",
+   "ms": 107.978,
+   "first_ms": 87.974,
+   "n": 344,
+   "reused": 276,
+   "read": 68,
+   "pp_ms": 78.7,
+   "decode_ms": 26.9,
+   "audio_tokens": 4,
+   "vision_tokens": 164,
+   "audio_keys": [
+    "3e32432685806d",
+    "bacfc166d3e710",
+    "6873a4910328eb",
+    "d38735992c26b2"
+   ],
+   "image_keys": [
+    "f2344cee173b0e",
+    "3f2ffdc4107a59",
+    "1a814f8f8b3a89",
+    "ab198497320f95"
+   ],
+   "prior_turns": 3
+  },
+  "proposal_ready": 35960.1251918,
+  "box": [
+   32,
+   100,
+   120,
+   128
+  ],
+  "hit": true,
+  "event": {
+   "start": 35960.1274994,
+   "press": 35960.1275701,
+   "release": 35960.1277573,
+   "returned": 35960.1283508,
+   "at": [
+    83,
+    114
+   ],
+   "client": [
+    51,
+    14
+   ],
+   "child": 3541676,
+   "check_ms": 1.669
+  },
+  "outcome": {
+   "effect": true,
+   "result": 6,
+   "expected": 6,
+   "ack": 35960.1292388
+  },
+  "change_ms": 124.349,
+  "trigger_ms": 129.08,
+  "action_ms": 123.756,
+  "return_ms": 0.594,
+  "confirm_ms": 125.237,
+  "frame": "trialA_033_onset.png",
+  "screen": "trialA_033.png"
+ },
+ {
+  "i": 34,
+  "set": "human",
+  "block": 1,
+  "step": 4,
+  "window": "question",
+  "source": {
+   "id": 7920,
+   "voice": "f34e6f44",
+   "text": "yes",
+   "lang": "en",
+   "mode": "word",
+   "label": "Yes",
+   "group": "basic",
+   "split": "english"
+  },
+  "signal": "Yes",
+  "confidence": {
+   "units": 1,
+   "min_cos": 0.9998964071273804,
+   "min_gap": 0.7470201849937439,
+   "frames": 10,
+   "encoder_ms": 7.385,
+   "total_ms": 8.512
+  },
+  "gate": "target",
+  "correct": true,
+  "origin": 35960.1423653,
+  "first_change": 35960.1473122,
+  "observer_ms": 4.947,
+  "capture_start": 35960.1478907,
+  "captured": 35960.1493908,
+  "capture_ms": 1.5,
+  "vision_ms": 9.551,
+  "visual_ready": 35960.1594522,
+  "rect": [
+   803,
+   489,
+   333,
+   140
+  ],
+  "prediction": {
+   "tag": 5,
+   "point": [
+    83,
+    114
+   ],
+   "partial": false,
+   "decision_ms": 110.391,
+   "sequence": 1,
+   "current_tokens": 40,
+   "joint_tokens": 0,
+   "output": "248,813",
+   "tokens": [
+    17,
+    19,
+    23,
+    11,
+    23,
+    16,
+    18,
+    248046
+   ],
+   "finish": "stop",
+   "ms": 109.619,
+   "first_ms": 89.598,
+   "n": 419,
+   "reused": 351,
+   "read": 68,
+   "pp_ms": 80.1,
+   "decode_ms": 26.9,
+   "audio_tokens": 5,
+   "vision_tokens": 204,
+   "audio_keys": [
+    "3e32432685806d",
+    "bacfc166d3e710",
+    "6873a4910328eb",
+    "d38735992c26b2",
+    "1516684ee604b3"
+   ],
+   "image_keys": [
+    "f2344cee173b0e",
+    "3f2ffdc4107a59",
+    "1a814f8f8b3a89",
+    "ab198497320f95",
+    "ae10d752e8ef67"
+   ],
+   "prior_turns": 4
+  },
+  "proposal_ready": 35960.2698525,
+  "box": [
+   32,
+   100,
+   120,
+   128
+  ],
+  "hit": true,
+  "event": {
+   "start": 35960.2720604,
+   "press": 35960.272133,
+   "release": 35960.2723149,
+   "returned": 35960.2729221,
+   "at": [
+    83,
+    114
+   ],
+   "client": [
+    51,
+    14
+   ],
+   "child": 6753258,
+   "check_ms": 1.573
+  },
+  "outcome": {
+   "effect": true,
+   "result": 6,
+   "expected": 6,
+   "ack": 35960.2737522
+  },
+  "change_ms": 125.61,
+  "trigger_ms": 130.557,
+  "action_ms": 125.003,
+  "return_ms": 0.607,
+  "confirm_ms": 126.44,
+  "frame": "trialA_034_onset.png",
+  "screen": "trialA_034.png"
+ },
+ {
+  "i": 35,
+  "set": "human",
+  "block": 1,
+  "step": 5,
+  "window": "question",
+  "source": {
+   "id": 3610,
+   "voice": "9d8ac38b",
+   "text": "no",
+   "lang": "en",
+   "mode": "word",
+   "label": "No",
+   "group": "basic",
+   "split": "english"
+  },
+  "signal": "No",
+  "confidence": {
+   "units": 1,
+   "min_cos": 0.9999411106109619,
+   "min_gap": 0.749394953250885,
+   "frames": 7,
+   "encoder_ms": 8.666,
+   "total_ms": 9.793
+  },
+  "gate": "target",
+  "correct": true,
+  "origin": 35960.2881107,
+  "first_change": 35960.2926768,
+  "observer_ms": 4.566,
+  "capture_start": 35960.2932016,
+  "captured": 35960.2948478,
+  "capture_ms": 1.646,
+  "vision_ms": 9.833,
+  "visual_ready": 35960.3051845,
+  "rect": [
+   803,
+   489,
+   333,
+   140
+  ],
+  "prediction": {
+   "tag": 6,
+   "point": [
+    166,
+    114
+   ],
+   "partial": false,
+   "decision_ms": 109.781,
+   "sequence": 1,
+   "current_tokens": 40,
+   "joint_tokens": 0,
+   "output": "500,813",
+   "tokens": [
+    20,
+    15,
+    15,
+    11,
+    23,
+    16,
+    18,
+    248046
+   ],
+   "finish": "stop",
+   "ms": 108.878,
+   "first_ms": 87.903,
+   "n": 494,
+   "reused": 426,
+   "read": 68,
+   "pp_ms": 78.4,
+   "decode_ms": 27.4,
+   "audio_tokens": 6,
+   "vision_tokens": 244,
+   "audio_keys": [
+    "3e32432685806d",
+    "bacfc166d3e710",
+    "6873a4910328eb",
+    "d38735992c26b2",
+    "1516684ee604b3",
+    "857db5d3a71d40"
+   ],
+   "image_keys": [
+    "f2344cee173b0e",
+    "3f2ffdc4107a59",
+    "1a814f8f8b3a89",
+    "ab198497320f95",
+    "ae10d752e8ef67",
+    "92b7e92f48e0bb"
+   ],
+   "prior_turns": 5
+  },
+  "proposal_ready": 35960.4149761,
+  "box": [
+   128,
+   100,
+   216,
+   128
+  ],
+  "hit": true,
+  "event": {
+   "start": 35960.417444,
+   "press": 35960.4175051,
+   "release": 35960.4177844,
+   "returned": 35960.4182974,
+   "at": [
+    166,
+    114
+   ],
+   "client": [
+    38,
+    14
+   ],
+   "child": 2298072,
+   "check_ms": 1.782
+  },
+  "outcome": {
+   "effect": true,
+   "result": 7,
+   "expected": 7,
+   "ack": 35960.4191502
+  },
+  "change_ms": 125.621,
+  "trigger_ms": 130.187,
+  "action_ms": 125.108,
+  "return_ms": 0.513,
+  "confirm_ms": 126.473,
+  "frame": "trialA_035_onset.png",
+  "screen": "trialA_035.png"
+ }
+]

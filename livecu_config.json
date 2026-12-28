@@ -1,0 +1,107 @@
+{
+  "format": "livecu",
+  "format_version": 1,
+  "version": "1.0.0",
+  "repository": "dy12021/Qwen4-LiveCU",
+  "default": "direct",
+  "base": {
+    "id": "Qwen/Qwen4-35B-A3B",
+    "installed_profile": "strata-qwen4-35b-a3b-ud-q4_k_m.json",
+    "quantization": "UD-Q4_K_M",
+    "hidden": 2048,
+    "audio_pad": 248076,
+    "image_pad": 248056,
+    "video_pad": 248057,
+    "gpu_split": [
+      20,
+      20
+    ],
+    "context": 8192,
+    "history_budget": 5800,
+    "strata_revision": "464a7bde8c67caf98a65a971fa8bc9856720941c",
+    "base_weights_included": false
+  },
+  "audio_tower": {
+    "model": "Qwen/Qwen3-Omni-30B-A3B-Instruct",
+    "revision": "26291f793822fb6be9555850f06dfe95f2d7e695",
+    "tensor_count": 525,
+    "bytes": 1295854336,
+    "source_size": 4997899632,
+    "expected_sha256": "f95d142b727fbd0698f0ed9478e222d4f29467df855e21862e46bd1401049065",
+    "payload_sha256": "a7a81b2bb0079a0b91e9a0f9a2febee1c671ecf22031aa81767bbf0b94d25df5",
+    "source_sha256": "f95d142b727fbd0698f0ed9478e222d4f29467df855e21862e46bd1401049065",
+    "file_sha256": "f1ffe6c494095d2c1d5dc4777c6546b9c2accfa6d459717056909a889ae1e4ff"
+  },
+  "sampling": {
+    "pcm_hz": 16000,
+    "frames_per_second": 15,
+    "pcm_chunk_ms": 20,
+    "prefix_ms": 240,
+    "tentative_pause_ms": 140,
+    "end_silence_ms": 660
+  },
+  "modes": {
+    "direct": {
+      "projector": "bridge-dialog.safetensors",
+      "gate": "domain-balanced.safetensors",
+      "targets": "sequence-targets.npz",
+      "training": "sequence-dialog.json",
+      "permission": "review unless practicing",
+      "seed": 9837,
+      "selected_epoch": 8,
+      "trainable": 8565458,
+      "gate_trainable": 1269293
+    },
+    "varied": {
+      "projector": "bridge-varied.safetensors",
+      "gate": "domain-varied.safetensors",
+      "targets": "sequence-targets.npz",
+      "training": "sequence-varied.json",
+      "permission": "review",
+      "seed": 9837,
+      "selected_epoch": 8,
+      "trainable": 8565458,
+      "gate_trainable": 1269293
+    },
+    "word": {
+      "projector": "bridge-local.safetensors",
+      "gate": null,
+      "targets": "targets.npz",
+      "training": "training-local.json",
+      "permission": "review unless practicing",
+      "seed": 4921,
+      "selected_epoch": 32,
+      "trainable": 2873060
+    }
+  },
+  "files": {
+    "bridge-dialog.safetensors": {
+      "bytes": 36946136,
+      "sha256": "1d89a51523e8393c156980af312d7633bf8532c80381bbf676c0cae65407c4dc"
+    },
+    "sequence-targets.npz": {
+      "bytes": 2699148,
+      "sha256": "cdcfac875102df64226e45ccc391d64ea09804ce00cea90e03e1f497299596eb"
+    },
+    "domain-balanced.safetensors": {
+      "bytes": 5078780,
+      "sha256": "dea0817e95c62b3e10b08b2d0118efe21fbdfcfd9010f2c3b32ba8f38eebc9fd"
+    },
+    "bridge-varied.safetensors": {
+      "bytes": 36946136,
+      "sha256": "af014bb48cebfaa542f301f777a429e6cd2148d5692ae8ba8e564bbef3c26abb"
+    },
+    "domain-varied.safetensors": {
+      "bytes": 5078780,
+      "sha256": "c142ef1ac20ecc8f576fc21ec1652f4d8e9b3f937afa82aa548c81a4e3ab60f0"
+    },
+    "bridge-local.safetensors": {
+      "bytes": 12165528,
+      "sha256": "f9a175a5fdc148cf038a0112dc6cc023e35773c831a0433f99ea54bd4cdab10c"
+    },
+    "targets.npz": {
+      "bytes": 676424,
+      "sha256": "b6816090f619183b73f90b1942344da586b2e2da10197feb7574cfc088a0452c"
+    }
+  }
+}
