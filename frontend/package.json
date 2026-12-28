@@ -1,0 +1,8 @@
+{
+  "name": "livecu-capsule",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Open Skydive capsule for Qwen4 LiveCU",
+  "main": "entry.cjs",
+  "license": "Apache-2.0"
+}

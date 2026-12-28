@@ -1,12 +1,20 @@
 # Qwen4 LiveCU
 
-**说“查找下一个”，再说“再点一次”。如果还没点下去，补一句“停一下”就能取消待执行动作。**
+**说“查找下一个”，再说“再点一次”。试试在操作发出前补一句“停一下”，看提议能否被及时撤销。**
 
 LiveCU 是一个本地运行的桌面语音控制实验。它持续读取一个选定窗口，把声音直接投影成向量，让 Qwen4 结合当前画面和已完成的操作提出单次左键点击。默认不录音，外部窗口每次都要确认。当前只覆盖受限的操作词和短句。
 
 [Hugging Face 权重](https://huggingface.co/dy12021/Qwen4-LiveCU)　·　[魔搭权重](https://modelscope.cn/models/dy12021/Qwen4-LiveCU)　·　[模型原理](MODEL.md)　·　[实测与失败样例](REPORT.md)　·　[训练和构建](REPRODUCE.md)　·　[English](README.en.md)
 
-![Qwen4 LiveCU 等待确认的查找落点](results/ui_pending.png)
+## 新的悬浮窗
+
+用 [Valen Team 的 Open Skydive 悬浮组件](https://github.com/Valen-Team/open-skydive/tree/1d0b1dcfae805d15455a5d074bd3715d33749aa7) 操作本机 Qwen4。看蓝圈实际圈住哪个按钮，再决定是否执行。下面是双卡实测截图。
+
+| 在练习窗口发指令 | 确认模型的落点 |
+|---|---|
+| ![练习文档和语音样例](results/capsule_practice.png) | ![确认查找下一个](results/capsule_review.png) |
+
+已有完整运行环境时，先执行 `.\.venv\Scripts\python.exe scripts\setup_capsule.py`，再双击 [run-capsule.cmd](run-capsule.cmd)。初次使用见[安装与操作说明](CAPSULE.md)。[经典控制台](run.cmd) 仍然可用。两个界面共用同一个本地推理后端。
 
 ## 先试哪一部分
 
@@ -40,9 +48,11 @@ python predict.py --device cpu --wav your-command.wav --vectors command.npy
 
 样例使用本机 WinRT 合成语音，两个叫停输入各拼接了 560 毫秒静音。重现五次录制见[隔离桌面演示](REPRODUCE.md#demos)。录制脚本按原速推入 20 毫秒 PCM 帧，记录模型事件与真实窗口像素。声轨来自同一份输入。图像中的圆圈是落点标记。测试模式只在独立桌面里的临时文档上允许自动操作。
 
-### 控制台
+### 经典控制台
 
 完成[准备](REPRODUCE.md#engine)后，双击 [run.cmd](run.cmd)。选择“打开练习文档”，等待“双卡就绪”。试“查找下一个”。琥珀色虚圈是暂定位置，绿色实圈出现后按 Ctrl + Enter 确认。想连续试用时，勾选“练习窗口自动点击”。切换窗口、语音模式或按停止键时会撤销待执行动作。
+
+![Qwen4 LiveCU 经典控制台等待确认](results/ui_pending.png)
 
 **安全边界**　默认只预览。程序按需枚举可见窗口标题，收音需要手动开启。其他窗口不允许自动点击。不要在支付、删除、发信等可能带来损失的界面测试。语音叫停和 Esc 都不能撤回已经发出的点击。建议先用一次性文档，避免暴露敏感内容。
 
@@ -68,6 +78,8 @@ python predict.py --device cpu --wav your-command.wav --vectors command.npy
 | 一名真人的普通话短词录音，从语音结束到应用处理完点击 | 12 / 12 | 768.7 ms |
 
 计时均来自隔离 Windows 桌面上的窗口消息与应用效果检查，未计人工审批、物理显示链路和实体鼠标。独立的 540 条合成口语挑战更难，默认模式在 228 条正例上答对 86 条，312 条负例中误提议 4 条。自然说法模式对应 154 条和 25 条。选择模式前请先读[完整报告](REPORT.md)。
+
+**留意相邻按钮。** 另一次[60 条停顿实验](REPORT.md#pause)里，发出点击的 35 次只有 20 次完成四处替换。其余 13 次只改了一个词，2 次文档长度没变。这个场景不能套用上面 177 / 180 的成绩。可以对照[同一段操作里的正确和错误落点](CAPSULE.md)。
 
 ### 从公开仓库复测
 

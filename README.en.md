@@ -4,6 +4,16 @@
 
 Say "查找下一个" (Find Next) and follow up with "再点一次" (do that again). LiveCU streams a selected window and short voice instructions into a Qwen4 session. Continuing a phrase can invalidate a pending action. A physical click already sent to a window cannot be undone by an interruption.
 
+## Desktop capsule for Windows
+
+LiveCU 1.1.0 embeds [Valen Team's Open Skydive capsule](https://github.com/Valen-Team/open-skydive/tree/1d0b1dcfae805d15455a5d074bd3715d33749aa7) with the same local Qwen4 model and 1.0.0 adapters. After [building the Windows backend](REPRODUCE.md#engine), run `.\.venv\Scripts\python.exe scripts\setup_capsule.py` once and launch [run-capsule.cmd](run-capsule.cmd). The standalone [classic console](run.cmd) remains available.
+
+![Capsule review with an actual crop of the selected window](results/capsule_review.png)
+
+The microphone starts off. Start with the practice document. Check the actual pixel marked by the blue ring before pressing Ctrl + Enter. Esc cancels in the focused window. Hiding to the tray disconnects. The capsule uses a private pipe to the local controller. The [guide](CAPSULE.md) includes examples of a wrong proposal, a correct proposal and isolated UI tests. See [provenance](frontend/vendor/open-skydive/ORIGIN.md).
+
+In a [separate 60-trial stop experiment](REPORT.md#pause) the editor received 35 clicks. Only 20 replaced all four occurrences. Thirteen changed one word and two left the document length unchanged. A spoken stop cannot undo a click. Always verify the target and stick to disposable documents.
+
 ## Try the audio adapter
 
 Use Python 3.11. A CPU is sufficient to produce vectors. Supply your own 16 kHz mono PCM16 WAV, 20 ms to 7 seconds long.

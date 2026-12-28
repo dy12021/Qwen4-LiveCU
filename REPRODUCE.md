@@ -38,6 +38,16 @@ $py = '.\.venv\Scripts\python.exe'
 
 示例输出为 JSON，关键字段是窗口坐标 point、视觉 token 数 image_tokens 和双帧 token 数 temporal_tokens。测试图片的 Count 按钮位于窗口右上侧。预测命令不会发出点击。完整控制台请参考 [README](README.md)。默认使用单一上下文分层执行，原始实验里双副本交替读写的额外代价较高。早期实验的状态交接代码仍保留在补丁内，常规启动不设置对应的总线变量。
 
+### 可选的 Open Skydive 悬浮窗
+
+完成以上准备后，关闭独立运行的经典控制台，执行下列命令。Electron 单独安装，前端不调用上游的云服务。适配器仍为 1.0.0 版本。参见[悬浮窗操作、离线安装与五项界面检查](CAPSULE.md)。
+
+```powershell
+& $py scripts\setup_capsule.py
+& $py scripts\setup_capsule.py --verify
+.\run-capsule.cmd
+```
+
 <a id="demos"></a>
 ### 在隔离桌面重现五个演示
 
@@ -50,6 +60,18 @@ $py = '.\.venv\Scripts\python.exe'
 ```
 
 每条保留原始窗口图、逐帧时刻、输入音频和 manifest.json，位置为 `film/takes/Take01/`。脚本只在专用桌面运行，外部编辑器使用临时副本。录像里的 Find → Replace 切换由测试脚本触发，按钮落点来自模型。练习文档的第一条通过程序触发 Ctrl + Enter，后续开启练习自动点击。MP4 输出到 `film/demos/Take01/`，叠加的说明取自实测事件，渲染器会检查关键结果。未通过时请先检查原始 manifest。只测试练习文档可在录制命令末尾加 `--practice`，随后在渲染命令末尾加 `context stop`。
+
+<a id="pause"></a>
+### 复测叫停和相邻按钮
+
+只看[原始记录](results/pause.csv)时，运行 `python scripts/check_pause.py` 即可，Python 3.11 标准库足够。重新采集需要与上述演示相同的环境、默认 Yaoyao 语音和便携版 Notepad++。入口只允许在独立测试桌面里的临时编辑器运行。最后的 5 表示做五个随机区组，每组 12 次。每次都记录，保留失败样本。
+
+```powershell
+& $py -B -X utf8 bench\isolated.py Pause01 pause_sweep 5
+& $py -B -X utf8 scripts\check_pause.py Pause01 --write results\Pause01.csv
+```
+
+选新的标签，保留 `results/Pause01.json`、`film/takes/Pause01` 和日志。采集器检查首段加 560 ms 静音和停止指令能否逐采样点还原 `samples/retract.wav`。核算器验证每次的 WAV、时间线、首帧及计划顺序。脚本不要求新机器跑出与[这次实验](REPORT.md#pause)相同的成绩。延迟从首段音频裁切点算起，上一节的 180 条实验从窗口出现算起。
 
 ### 可选的识别辅助模式
 

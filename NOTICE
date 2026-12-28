@@ -1,4 +1,4 @@
-Qwen4 LiveCU 1.0.0
+Qwen4 LiveCU 1.1.0 (adapter series 1.0.0)
 Copyright 2026 dy12021
 
 The projection and domain networks were trained for this project. The target
@@ -30,3 +30,11 @@ https://creativecommons.org/licenses/by-sa/4.0/
 Recordings were trimmed and resampled for evaluation. Audio is not included.
 Notepad++ and Microsoft Windows interface screenshots in results/ show the
 test environment. Rights to third-party interfaces remain with their owners.
+
+The optional Windows frontend includes the original capsule component and CSS
+from Open Skydive by Valen Team, Apache License, Version 2.0.
+https://github.com/Valen-Team/open-skydive/tree/1d0b1dcfae805d15455a5d074bd3715d33749aa7
+See frontend/vendor/open-skydive/LICENSE and ORIGIN.md. The host and the Qwen4
+bridge are separate LiveCU code. The Electron runtime is installed separately
+from https://github.com/electron/electron/releases/tag/v45.5.0 and retains its
+own upstream licenses. No affiliation with the upstream projects is implied.
