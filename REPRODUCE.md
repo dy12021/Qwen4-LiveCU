@@ -19,6 +19,8 @@ $py = '.\.venv\Scripts\python.exe'
 
 魔搭用户改用 `--hub ms`。默认下载器可断点续传，仅取 Qwen3-Omni 首分片中音频塔的字节区间。每次会核对数据区和重建后的完整 safetensors 两个散列。首次准备约需 4 GB 临时空间。已有官方首分片可用 `python scripts/fetch.py --shard <文件>`，此路径会先核对完整 4,997,899,632 字节分片的散列。模型卡中的七项权重和目标表必须与本仓库的 [livecu_config.json](livecu_config.json) 一致。脚本拒绝覆盖内容不同的已有权重。
 
+只跑五个演示时，下载和校验两条命令均可加 `--mode direct`。控制台只会加载本地文件齐全的模式。添加其他模式后，重启控制台。下载中断时重跑同一命令可续传。默认每次请求最多 2 MiB，连接反复中断可加 `--range-mib 1`，稳定网络可使用 `--range-mib 16`。并发连接数由 `--workers` 控制，默认值为 4。
+
 样例脚本使用系统 Windows PowerShell 5.1 和中文 WinRT 语音，首选 Microsoft Yaoyao。没有此音色时可指定 `--speaker Huihui` 或 `--speaker Kangkang`。语音包和版本差异会改变输入，评测与训练需使用原音色分组。无需打开麦克风。语音设备测试需自行开启，环境噪声或其他人说话也可能触发模型。
 
 <a id="engine"></a>

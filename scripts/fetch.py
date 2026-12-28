@@ -26,45 +26,51 @@ def resolve(hub, name, tower=False):
     ref=TOWER['revision'] if tower else 'main'
     return f'https://huggingface.co/{repo}/resolve/{ref}/{name}'
 
-def download(urls,dest,start,end,total,expected=None):
-    """Read [start, end). Reject ignored subrange requests and unexpected files."""
+def download(urls,dest,start,end,total,expected=None,range_bytes=2<<20):
+    """Read [start, end). Retry each bounded request and resume from flushed bytes."""
     size=end-start
-    for attempt in range(6):
+    attempt=0
+    while True:
         if dest.exists() and dest.stat().st_size==size:
             if expected is None or sha(dest)==expected:return
             dest.unlink()
         pos=start+(dest.stat().st_size if dest.exists() else 0)
         require(pos<=end,'Unexpected partial size, inspect '+str(dest))
+        limit=min(pos+range_bytes,end)
         try:
             headers={'Accept-Encoding':'identity'}
-            if pos or end!=total:headers['Range']=f'bytes={pos}-{end-1}'
-            with requests.get(urls[attempt%len(urls)],headers=headers,stream=True,timeout=(20,100)) as res:
+            if pos or limit!=total:headers['Range']=f'bytes={pos}-{limit-1}'
+            with requests.get(urls[attempt%len(urls)],headers=headers,stream=True,timeout=(20,45)) as res:
                 if res.status_code==206:
-                    require(res.headers.get('Content-Range')==f'bytes {pos}-{end-1}/{total}','Wrong byte range')
+                    require(res.headers.get('Content-Range')==f'bytes {pos}-{limit-1}/{total}','Wrong byte range')
                     mode='ab'
                 elif res.status_code==200 and start==0 and end==total:
-                    mode='wb';pos=0
+                    mode='wb';pos=0;limit=end
                 else:raise RuntimeError(f'HTTP {res.status_code}, required range unavailable')
                 with dest.open(mode) as f:
-                    for chunk in res.iter_content(1<<18):
+                    for chunk in res.iter_content(1<<16):
                         pos+=len(chunk)
-                        require(pos<=end,'Oversize response')
+                        require(pos<=limit,'Oversize response')
                         f.write(chunk)
-                require(pos==end,'Truncated response')
-                if expected:require(sha(dest)==expected,'Unexpected SHA-256')
-                return
+                require(pos==limit,'Truncated response')
+                if pos==end:
+                    if expected and sha(dest)!=expected:
+                        raise OSError('Unexpected SHA-256 for '+dest.name+'. Check your source and retry.')
+                    return
+                attempt=0
         except (requests.RequestException, ValueError, RuntimeError) as exc:
             print('retry',dest.name,type(exc).__name__,flush=True)
-            if attempt==5:raise RuntimeError(f'Could not fetch {dest.name}. Retry or use the other hub.') from None
-            time.sleep(2+2*attempt)
+            attempt+=1
+            if attempt>=8:raise RuntimeError(f'Could not fetch {dest.name}. Retry or use the other hub.') from None
+            time.sleep(2*attempt)
 
-def install(name, hubs, verify):
+def install(name, hubs, verify, range_bytes=2<<20):
     rec=CFG['files'][name]
     path=OUT/name
     if checked(path,rec['sha256']):return
     if verify:raise FileNotFoundError(name)
     part=OUT/(name+'.partial')
-    download([resolve(h,name) for h in hubs],part,0,rec['bytes'],rec['bytes'],rec['sha256'])
+    download([resolve(h,name) for h in hubs],part,0,rec['bytes'],rec['bytes'],rec['sha256'],range_bytes)
     require(sha(part)==rec['sha256'],name+' verification failed')
     part.replace(path)
     print('installed',name,flush=True)
@@ -111,7 +117,7 @@ def get_tower(hubs,args):
     urls=[resolve(h,SOURCE,True) for h in hubs]
     def fetch(i):
         f=cache/f'{i}.part'
-        download(urls,f,i,min(i+(16<<20),PREFIX),TOWER['source_size'])
+        download(urls,f,i,min(i+(16<<20),PREFIX),TOWER['source_size'],range_bytes=args.range_mib<<20)
         print('audio chunk',1+jobs.index(i),'/',len(jobs),flush=True)
         return f
     with concurrent.futures.ThreadPoolExecutor(max_workers=args.workers) as pool:
@@ -133,6 +139,7 @@ def main():
     p.add_argument('--shard',type=Path,help='Extract from a local, complete official shard 1')
     p.add_argument('--tower-only',action='store_true',help='Install or verify just AuT')
     p.add_argument('--workers',type=int,choices=range(1,13),default=4)
+    p.add_argument('--range-mib',type=int,choices=(1,2,4,8,16),default=2,help='HTTP range size in MiB. Smaller requests can help on unstable links.')
     args=p.parse_args()
     OUT.mkdir(exist_ok=True)
     hubs=['hf','ms'] if args.hub=='auto' else [args.hub]
@@ -142,6 +149,6 @@ def main():
             row=CFG['modes'][args.mode]
             files={row[k] for k in ('projector','gate','targets') if row[k]}
         with concurrent.futures.ThreadPoolExecutor(max_workers=args.workers) as pool:
-            list(pool.map(lambda k:install(k,hubs,args.verify),sorted(files)))
+            list(pool.map(lambda k:install(k,hubs,args.verify,args.range_mib<<20),sorted(files)))
     if args.tower or args.shard or args.tower_only:get_tower(hubs,args)
 if __name__=='__main__':main()

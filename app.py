@@ -11,6 +11,7 @@ from PIL import Image,ImageTk,ImageDraw
 from livecu.engine import engines
 from livecu.controller import Controller
 from livecu.speech import Frontend,Microphone
+from livecu.installed import installed_modes
 from livecu.practice import Practice
 from livecu.pcm import read
 import numpy as np
@@ -29,8 +30,8 @@ def btn(parent,s,command,kind='muted',n=14,**kw):
 def sep(parent):box(parent,LINE,height=1).pack(fill='x',pady=14)
 MODES={'原生中文 · 组合指令':'direct','原生中文 · 自然说法':'varied','原生短词 · 中英口令':'word','自由语音 · 识别辅助':'free'}
 TEXT={'stop':'已停止，不会执行上一个动作','other':'识别为非操作语句','out of scope':'未识别为支持的操作，请换个说法。','uncertain':'声音不够明确，请重新说','no target':'未得到可执行的目标','too short':'声音太短，已忽略','too long':'语音过长，请拆成短指令','length':'音频长度不支持'}
-if not all((BASE/'models'/k).is_file() for k in ('posterior.npz','sense-tokens.txt','sensevoice-small.int8.onnx')):
-    MODES={k:v for k,v in MODES.items() if v!='free'}
+INSTALLED=installed_modes()
+MODES={k:v for k,v in MODES.items() if v in INSTALLED} or {'缺少语音权重':'direct'}
 class App:
     def __init__(self,root):
         self.r=root;self.r.title('Qwen4 LiveCU   ·   本地实验室')
@@ -212,6 +213,9 @@ class App:
             else:self.attach()
         except Exception as e:self.problem(e)
     def load(self):
+        if not INSTALLED:
+            self.problem('请运行 python scripts/fetch.py --mode direct --tower 后重启。')
+            return
         self.loading=True;self.loaded.config(text='●   正在加载模型',fg='#f9c96e')
         self.say('正在把模型分到两张显卡。首次加载需要一些时间。')
         self.record('准备本地 Qwen4-35B-A3B 与音频编码器…')

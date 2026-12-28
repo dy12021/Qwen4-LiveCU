@@ -19,6 +19,26 @@ class Owner:
     def infer(self,parts,*args,**kwargs):return dict(output='500,400',finish='stop')
     def history_reply(self,*args):return Part((2,3))
 class Test(unittest.TestCase):
+    def test_mode_selection(self):
+        from tempfile import TemporaryDirectory
+        from livecu.installed import CONFIG, SENSE, installed_modes
+        with TemporaryDirectory() as directory:
+            root=Path(directory)
+            self.assertEqual(installed_modes(root),())
+            (root/'qwen3-aut.safetensors').touch()
+            for mode in ('direct','word','varied'):
+                for key in ('projector','targets','gate'):
+                    name=CONFIG['modes'][mode][key]
+                    if name:
+                        with (root/name).open('wb') as f:
+                            f.truncate(CONFIG['files'][name]['bytes'])
+                self.assertIn(mode,installed_modes(root))
+            (root/'bridge-varied.safetensors').write_bytes(b'broken')
+            self.assertEqual(set(installed_modes(root)),{'direct','word'})
+            (root/'domain-balanced.safetensors').unlink()
+            self.assertEqual(installed_modes(root),('word',))
+            for name in SENSE:(root/name).touch()
+            self.assertEqual(set(installed_modes(root)),{'word','free'})
     def test_coordinates(self):
         for x in ['409,237','409，237','x,y: 409,237','x,y\n409,237','x 409, y 237','[409,237]','(409, 237)','x:409,y:237','x=409, y=237']:
             self.assertEqual(parse_xy(dict(finish='stop',output=x)),(409,237))

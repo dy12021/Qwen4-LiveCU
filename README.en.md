@@ -18,6 +18,8 @@ Use `--hub ms` for ModelScope. The downloader checks SHA-256 against [the local 
 
 ## Desktop runtime
 
+For just the five demos, add `--mode direct` to both the download and verification commands. The desktop client loads only complete local modes. Restart it after adding more weights. Rerun the downloader to resume an interrupted transfer. Use `--range-mib 1` for shorter HTTP requests or `--range-mib 16` on a fast connection.
+
 See [Windows setup](REPRODUCE.md#engine) for the full build. The tested system runs the Strata Qwen4-35B-A3B UD-Q4_K_M pack with the language layers split across two 20 GB RTX 3080 GPUs. The included patches extend a pinned MIT-licensed engine and vision reader. The optional ASR-assisted mode requires separate dependencies.
 
 The desktop app starts with the microphone off. Run the sample generator on Windows with Mandarin voices installed, launch `run.cmd`, open the practice document and try "查找下一个". The orange position is provisional. The green one can be approved with Ctrl+Enter. Automatic clicking is limited to the in-memory practice document in supported modes. External windows always need confirmation. Stop/Esc is scoped to the focused console.

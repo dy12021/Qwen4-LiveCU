@@ -69,6 +69,8 @@ class Take:
         (self.d/'manifest.json').write_text(json.dumps(info,ensure_ascii=False,indent=1),'utf8')
         print(self.d.name,round(dur,2),len(self.frames),'frame ms',info['timing_ms'],'checks',checks,flush=True)
 def run():
+    if 'direct' not in app.INSTALLED:
+        raise RuntimeError('The demo needs direct mode. Run python scripts/fetch.py --mode direct --tower.')
     r=app.tk.Tk();a=app.App(r);current=None
     def spin(test,limit=6):
         end=clock()+limit
