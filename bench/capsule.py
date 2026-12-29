@@ -28,14 +28,14 @@ def log(*args):
     print(*args, flush=True)
 
 
-def run_driver():
+def run_driver(driver=None):
     app = PrivateApp(
         [
             str(root / 'runtime/electron-v45.5.0/electron.exe'),
             str(root / 'bench/capsule_test.cjs'),
             str(out),
             str(root),
-            mode,
+            driver or mode,
         ],
         root,
         desk,
@@ -55,7 +55,8 @@ def run_driver():
 
 def launcher():
     exe = root / 'runtime/electron-v45.5.0/electron.exe'
-    parent = PrivateApp([os.environ['COMSPEC'], '/D', '/C', 'run-capsule.cmd'], root, desk)
+    script='run-capsule.cmd' if mode=='default' else 'run-window.cmd'
+    parent = PrivateApp([os.environ['COMSPEC'], '/D', '/C', script], root, desk)
 
     def find():
         for h, p, t in visible():
@@ -76,6 +77,8 @@ def launcher():
         log('stock launcher', gui.GetWindowText(w.hwnd), 'geometry', r)
         assert r[2] - r[0] >= 280 and r[3] - r[1] >= 260
         proc = psutil.Process(w.owner)
+        assert ('--choose' in proc.cmdline()) == (mode=='launcher')
+        log('startup scope',script,'choose' if '--choose' in proc.cmdline() else 'desktop')
         live = [
             p
             for p in proc.children(recursive=True)
@@ -145,11 +148,38 @@ def editor_test():
         log('PASS real editor')
 
 
-if mode == 'launcher':
-    launcher()
-elif mode in ('external', 'controls'):
-    editor_test()
-elif mode in ('flow', 'quick', 'detail'):
-    run_driver()
-else:
-    raise ValueError('Choose launcher, quick, flow, detail, controls or external')
+def desktop_test():
+    from desktop_fixture import workspace
+    import threading
+    with workspace(out,mode) as (surface,ed,panel,msg):
+        done=threading.Event()
+        def drive():
+            h=panel.w.hwnd
+            l,t,r,b=gui.GetWindowRect(h)
+            for command,offset in [('move',44),('restore',0)]:
+                while not done.wait(.04):
+                    if not (out/('request-'+command)).exists():continue
+                    assert pid(h)==ed.p.pid
+                    gui.SetWindowPos(h,0,l,t+offset,0,0,con.SWP_NOSIZE|con.SWP_NOZORDER|con.SWP_NOACTIVATE)
+                    assert gui.GetWindowRect(h)[:2]==(l,t+offset)
+                    (out/('did-'+command)).write_text('verified','utf8')
+                    break
+        worker=threading.Thread(target=drive,daemon=True)
+        worker.start()
+        try:
+            run_driver('desktop')
+        finally:
+            done.set();worker.join(2)
+        result=dict(find=panel.score(),yes=msg.score(),length=ed.length(),desktop='private-composite',
+                    physical_input=False,monitors=surface.monitors)
+        (out/'effects.json').write_text(json.dumps(result,ensure_ascii=False,indent=2),'utf8')
+        print('actual target effects',result)
+        assert result['find']['effect'] and result['yes']['effect'] and result['length']==121
+        print('PASS desktop cross-process')
+
+if __name__=='__main__':
+    if mode in ('launcher','default'):launcher()
+    elif mode in ('external', 'controls'):editor_test()
+    elif mode in ('flow', 'quick', 'detail','guarded','voice'):run_driver()
+    elif mode in ('full','large','dual'):desktop_test()
+    else:raise ValueError('Choose default, guarded, launcher, quick, flow, detail, controls, external, full, large or dual')

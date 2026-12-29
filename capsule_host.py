@@ -12,7 +12,8 @@ import threading
 import time
 
 from PIL import Image
-from app import App, BASE, MODES, RED, TEAL, Window, gui, pid, tk, visible
+import cv2
+from app import App, BASE, MODES, RED, TEAL, Window, gui, pid, tk, visible, input_hint, heard_label
 from livecu.detail import Enlarged
 
 # These are local example filenames, never user-controlled paths.
@@ -31,6 +32,7 @@ COMMANDS = {
     'sync',
     'list',
     'connect',
+    'desktop',
     'practice',
     'disconnect',
     'mode',
@@ -38,6 +40,8 @@ COMMANDS = {
     'say',
     'sample',
     'microphone',
+    'inputs',
+    'input',
     'approve',
     'deny',
     'stop',
@@ -62,9 +66,11 @@ def encode_picture(frame, point=None):
         y0 = max(0, min(y - 39, h - 78))
         x1 = min(w, x0 + 230)
         y1 = min(h, y0 + 78)
-    img = Image.fromarray(frame.bgr[y0:y1, x0:x1, ::-1])
-    if point is None:
-        img.thumbnail((760, 342), Image.Resampling.BILINEAR)
+    view=frame.bgr[y0:y1,x0:x1]
+    if point is None and (w>760 or h>342):
+        scale=min(760/w,342/h)
+        view=cv2.resize(view,(max(1,round(w*scale)),max(1,round(h*scale))),interpolation=cv2.INTER_AREA)
+    img=Image.fromarray(cv2.cvtColor(view,cv2.COLOR_BGR2RGB))
     buf = io.BytesIO()
     if point is None:
         img.save(buf, 'JPEG', quality=79, subsampling=0)
@@ -92,6 +98,7 @@ class Capsule(App):
         self.windows = {}
         self.options_version = 0
         self.review = None
+        self.aim = None
         self.stream_key = None
         self.stream_index = 0
         self.stream = None
@@ -121,7 +128,7 @@ class Capsule(App):
         # App.attach passes this encoder to a single new Controller. Never switch the encoder
         # while a session owns its observation history or an uncommitted proposal.
         vision = self.vision
-        if self.enlarge and vision is not None:
+        if self.enlarge and vision is not None and not getattr(self.want,'desktop',False):
             self.vision = Enlarged(vision)
         try:
             super().attach()
@@ -154,7 +161,7 @@ class Capsule(App):
         super().refresh()
         try:
             self.listing = [
-                (h, t) for h, t in self.listing if gui.IsWindow(h) and pid(h) != self.host_pid
+                (h, t) for h, t in self.listing if not h or (gui.IsWindow(h) and pid(h) != self.host_pid)
             ]
             self.pick.config(values=[t[:54] for h, t in self.listing])
             idx = next((i for i, (h, _) in enumerate(self.listing) if self.hw == h), None)
@@ -170,7 +177,10 @@ class Capsule(App):
     def event(self, e):
         super().event(e)
         k = e['event']
-        if k == 'onset':
+        if k == 'uncover' and self.s and self.s.desktop:
+            self.aim=(self.serial,e['tag'],e['screen'])
+        elif k == 'onset':
+            self.aim=None
             if self.mic or self.playing is not None:
                 self.mark('listening')
             else:
@@ -191,6 +201,8 @@ class Capsule(App):
             self.mark('error', self.live_status.cget('text'))
         elif k == 'stop' and e.get('reason') == 'expired':
             self.mark('done', '落点已过期，请重新发出指令')
+        elif k == 'stop' and e.get('reason') == 'changed':
+            self.mark('done', '落点被遮挡或画面已变化，本次没有点击')
         elif k == 'stop' and self.phase != 'error':
             self.mark('idle')
 
@@ -239,9 +251,15 @@ class Capsule(App):
         if not self.review or self.review[0] is not c:
             # The small view is exactly the observation Qwen grounded. The live view is separate.
             image = encode_picture(c.observation.frame, c.point)
+            frame=c.observation.frame
             row = dict(
-                id=secrets.token_hex(16), xy=list(c.point), target=str(c.signal.preview)[:70], **image
+                id=secrets.token_hex(16), xy=list(frame.display(c.point)),
+                target=heard_label(str(c.signal.preview),c.signal.detail)[:70], **image
             )
+            if c.target:
+                row['monitor']=c.target.monitor+1
+                row['overview']=encode_picture(frame)['image']
+                row['position']=[(c.point[i]+.5)/frame.rect[i+2] for i in (0,1)]
             self.review = (c, self.serial, row)
         return dict(self.review[2], seconds=max(0, math.ceil(12 - (time.perf_counter() - c.ready))))
 
@@ -292,6 +310,9 @@ class Capsule(App):
         if op == 'console':
             self.r.deiconify()
             self.r.lift()
+            if self.s and self.s.desktop:
+                self.desktop_protected=False
+                self.protect_console(True)
             return
         if op in ('disconnect', 'park'):
             self.disconnect()
@@ -317,6 +338,12 @@ class Capsule(App):
             return
         if self.loading:
             return
+        if op == 'desktop':
+            self.forget_choices()
+            self.mark('idle')
+            self.activity=[]
+            self.connect_desktop()
+            return
         if op == 'practice':
             self.forget_choices()
             self.mark('idle')
@@ -330,9 +357,9 @@ class Capsule(App):
                 raise ValueError('窗口已变化，请重新选择')
             self.mark('idle')
             self.hw = h
-            self.listing = [(h, title)]
-            self.pick.config(values=[title[:54]])
-            self.pick.current(0)
+            self.listing = [(0,'整个桌面'),(h, title)]
+            self.pick.config(values=['整个桌面',title[:54]])
+            self.pick.current(1)
             self.connect_selected()
             return
         if op == 'mode' and v in MODES.values():
@@ -341,6 +368,12 @@ class Capsule(App):
             self.mark('idle')
             return
         if not self.need():
+            return
+        if op == 'inputs' and self.expanded:
+            self.refresh_inputs()
+            return
+        if op == 'input' and self.expanded and isinstance(v,str) and v.isascii() and v.isdigit() and len(v)<=4:
+            self.select_input(int(v))
             return
         if op == 'microphone' and type(v) is bool and v != bool(self.mic):
             self.mark('idle')
@@ -364,10 +397,12 @@ class Capsule(App):
         s = self.s
         if s and s.video.error:
             moved = 'moved while reading' in str(s.video.error)
+            desk = s.desktop
             self.disconnect()
             self.activity = []
             self.say(
-                '截取画面时窗口发生移动，已断开。请重新选择窗口。'
+                '屏幕已锁定、切换或无法读取。已断开，请重新连接。'
+                if desk else '截取画面时窗口发生移动，已断开。请重新选择窗口。'
                 if moved
                 else '窗口已关闭或无法读取，已断开。请重新选择窗口。',
                 RED,
@@ -407,22 +442,41 @@ class Capsule(App):
         if phase == 'error' and not detail:
             detail = str(self.live_status.cget('text'))
         practice = bool(ok and self.isdemo())
-        name = ('练习文档' if practice else gui.GetWindowText(s.w.hwnd)[:94]) if ok else ''
-        power = round(min(1.0, s.audio.segmenter.level * 9), 2) if ok and (active or playing) else 0
+        desktop=bool(ok and s.desktop)
+        aim=None
+        if desktop and self.aim and self.aim[0]==self.serial and s.policy.gate.valid(self.aim[1]):
+            aim=self.aim[2]
+        name = (s.w.caption if desktop else '练习文档' if practice else gui.GetWindowText(s.w.hwnd)[:94]) if ok else ''
+        seg=s.audio.segmenter if ok else None
+        power=round(float(getattr(seg,'meter',min(1.,seg.level*9.))),2) if ok and (active or playing) else 0
+        hint=input_hint(seg) if ok and active else ''
+        if active and self.mic.interrupted:
+            hint='收音中断，请稍停一下再说'
         return dict(
             phase=phase,
             detail=detail,
             loading=self.loading,
             loaded=self.q is not None,
             connected=ok,
+            desktop=desktop,
+            uncover=aim,
+            openingDesktop=bool(self.loading and getattr(self.want,'desktop',False)),
+            surface=list(s.w.rect) if desktop else None,
             enlarge=self.enlarge,
-            scaled=bool(self.enlarge and frame is not None and Enlarged.applies(frame.bgr)),
+            scaled=bool(not desktop and self.enlarge and frame is not None and Enlarged.applies(frame.bgr)),
             attached=bool(s),
             practice=practice,
             automatic=bool(practice and self.auto.get()),
             mic=active,
             playing=playing,
             level=power,
+            inputHint=hint,
+            inputNames=[d.label[:110] for d in self.devices] if ok and self.expanded else [],
+            inputIndex=self.inputs.current() if ok else 0,
+            inputName=self.mic.name[:96] if active else '',
+            heard=self.heard if ok else '',
+            heardFinal=self.heard_final if ok else False,
+            speechHint=self.speech_hint if ok else '',
             mode=mode,
             modes=list(MODES.values()),
             samples=self.samples,
@@ -475,6 +529,7 @@ class Capsule(App):
                             'mic',
                             'status',
                             'choicesVersion',
+                            'uncover',
                             'turns',
                         )
                     )

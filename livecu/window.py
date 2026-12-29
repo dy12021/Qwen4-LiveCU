@@ -41,12 +41,17 @@ class Frame:
     rect:tuple
     hwnd:int
     pid:int
+    scene:object=None
     @property
     def ms(self):return (self.end-self.start)*1000
     def xy(self,pair):
         u,v=pair
         if not (0<=u<1000 and 0<=v<1000):raise ValueError('Outside the client area')
         return (round(u*self.rect[2]/1000),round(v*self.rect[3]/1000))
+    def display(self,point):
+        """Review window points in client coordinates, desktop points in physical screen pixels."""
+        if self.scene is None:return tuple(point)
+        return self.rect[0]+point[0],self.rect[1]+point[1]
 def send(h,msg,wp,lp,timeout=500):
     result=ct.c_size_t()
     if not user.SendMessageTimeoutW(h,msg,wp,lp,0x2|0x20,timeout,ct.byref(result)):

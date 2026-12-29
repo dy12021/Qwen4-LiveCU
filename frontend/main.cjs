@@ -10,10 +10,33 @@ const root=path.dirname(__dirname)
 const documentPath=path.join(__dirname,'index.html')
 const mainURL=pathToFileURL(documentPath).href
 const shortcut='Control+Alt+F8'
-const ops=new Set(['sync','practice','list','mode','detail','connect','disconnect','microphone','say','sample','wav','stop','clear','approve','deny','console','expanded'])
+const ops=new Set(['sync','desktop','practice','list','mode','detail','connect','disconnect','microphone','inputs','input','say','sample','wav','stop','clear','approve','deny','console','expanded'])
 const displayTitle='LiveCU · Open Skydive'
 let win=null, tray=null, child=null, state=null, stopping=false, restarting=false, registered=false, minimized=false
 let stream=null, reason='', dimensions={width:474,height:509}
+let protectedView=false
+let autoDesktop=!app.commandLine.hasSwitch('choose')
+function excludeControls(value){
+  if(!win||win.isDestroyed()||protectedView===value)return
+  // Keep the preview out of its own input. Python also masks unprotected controls.
+  try{win.setContentProtection(value);protectedView=value}catch{}
+}
+function makeRoom(xy){
+  if(!Array.isArray(xy)||xy.length!==2||!xy.every(Number.isSafeInteger)||!win?.isVisible())return
+  const p=screen.screenToDipPoint({x:xy[0],y:xy[1]})
+  const b=win.getBounds(), r=screen.getDisplayMatching(b).workArea
+  const height=Math.min(r.height,Math.max(568,b.height))
+  const covers=(x,y)=>p.x>=x-9&&p.x<x+b.width+9&&p.y>=y-9&&p.y<y+height+9
+  if(!covers(b.x,b.y))return
+  const left=r.x+8, right=r.x+r.width-b.width-8
+  const xs=p.x<r.x+r.width/2?[right,left]:[left,right]
+  const ys=[b.y,r.y+4,r.y+r.height-height-4]
+  for(let y of ys)for(let x of xs){
+    x=Math.max(r.x,Math.min(r.x+r.width-b.width,x))
+    y=Math.max(r.y,Math.min(r.y+r.height-height,y))
+    if(!covers(x,y)){win.setPosition(Math.round(x),Math.round(y),false);return}
+  }
+}
 app.setName('Qwen4 LiveCU')
 app.disableHardwareAcceleration()
 app.commandLine.appendSwitch('disable-background-networking')
@@ -48,6 +71,7 @@ function reportError(text){
   reason=text
   state=stream=null
   syncShortcut(false)
+  excludeControls(false)
   emit({failure:text})
 }
 function connect(){
@@ -69,7 +93,12 @@ function connect(){
       if(Object.hasOwn(packet,'image'))stream=packet.image
       if(!packet.connected||minimized)stream=null
       if(minimized)return
+      if(packet.desktop){
+        if(packet.uncover&&!state?.uncover)makeRoom(packet.uncover)
+        if(packet.review&&packet.review.id!==state?.review?.id)makeRoom(packet.review.xy)
+      }
       state=packet
+      excludeControls(Boolean(packet.desktop||packet.openingDesktop))
       syncShortcut(Boolean(packet.connected))
       emit(packet)
     }catch{ /* stdout is reserved for complete state packets */ }
@@ -89,6 +118,8 @@ function park(){
   syncShortcut(false)
   send('park');send('expanded',false)
   win.hide()
+  // Drop the preview and any pending permit in the hidden renderer as well.
+  emit({phase:'idle',connected:false,attached:false,mic:false,review:null,streamId:0,choices:[]})
 }
 function show(){
   if(!win||win.isDestroyed())return
@@ -165,10 +196,18 @@ function build(){
   win.webContents.on('will-navigate',e=>e.preventDefault())
   win.webContents.on('will-attach-webview',e=>e.preventDefault())
   win.webContents.on('render-process-gone',()=>{send('park');finish()})
-  win.webContents.on('unresponsive',()=>send('stop'))
+  win.webContents.on('unresponsive',()=>send('park'))
   win.on('close',e=>{if(!stopping){e.preventDefault();finish()}})
-  win.on('minimize',()=>{send('park');syncShortcut(false)})
-  win.once('ready-to-show',()=>win.show())
+  win.on('minimize',()=>{
+    stream=state=null
+    send('park');syncShortcut(false)
+    emit({phase:'idle',connected:false,attached:false,mic:false,review:null,streamId:0,choices:[]})
+  })
+  win.once('ready-to-show',()=>{
+    if(stopping||minimized)return
+    win.show()
+    if(autoDesktop)send('desktop')
+  })
   try{
     tray=new Tray(trayArt())
     tray.setToolTip('Qwen4 LiveCU')
@@ -185,7 +224,10 @@ function build(){
 
 async function start(){
   if(!app.requestSingleInstanceLock()){app.quit();return}
-  app.on('second-instance',show)
+  app.on('second-instance',(_event,args)=>{
+    if(args?.includes('--choose')){autoDesktop=false;send('disconnect')}
+    show()
+  })
   app.on('before-quit',e=>{if(!stopping){e.preventDefault();finish()}})
   app.on('will-quit',()=>{syncShortcut(false);if(child)child.stdin.end()})
   await app.whenReady()

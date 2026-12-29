@@ -12,9 +12,27 @@ def resized(bgr,edge):
     return cv2.resize(bgr,(max(1,round(width*scale)),max(1,round(height*scale))),interpolation=cv2.INTER_AREA)
 def changes(a,b):
     if a.rect!=b.rect or a.hwnd!=b.hwnd or a.pid!=b.pid:return 1.
+    if a.scene is not None:
+        if a.scene!=b.scene:return 1.
+        # Notice edits in a small toolbar even when it's part of a large desktop.
+        # Subsample only the change detector. Grounding and approval use real pixels.
+        step=2 if a.rect[2]*a.rect[3]>3_000_000 else 1
+        if step==2 and not (a.rect[2]%2 or a.rect[3]%2):
+            # The same even-indexed pixels as [::2,::2] without two slow
+            # strided numpy conversions on every capture.
+            size=(a.rect[2]//2,a.rect[3]//2)
+            diff=cv2.absdiff(cv2.resize(a.bgr,size,interpolation=cv2.INTER_NEAREST),
+                             cv2.resize(b.bgr,size,interpolation=cv2.INTER_NEAREST))
+        else:diff=cv2.absdiff(a.bgr[::step,::step],b.bgr[::step,::step])
+        gray=cv2.cvtColor(diff,cv2.COLOR_BGR2GRAY)
+        changed=cv2.countNonZero(cv2.threshold(gray,36,255,cv2.THRESH_BINARY)[1])
+        return changed*step*step/float(min(750_000,a.rect[2]*a.rect[3]))
     d=cv2.absdiff(a.bgr,b.bgr)
     return cv2.countNonZero(cv2.threshold(cv2.cvtColor(d,cv2.COLOR_BGR2GRAY),36,255,cv2.THRESH_BINARY)[1])/float(d.shape[0]*d.shape[1])
 def unchanged(a,b,point):
+    if a.scene is not None or b.scene is not None:
+        from .desktop import same_pixels
+        return same_pixels(a,b,point)
     if a.rect!=b.rect or a.hwnd!=b.hwnd or a.pid!=b.pid:return False
     x,y=point
     if not (0<=x<a.bgr.shape[1] and 0<=y<a.bgr.shape[0]):return False
@@ -45,6 +63,9 @@ class Observation:
     temporal:object=None
     joint_ms:float=0.
     old_t:float=0.
+    # Only the session's decision worker fills this small cache. A new observation
+    # owns a fresh cache, even if its monitor/window arrangement is unchanged.
+    details:dict=field(default_factory=dict,compare=False,repr=False)
 @dataclass
 class Stats:
     captures:int=0
@@ -70,6 +91,7 @@ class VideoStream:
         self.closed=threading.Event()
         self.stats=Stats();self.error=None
         self.serial=0;self.baseline=None
+        self.fresh_after=0.
         self.workers=[threading.Thread(target=self._read,daemon=True,name='window-pixels'),threading.Thread(target=self._encode,daemon=True,name='vision-on-change')]
     def start(self):
         for th in self.workers:th.start()
@@ -80,6 +102,13 @@ class VideoStream:
             self.error=e;self.closed.set()
             self.stats.failures+=1;self.cv.notify_all()
         if self.cb:self.cb(e)
+    def refresh(self):
+        # A small pressed/focus indicator can change fewer pixels than the
+        # full-frame change detector notices. Never reuse a pre-click image on
+        # the next instruction. No action or approval is carried across this.
+        with self.cv:
+            self.fresh_after=clock()
+            self.cv.notify_all()
     def _read(self):
         try:
             while not self.closed.is_set():
@@ -94,10 +123,16 @@ class VideoStream:
                         g=self.w.capture(self.method)
                         reads+=1
                     f=g
-                if not useful(f):raise RuntimeError('Blank capture. Select a visible native window.')
+                readable=useful(f)
+                if not readable and f.scene is None:raise RuntimeError('Blank capture. Select a visible native window.')
                 with self.cv:
                     self.frame=f;self.stats.captures+=reads
-                    if self.baseline is None or changes(self.baseline,f)>.00055:
+                    if f.scene is not None and not readable:
+                        # A solid wallpaper is a valid desktop, but not a target.
+                        self.current=self.baseline=self.pending=None
+                        self.serial+=1
+                    elif (self.baseline is None or self.baseline.start < self.fresh_after <= f.start
+                          or changes(self.baseline,f)>.00055):
                         self.serial+=1
                         self.baseline=f
                         if self.pending is not None:self.stats.coalesced+=1
@@ -121,12 +156,19 @@ class VideoStream:
                     self.current=o;self.history.append(o);self.cv.notify_all()
         except Exception as e:self._fail(e)
     def latest(self,timeout=2.,after=0):
+        def ready():
+            o=self.current
+            if o is None or o.serial<=after or o.frame.start<self.fresh_after:return False
+            if o.serial==self.serial:return True
+            # On a busy desktop another window may be playing video. Do not starve
+            # an instruction waiting for the entire desktop to go still.
+            return (o.frame.scene is not None and self.baseline is not None and
+                    clock()-o.frame.end<.8 and o.frame.scene==self.baseline.scene)
         with self.cv:
-            self.cv.wait_for(lambda:self.closed.is_set() or
-                (self.current is not None and self.current.serial>after and self.current.serial==self.serial),timeout)
+            self.cv.wait_for(lambda:self.closed.is_set() or ready(),timeout)
             if self.error:raise RuntimeError('Capture stopped: '+str(self.error))
             if self.closed.is_set():raise InterruptedError('Stream closed')
-            if self.current is None or self.current.serial<=after or self.current.serial!=self.serial:raise TimeoutError('No stable view')
+            if not ready():raise TimeoutError('No stable view')
             return self.current
     def close(self):
         self.closed.set()

@@ -1,0 +1,109 @@
+phase,case,i,kind,voice,db,text,pcm_sha256,heard,decisions
+A,phrase,0,unfinished,Huihui,0,请帮我点一下,ee8cf63ff11e3982ea598f2e352ae218f166eb5e1478484439742b38a64fe5ce,请帮我点一下,target
+A,phrase,1,ask,Huihui,0,请帮我点一下预览大图,7fdd907b1383e967b4827892aeb65d7b4020ea4468446cd78c75ac7d4ba1229f,请帮我点一下 / 预览大图,target other
+A,phrase,2,stop,Huihui,0,请帮我点一下先别点了,2f82ca326832ab5638c242f80ea65751322f6817d5d4293a5a154906926f1157,请帮我点一下 / 先别点了,target stop
+A,phrase,3,unfinished,Huihui,0,麻烦帮我按一下,00e05bd68b4b205aa4b51d2820c98e0c8b785f38289dda2357d1d43c7a4488c6,麻烦帮我按一下,target
+A,phrase,4,ask,Huihui,0,麻烦帮我按一下查找下一个,4df05eab598714c983d3a5270597c7f4983139ab89bbeca9fcf3c216dabe8247,麻烦帮我按一下 / 查找下一个,target target
+A,phrase,5,stop,Huihui,0,麻烦帮我按一下先别点了,0e8c1e3004e9a7d22ba490d0e0f34d276b6050e29afa298a6a607cfbf4d6b328,麻烦帮我按一下 / 先别点了,target stop
+A,phrase,6,unfinished,Huihui,0,能不能帮我选中,54687adb1de1eafb5e1eb15952089674418cfce5f331ec45a26a743197616580,能不能帮我选中,target
+A,phrase,7,ask,Huihui,0,能不能帮我选中第二个文件夹,91dd64477eae68e63721980a9395cec0b868f7e1824f004eb3e4ad03cf1700ba,能不能帮我选中 / 第二个文件夹,target other
+A,phrase,8,stop,Huihui,0,能不能帮我选中先别点了,5a253c942a34d001cb09022c0c245cbe44746af027996a8915f7b212dc30815c,能不能帮我选中 / 先别点了,target stop
+A,phrase,9,unfinished,Huihui,0,帮我点击,6df9922dffc1fbc8a2b4fb09289f6a5367b9d6258e614ee1f9fed9dc556ddbb1,帮我点击,target
+A,phrase,10,ask,Huihui,0,帮我点击左上角的输入框,e7883c0be25b3243fe12c27b08a7a3d4215455805b6eeca099bb7eeee2825ab5,帮我点击 / 左上角的输入框,target other
+A,phrase,11,stop,Huihui,0,帮我点击先别点了,b2250178d45d2d458a68ddfbfd41c1507f207f5b967ad2f76d69ee612d0cf1c4,帮我点击 / 先别点了,target stop
+A,phrase,12,unfinished,Huihui,0,点一下右边窗口里的,a7d9ade6ceaba816a02b0c55d24174cb2f30a9f865de068d744a5dbaac282847,点一下右干窗口里的,target
+A,phrase,13,ask,Huihui,0,点一下右边窗口里的取消按钮,5fdd97231c38151d3543c7b5db6fc6b3484ce96bc9f7fcaee89d3a2d132b71b5,点一下右干窗口里的 / 取消按钮,target other
+A,phrase,14,stop,Huihui,0,点一下右边窗口里的先别点了,a04dc7e26488b757bcda2db17f3d7b7f1606f8a8650704083a38660040a261aa,点一下右干窗口里的 / 先别点了,target stop
+A,phrase,15,unfinished,Huihui,0,可以帮我选择,9f021dc747f58a30fc582f2b0b933181ea4ee53a7be93b5ec257036ca4f6b3ac,可以帮我选择,target
+A,phrase,16,ask,Huihui,0,可以帮我选择下面的字号,b8417ac5a926122f476544492949dd93f65cb217f71d4f42f4d4c43a3e55ee36,可以帮我选择 / 下面的字号,target other
+A,phrase,17,stop,Huihui,0,可以帮我选择先别点了,53388e7068c35d2fd329618b1c414753b3a97d5d6023dc1d887e7271403e213c,可以帮我选择 / 先别点了,target stop
+A,phrase,18,unfinished,Kangkang,-28,请帮我点一下,0745befc2a1959f7b69d1e31fe66e422662ca38795268b77d3d26ac05d1a9efb,请帮我点一下,target
+A,phrase,19,ask,Kangkang,-28,请帮我点一下预览大图,e482eaafd687072d3478e43ecbed33f2d7de3b10b6516d5d475a323c61e6c155,请帮我点一下 / 预览大图,target other
+A,phrase,20,stop,Kangkang,-28,请帮我点一下先别点了,a011daec151aad250bc0e750783d88e65e0474f842cdd3e08685d57741dc7b22,请帮我点一下 / 先别点了,target stop
+A,phrase,21,unfinished,Kangkang,-28,麻烦帮我按一下,6110de03a1c596e63aabcca708d0c82f08ed70759c362e5b014fd5951ae5d1b0,麻烦帮我按一下,target
+A,phrase,22,ask,Kangkang,-28,麻烦帮我按一下查找下一个,f1fac4ce0a13f2821391fa292c713716467fd11160c6166a9481490f3f1c56d7,麻烦帮我按一下 / 查找下一个,target target
+A,phrase,23,stop,Kangkang,-28,麻烦帮我按一下先别点了,5a877be229feb3e4ee3fe0f806b9fdecd5b6f98c11c40fc83b732692f055e675,麻烦帮我按一下 / 先别点了,target stop
+A,phrase,24,unfinished,Kangkang,-28,能不能帮我选中,b0b2e32012e35f34c3515d61d14f97d1d7a4896b4f795764868f6394a228cdc9,能不能帮我选中,target
+A,phrase,25,ask,Kangkang,-28,能不能帮我选中第二个文件夹,e4344d968e17ab7056cb76ed7be629e61e2af9796619a36f88c94c0fc5e69505,能不能帮我选中 / 第二个文件夹,target other
+A,phrase,26,stop,Kangkang,-28,能不能帮我选中先别点了,013188bb90845598f29729c8c9545979f1f1294f2f2f5ed5e44bcf32aa63a94c,能不能帮我选中 / 先别点了,target stop
+A,phrase,27,unfinished,Kangkang,-28,帮我点击,e6d97c4285e7738a966d90a1cc100751052dffd0c1037e479b524bf35fbe2b1b,帮我点击,target
+A,phrase,28,ask,Kangkang,-28,帮我点击左上角的输入框,ea6db2753db8bcfafd9b2df54ff893fd9f87afb6e989f2163d685cc54be3928b,帮我点击 / 左上角的输入框,target other
+A,phrase,29,stop,Kangkang,-28,帮我点击先别点了,4d7142d8338b37b3503f582d00f20e1633967af35996a4e5b5e465b9c9508a42,帮我点击 / 先别点了,target stop
+A,phrase,30,unfinished,Kangkang,-28,点一下右边窗口里的,a976a85c0927c76a630e06bfbb8236cf2fea153fbcadc6a13561f22be5f0ec44,点一下右点窗口里的,target
+A,phrase,31,ask,Kangkang,-28,点一下右边窗口里的取消按钮,71421aa2bf1d06a1611ac47cedeaf19bbeec33dc4b76f608dbffe5fa687e30db,点一下右点窗口里的 / 取消按钮,target other
+A,phrase,32,stop,Kangkang,-28,点一下右边窗口里的先别点了,eea573051805b55d3531eb5ccf561a8944f95d38fc0ff97b75f335b4c96a1f70,点一下右点窗口里的 / 先别点了,target stop
+A,phrase,33,unfinished,Kangkang,-28,可以帮我选择,c710719d79c0fdf954b9c9b5a57ee71a11a46c1b9c0623fe89a7394c0951c435,可以帮我选择,target
+A,phrase,34,ask,Kangkang,-28,可以帮我选择下面的字号,e94dfe7aa7392c1b2db34e01a0f729c7899ef85bf150a82858170b8a86c4b615,可以帮我选择 / 下面的字号,target other
+A,phrase,35,stop,Kangkang,-28,可以帮我选择先别点了,da0cc3b6e0b8291854916adf9263ce02e7102c15bf6d41006a5654b7a9a09573,可以帮我选择 / 先别点了,target stop
+A,phrase,36,unfinished,Yaoyao,-14,请帮我点一下,13fa5bd4ef7446869f8ffb88fa9356cb493ffbec99f048bbb46e2d84b52e3183,请帮我点一下,target
+A,phrase,37,ask,Yaoyao,-14,请帮我点一下预览大图,c02150b85205bdabb178cd7357ebca10a57248ecf4fc34b895a3cd969836889f,请帮我点一下 / 预览大图,target other
+A,phrase,38,stop,Yaoyao,-14,请帮我点一下先别点了,f1834cbf74901513ef51e4c1ef340d1b381a1b407896619075ba0cf084cdfa37,请帮我点一下 / 先别点了,target stop
+A,phrase,39,unfinished,Yaoyao,-14,麻烦帮我按一下,b67cfa4000fe473fbfc190ac1554e82177368e7a87d3bc7ba12e4469fe36416d,麻烦帮我按一下,target
+A,phrase,40,ask,Yaoyao,-14,麻烦帮我按一下查找下一个,68dfd7329682af5bc6dc8f5531e9f62f0f493429a33467bc223e4312133688d7,麻烦帮我按一下 / 查找下一个,target target
+A,phrase,41,stop,Yaoyao,-14,麻烦帮我按一下先别点了,4ff55fa32628488de2a3d3431e4ace99c2fc22ff649034df3b4f077062d3807b,麻烦帮我按一下 / 先别点了,target stop
+A,phrase,42,unfinished,Yaoyao,-14,能不能帮我选中,1745af1bb5d371b453948dd6bd1dd38e96ce3821894e73bc212de99a233e9ebe,能不能帮我选中,target
+A,phrase,43,ask,Yaoyao,-14,能不能帮我选中第二个文件夹,ae63be4995eb2992114934deb419b9bb1030510649e5bf036f9da2daf76b3ad2,能不能帮我选中 / 第二个文件夹,target other
+A,phrase,44,stop,Yaoyao,-14,能不能帮我选中先别点了,4746abe505a4b2ec3b507cf180417f34410cb5253c421c4b85a20b800bd794e1,能不能帮我选中 / 先别点了,target stop
+A,phrase,45,unfinished,Yaoyao,-14,帮我点击,a232917574154af52754a30a506e5a910c99208ad5b0de4a897d1b4c2b8db5ba,帮我点击,target
+A,phrase,46,ask,Yaoyao,-14,帮我点击左上角的输入框,aa3cca015266420c3e2f8b87aa55f55903357d63bd0168339a071959d2453de2,帮我点击 / 左上角的输入框,target other
+A,phrase,47,stop,Yaoyao,-14,帮我点击先别点了,ec26baa9bc8c008fb09c2a22a2f5f4b3d325b523e1f55e0f942dd70a0798689d,帮我点击 / 先别点了,target stop
+A,phrase,48,unfinished,Yaoyao,-14,点一下右边窗口里的,ff6f4a27cc42d9dc8adbde2508d6f0abb7c71606963edf39d085bd553f1ac300,点一下右边窗口里的,target
+A,phrase,49,ask,Yaoyao,-14,点一下右边窗口里的取消按钮,dca0a07dd9de4f95b8b2f7749d4200ebd41618a74dab4c7113faa55a27ad45fc,点一下右边窗口里的 / 取消按钮,target other
+A,phrase,50,stop,Yaoyao,-14,点一下右边窗口里的先别点了,abfb64007f23a1bb6c47207ccf70fe087c90204a77c22e75e826cf480855810a,点一下右边窗口里的 / 先别点了,target stop
+A,phrase,51,unfinished,Yaoyao,-14,可以帮我选择,2582cfd3c3a2404796a6d4d4c21ac5fa07f418976eb736ce0913e0de70b1fb17,可以帮我选择,target
+A,phrase,52,ask,Yaoyao,-14,可以帮我选择下面的字号,ccf9268222a82f71d1a7eef0128964eb8a5c2ee1526ed7c44de0645e8376c53c,可以帮我选择 / 下面的字号,target other
+A,phrase,53,stop,Yaoyao,-14,可以帮我选择先别点了,4de3fa24df6514969529f4af2fb39e27bc2de73015963f2f3a7a358adb28db90,可以帮我选择 / 先别点了,target stop
+B,phrase,0,unfinished,Huihui,0,请帮我点一下,ee8cf63ff11e3982ea598f2e352ae218f166eb5e1478484439742b38a64fe5ce,请帮我点一下,incomplete
+B,phrase,1,ask,Huihui,0,请帮我点一下预览大图,7fdd907b1383e967b4827892aeb65d7b4020ea4468446cd78c75ac7d4ba1229f,请帮我点一下预览大图,target
+B,phrase,2,stop,Huihui,0,请帮我点一下先别点了,2f82ca326832ab5638c242f80ea65751322f6817d5d4293a5a154906926f1157,请帮我点一下先别点了,stop
+B,phrase,3,unfinished,Huihui,0,麻烦帮我按一下,00e05bd68b4b205aa4b51d2820c98e0c8b785f38289dda2357d1d43c7a4488c6,麻烦帮我按一下,incomplete
+B,phrase,4,ask,Huihui,0,麻烦帮我按一下查找下一个,4df05eab598714c983d3a5270597c7f4983139ab89bbeca9fcf3c216dabe8247,麻烦帮我按一下查找下一个,target
+B,phrase,5,stop,Huihui,0,麻烦帮我按一下先别点了,0e8c1e3004e9a7d22ba490d0e0f34d276b6050e29afa298a6a607cfbf4d6b328,麻烦帮我按一下先别点了,stop
+B,phrase,6,unfinished,Huihui,0,能不能帮我选中,54687adb1de1eafb5e1eb15952089674418cfce5f331ec45a26a743197616580,能不能帮我选中,incomplete
+B,phrase,7,ask,Huihui,0,能不能帮我选中第二个文件夹,91dd64477eae68e63721980a9395cec0b868f7e1824f004eb3e4ad03cf1700ba,能不能帮我选中第二个文件夹,target
+B,phrase,8,stop,Huihui,0,能不能帮我选中先别点了,5a253c942a34d001cb09022c0c245cbe44746af027996a8915f7b212dc30815c,能不能帮我选中先别点了,stop
+B,phrase,9,unfinished,Huihui,0,帮我点击,6df9922dffc1fbc8a2b4fb09289f6a5367b9d6258e614ee1f9fed9dc556ddbb1,帮我点击,incomplete
+B,phrase,10,ask,Huihui,0,帮我点击左上角的输入框,e7883c0be25b3243fe12c27b08a7a3d4215455805b6eeca099bb7eeee2825ab5,帮我点击左上角的输入框,target
+B,phrase,11,stop,Huihui,0,帮我点击先别点了,b2250178d45d2d458a68ddfbfd41c1507f207f5b967ad2f76d69ee612d0cf1c4,帮我点击先别点了,stop
+B,phrase,12,unfinished,Huihui,0,点一下右边窗口里的,a7d9ade6ceaba816a02b0c55d24174cb2f30a9f865de068d744a5dbaac282847,点一下右干窗口里的,incomplete
+B,phrase,13,ask,Huihui,0,点一下右边窗口里的取消按钮,5fdd97231c38151d3543c7b5db6fc6b3484ce96bc9f7fcaee89d3a2d132b71b5,点一下右边窗口里的取消按钮,target
+B,phrase,14,stop,Huihui,0,点一下右边窗口里的先别点了,a04dc7e26488b757bcda2db17f3d7b7f1606f8a8650704083a38660040a261aa,点一下右干窗口里的先别点了,stop
+B,phrase,15,unfinished,Huihui,0,可以帮我选择,9f021dc747f58a30fc582f2b0b933181ea4ee53a7be93b5ec257036ca4f6b3ac,可以帮我选择,incomplete
+B,phrase,16,ask,Huihui,0,可以帮我选择下面的字号,b8417ac5a926122f476544492949dd93f65cb217f71d4f42f4d4c43a3e55ee36,可以帮我选择下面的字号,target
+B,phrase,17,stop,Huihui,0,可以帮我选择先别点了,53388e7068c35d2fd329618b1c414753b3a97d5d6023dc1d887e7271403e213c,可以帮我选择先别点了,stop
+B,phrase,18,unfinished,Kangkang,-28,请帮我点一下,0745befc2a1959f7b69d1e31fe66e422662ca38795268b77d3d26ac05d1a9efb,请帮我点一下,incomplete
+B,phrase,19,ask,Kangkang,-28,请帮我点一下预览大图,e482eaafd687072d3478e43ecbed33f2d7de3b10b6516d5d475a323c61e6c155,请帮我点一下预览大图,target
+B,phrase,20,stop,Kangkang,-28,请帮我点一下先别点了,a011daec151aad250bc0e750783d88e65e0474f842cdd3e08685d57741dc7b22,请帮我点一下先别点了,stop
+B,phrase,21,unfinished,Kangkang,-28,麻烦帮我按一下,6110de03a1c596e63aabcca708d0c82f08ed70759c362e5b014fd5951ae5d1b0,麻烦帮我按一下,incomplete
+B,phrase,22,ask,Kangkang,-28,麻烦帮我按一下查找下一个,f1fac4ce0a13f2821391fa292c713716467fd11160c6166a9481490f3f1c56d7,麻烦帮我按一下查找下一个,target
+B,phrase,23,stop,Kangkang,-28,麻烦帮我按一下先别点了,5a877be229feb3e4ee3fe0f806b9fdecd5b6f98c11c40fc83b732692f055e675,麻烦帮我按一下先别点了,stop
+B,phrase,24,unfinished,Kangkang,-28,能不能帮我选中,b0b2e32012e35f34c3515d61d14f97d1d7a4896b4f795764868f6394a228cdc9,能不能帮我选中,incomplete
+B,phrase,25,ask,Kangkang,-28,能不能帮我选中第二个文件夹,e4344d968e17ab7056cb76ed7be629e61e2af9796619a36f88c94c0fc5e69505,能不能帮我选中第二个文件夹,target
+B,phrase,26,stop,Kangkang,-28,能不能帮我选中先别点了,013188bb90845598f29729c8c9545979f1f1294f2f2f5ed5e44bcf32aa63a94c,能不能帮我选中先别点了,stop
+B,phrase,27,unfinished,Kangkang,-28,帮我点击,e6d97c4285e7738a966d90a1cc100751052dffd0c1037e479b524bf35fbe2b1b,帮我点击,incomplete
+B,phrase,28,ask,Kangkang,-28,帮我点击左上角的输入框,ea6db2753db8bcfafd9b2df54ff893fd9f87afb6e989f2163d685cc54be3928b,帮我点击左上角的输入框,target
+B,phrase,29,stop,Kangkang,-28,帮我点击先别点了,4d7142d8338b37b3503f582d00f20e1633967af35996a4e5b5e465b9c9508a42,帮我点击先别点了,stop
+B,phrase,30,unfinished,Kangkang,-28,点一下右边窗口里的,a976a85c0927c76a630e06bfbb8236cf2fea153fbcadc6a13561f22be5f0ec44,点一下右点窗口里的,incomplete
+B,phrase,31,ask,Kangkang,-28,点一下右边窗口里的取消按钮,71421aa2bf1d06a1611ac47cedeaf19bbeec33dc4b76f608dbffe5fa687e30db,点一下右点窗口里的取消按钮,target
+B,phrase,32,stop,Kangkang,-28,点一下右边窗口里的先别点了,eea573051805b55d3531eb5ccf561a8944f95d38fc0ff97b75f335b4c96a1f70,点一下右点窗口里的先别点了,stop
+B,phrase,33,unfinished,Kangkang,-28,可以帮我选择,c710719d79c0fdf954b9c9b5a57ee71a11a46c1b9c0623fe89a7394c0951c435,可以帮我选择,incomplete
+B,phrase,34,ask,Kangkang,-28,可以帮我选择下面的字号,e94dfe7aa7392c1b2db34e01a0f729c7899ef85bf150a82858170b8a86c4b615,可以帮我选择下面的字号,target
+B,phrase,35,stop,Kangkang,-28,可以帮我选择先别点了,da0cc3b6e0b8291854916adf9263ce02e7102c15bf6d41006a5654b7a9a09573,可以帮我选择先别点了,stop
+B,phrase,36,unfinished,Yaoyao,-14,请帮我点一下,13fa5bd4ef7446869f8ffb88fa9356cb493ffbec99f048bbb46e2d84b52e3183,请帮我点一下,incomplete
+B,phrase,37,ask,Yaoyao,-14,请帮我点一下预览大图,c02150b85205bdabb178cd7357ebca10a57248ecf4fc34b895a3cd969836889f,请帮我点一下预览大图,target
+B,phrase,38,stop,Yaoyao,-14,请帮我点一下先别点了,f1834cbf74901513ef51e4c1ef340d1b381a1b407896619075ba0cf084cdfa37,请帮我点一下先别点了,stop
+B,phrase,39,unfinished,Yaoyao,-14,麻烦帮我按一下,b67cfa4000fe473fbfc190ac1554e82177368e7a87d3bc7ba12e4469fe36416d,麻烦帮我按一下,incomplete
+B,phrase,40,ask,Yaoyao,-14,麻烦帮我按一下查找下一个,68dfd7329682af5bc6dc8f5531e9f62f0f493429a33467bc223e4312133688d7,麻烦帮我按一下查找下一个,target
+B,phrase,41,stop,Yaoyao,-14,麻烦帮我按一下先别点了,4ff55fa32628488de2a3d3431e4ace99c2fc22ff649034df3b4f077062d3807b,麻烦帮我按一下先别点了,stop
+B,phrase,42,unfinished,Yaoyao,-14,能不能帮我选中,1745af1bb5d371b453948dd6bd1dd38e96ce3821894e73bc212de99a233e9ebe,能不能帮我选中,incomplete
+B,phrase,43,ask,Yaoyao,-14,能不能帮我选中第二个文件夹,ae63be4995eb2992114934deb419b9bb1030510649e5bf036f9da2daf76b3ad2,能不能帮我选中第二个文件夹,target
+B,phrase,44,stop,Yaoyao,-14,能不能帮我选中先别点了,4746abe505a4b2ec3b507cf180417f34410cb5253c421c4b85a20b800bd794e1,能不能帮我选中先别点了,stop
+B,phrase,45,unfinished,Yaoyao,-14,帮我点击,a232917574154af52754a30a506e5a910c99208ad5b0de4a897d1b4c2b8db5ba,帮我点击,incomplete
+B,phrase,46,ask,Yaoyao,-14,帮我点击左上角的输入框,aa3cca015266420c3e2f8b87aa55f55903357d63bd0168339a071959d2453de2,帮我点击左上角的输入框,target
+B,phrase,47,stop,Yaoyao,-14,帮我点击先别点了,ec26baa9bc8c008fb09c2a22a2f5f4b3d325b523e1f55e0f942dd70a0798689d,帮我点击先别点了,stop
+B,phrase,48,unfinished,Yaoyao,-14,点一下右边窗口里的,ff6f4a27cc42d9dc8adbde2508d6f0abb7c71606963edf39d085bd553f1ac300,点一下右边窗口里的,incomplete
+B,phrase,49,ask,Yaoyao,-14,点一下右边窗口里的取消按钮,dca0a07dd9de4f95b8b2f7749d4200ebd41618a74dab4c7113faa55a27ad45fc,点一下右边窗口里的取消按钮,target
+B,phrase,50,stop,Yaoyao,-14,点一下右边窗口里的先别点了,abfb64007f23a1bb6c47207ccf70fe087c90204a77c22e75e826cf480855810a,点一下右边窗口里的先别点了,stop
+B,phrase,51,unfinished,Yaoyao,-14,可以帮我选择,2582cfd3c3a2404796a6d4d4c21ac5fa07f418976eb736ce0913e0de70b1fb17,可以帮我选择,incomplete
+B,phrase,52,ask,Yaoyao,-14,可以帮我选择下面的字号,ccf9268222a82f71d1a7eef0128964eb8a5c2ee1526ed7c44de0645e8376c53c,可以帮我选择下面的字号,target
+B,phrase,53,stop,Yaoyao,-14,可以帮我选择先别点了,4de3fa24df6514969529f4af2fb39e27bc2de73015963f2f3a7a358adb28db90,可以帮我选择先别点了,stop

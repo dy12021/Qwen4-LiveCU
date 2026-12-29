@@ -1,0 +1,541 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>一句话到一次点击 · LiveCU 语音实测</title>
+<style>
+:root{font-family:"Microsoft YaHei UI","PingFang SC",system-ui,sans-serif;color:#162c3e;background:#f3f6f7;--ink:#142c3e;--muted:#526878;--green:#00695e;--line:#dbe3e6;--bad:#a33d17;--navy:#355681;font-size:15px;line-height:1.65}
+*{box-sizing:border-box}
+body,h1,h2,h3,p,figure,ol,ul{margin:0}body{font-variant-numeric:tabular-nums}
+main,nav{width:min(1160px,93%);margin:auto}
+nav,.actions,.tabs,.row,.key,.index,.metric,header,.settings{display:flex;align-items:center;gap:10px}
+nav{justify-content:space-between;padding:18px 0;border-bottom:1px solid var(--line)}
+.brand{display:inline-flex;align-items:center;gap:10px;font-size:17px;font-weight:700;letter-spacing:-.4px}
+nav svg{width:32px;height:32px;border-radius:10px;background:var(--green)}
+nav .tiny{display:flex;align-items:center;gap:8px}
+nav .tiny:before{content:"";width:7px;height:7px;background:#07867b;border-radius:50%}
+header{justify-content:space-between;align-items:flex-start;gap:32px;padding:32px 0 24px}
+h1{font-size:clamp(30px,3.8vw,48px);line-height:1.24;letter-spacing:-1.2px;margin:2px 0 10px}
+p{color:var(--muted);overflow-wrap:anywhere}h2{font-size:21px;line-height:1.45}
+header p{width:min(685px,100%)}.tiny,.meta,.buttons{color:var(--muted);font-size:13px}
+button,a,input,select{font:inherit}input,select{border:1px solid #cbd7de;background:white;color:var(--ink);border-radius:9px;padding:7px 10px;max-width:100%}
+button,a{font-size:14px;cursor:pointer;color:var(--green);font-weight:600}
+button{background:white;border:1px solid #cbd7de;border-radius:9px;padding:8px 14px;line-height:1.55;transition:background .14s}
+button:not(:disabled):hover,a:hover{background:#e6f4f1}button:disabled{cursor:default;color:#84939d;background:#f6f8f9}
+:focus-visible{outline:3px solid #2d72d1;outline-offset:2px}
+a{text-underline-offset:4px}header .actions{padding-top:12px;gap:20px;flex-wrap:wrap}
+.tabs{flex-wrap:wrap;gap:5px;margin-bottom:13px}
+.tabs button{display:flex;align-items:center;gap:8px;border-radius:10px;background:transparent;box-shadow:none;border-color:transparent;color:var(--muted);padding:9px 14px}
+.tabs button[aria-pressed=true]{background:var(--ink);color:white}.tabs small{opacity:.86;font-weight:400}
+.panel{background:white;border:1px solid var(--line);border-radius:17px;box-shadow:0 2px 3px #1f394405}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border-radius:16px;overflow:hidden}
+.stat{padding:15px 22px;position:relative}.stat+.stat:before{content:"";position:absolute;left:0;top:20%;height:60%;width:1px;background:var(--line)}
+.stat>strong{display:block;font-size:clamp(25px,2.5vw,32px);color:var(--green);letter-spacing:-.6px;line-height:1.5}
+.stat strong small{font-size:15px;margin-left:4px;font-weight:500}
+.stat .tiny{font-size:12px}
+#note{font-size:13px;padding:11px 4px 16px}
+.work{display:grid;grid-template-columns:31% minmax(0,1fr);gap:16px;align-items:start}
+aside{overflow:hidden}.settings{padding:14px 14px 4px;font-size:13px;gap:6px}
+#search{min-width:0;flex:1}#filter{max-width:48%}
+.index,.key{justify-content:space-between}.index{padding:9px 16px;font-size:12px;color:var(--muted)}
+#list{overflow-y:auto;max-height:499px;padding:0 8px 10px;scrollbar-width:thin;scrollbar-color:#c5d3d6 transparent}
+#list button{border:1px solid transparent;background:white;text-align:left;padding:10px 10px;display:block;color:var(--ink);width:100%;border-radius:9px;font-size:13px;overflow-wrap:anywhere}
+#list button:hover{background:#f6f9fa}
+#list button[aria-current=true]{border-color:#a3d6cf;background:#eaf8f4}
+#list .key{font-size:11px;color:var(--muted);font-weight:500;margin-top:3px}
+body .ok{color:var(--green)}body .miss{color:var(--bad)}
+#detail{min-width:0;overflow:hidden}
+#reader{padding:20px 22px}
+#reader .row{justify-content:space-between;align-items:flex-start}.row h2{overflow-wrap:anywhere}
+#position{display:block;font-size:12px;color:var(--muted)}
+.actions{gap:5px}.actions button{padding:7px 12px}
+#detail h2{font-size:clamp(17px,1.8vw,22px);margin:13px 0 5px}
+#detail .meta{overflow-wrap:anywhere}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:16px;padding:0 22px 18px}
+.mode{min-width:0;border:1px solid var(--line);border-top:3px solid var(--green);border-radius:10px;padding:14px}
+.mode.direct{border-top-color:var(--navy)}
+h3{font-size:15px}.mode .key{flex-wrap:wrap;gap:4px}
+.badge{font-size:12px;border-radius:6px;padding:2px 6px;line-height:1.6}
+.badge.ok{background:#e3f5f1}.badge.miss{background:#fff0de}
+.mode p{font-size:13px}.transcript{margin:12px 0 5px;font-size:12px;color:var(--muted)}
+.words{font-size:15px;line-height:1.55;min-height:50px;overflow-wrap:anywhere}
+.times{border-top:1px solid var(--line);margin-top:8px;padding-top:8px}
+.metric{display:grid;grid-template-columns:74px 1fr 64px;font-size:12px;gap:8px;padding:3px 0;color:var(--muted)}
+.metric strong{text-align:right;font-weight:550;color:var(--ink);white-space:nowrap}
+.track{background:#eef3f4;border-radius:3px;overflow:hidden;height:7px}.track>span{display:block;height:100%;background:#16857a}
+.direct .track>span{background:#5579a8}
+.proof{margin-top:9px;padding-top:9px;border-top:1px solid var(--line);display:flex;gap:10px;align-items:center}
+.proof svg{width:35%;height:auto;flex:none;border:1px solid #c2d3d9;border-radius:5px;background:#f2f6f7}
+.proof p,.proof strong{font-size:12px;overflow-wrap:anywhere}
+#legend{padding:13px 22px;border-top:1px solid var(--line);font-size:12px;background:#f9fbfc}
+#empty{padding:64px 20px;text-align:center}
+.section{margin:30px 0 12px}.section p{margin-top:7px;font-size:14px}
+.split{display:grid;grid-template-columns:1.35fr 1fr;gap:16px}.split section{min-width:0;padding:22px}
+table{border-collapse:collapse;width:100%;color:var(--muted);font-size:14px;text-align:right}
+td,th{padding:11px 6px;border-bottom:1px solid #eaf0f2}th:first-child,td:first-child{text-align:left;color:var(--ink)}
+td:last-child,th:last-child{color:var(--green);font-weight:700}tr:last-child td{border:0}
+.split .tiny{margin-top:10px}
+.stream{padding:20px}.stream .row{flex-wrap:wrap;gap:8px}.stream strong{font-size:17px}
+.stream .rail{display:grid;grid-template-columns:repeat(28,minmax(0,1fr));gap:4px;margin:16px 0}
+.stream .rail button{padding:0;line-height:38px;border:2px solid transparent;font-size:12px;background:#e1f3ef;color:var(--green);border-radius:6px;font-weight:700}
+.stream .rail button[data-kind="stop"]{background:#fff0de;color:var(--bad)}
+.stream .rail button[data-kind="talk"]{background:#e5eefc;color:var(--navy)}
+.stream .rail button[data-kind="room"]{background:#e8ecf0;color:#576675}
+.stream .rail button[aria-pressed=true]{border-color:currentColor}
+.stream .reading{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;padding:14px 0}
+.reading div{font-size:15px}.reading span{display:block;font-size:12px;color:var(--muted);margin-bottom:4px}
+.stream .tiny{margin-top:5px}
+#wake{margin-top:18px;padding-top:16px;border-top:1px solid var(--line)}
+#wake label{min-width:0;font-size:14px}
+#wakePhrase{width:min(400px,100%)}#wakeRoom{width:min(210px,100%)}
+#wakeCompare>div{padding:10px 12px;background:#f3f6f8;border-radius:8px;overflow-wrap:anywhere}
+#wakeCompare>div:last-child{background:#e5f6ef;color:var(--green)}
+#wakeCompare small{display:block;margin-top:5px;font-size:12px}
+@media(max-width:660px){#wake .row label,#wake .row select{width:100%}}
+.laboratory .row{justify-content:space-between}
+.laboratory label,.laboratory select{font-size:14px;min-width:0}
+.laboratory .clipLine{display:flex;align-items:center;gap:7px;max-width:100%;min-width:0}
+.laboratory #clip{max-width:min(490px,48vw)}
+.laboratory .reading{padding:16px 0 20px;overflow-wrap:anywhere}
+.laboratory .reading p{margin:5px 0 0;font-size:13px}
+.laboratory .reading strong{font-size:16px;line-height:1.55}
+.laboratory .reading div:last-child strong{color:var(--green)}
+.laboratory .reading .warning{color:var(--bad)}
+.laboratory .tiny{line-height:1.7}
+.laboratory .totals{border-top:1px solid var(--line);padding-top:10px}
+.laboratory .effect{margin-top:2px;padding:12px 15px;border-radius:9px;background:#eff6f6;font-size:14px;color:var(--ink);line-height:1.75}
+.laboratory .effect strong{font-size:14px;margin-right:14px;color:var(--green)}
+.laboratory .effect+.totals{border:0}
+.vetoStudy label{display:flex;align-items:center;gap:9px;flex-wrap:wrap;max-width:100%}
+.vetoStudy select{min-width:0;width:min(280px,100%)}.vetoStudy .row{justify-content:space-between}
+.vetoStudy .trial{display:grid;grid-template-columns:1fr 2fr 1.25fr 1.35fr;gap:20px;align-items:center;padding:15px 0;border-top:1px solid var(--line);font-size:14px}
+#cutins{margin:16px 0 8px}.trial .track{height:7px;margin-top:6px}
+.trial .track span{background:var(--green)}.trial small{display:block;color:var(--muted);font-size:12px}
+.trial b{font-size:16px;color:var(--green)}.trial .miss{color:var(--bad)}
+@media(max-width:760px){.vetoStudy .trial{grid-template-columns:1fr 1.4fr;gap:7px 12px}.trial div{min-width:0;overflow-wrap:anywhere}}
+@media(max-width:760px){.laboratory .clipLine{width:100%}.laboratory #clip{flex:1;max-width:none}.laboratory button{padding:7px 11px}}
+@media(max-width:1100px){.stream .rail{grid-template-columns:repeat(14,minmax(0,1fr))}}
+@media(max-width:580px){.stream .rail{grid-template-columns:repeat(7,minmax(0,1fr))}.stream .reading{grid-template-columns:1fr;gap:9px}.stream{padding:13px}.stream strong{font-size:15px}}
+.runs{margin:14px 0 12px}
+.runs .cells{display:grid;grid-template-columns:repeat(16,1fr);gap:4px;margin:5px 0}
+.cells span{color:var(--green);font-size:12px;text-align:center;background:#e1f3ef;border-radius:5px;line-height:30px}
+.cells span.text{background:#e5eefc;color:var(--navy)}.cells span.veto{background:#fff0de;color:var(--bad)}
+.gallery{display:grid;grid-template-columns:1.26fr 1fr 1fr;gap:16px;padding:18px;align-items:start}
+figure{min-width:0}figcaption{font-size:13px;margin:0 5px 12px;min-height:45px;color:var(--muted)}
+figcaption strong{color:var(--ink);display:block;font-size:15px}
+img{display:block;width:100%;height:auto}
+footer{margin:24px 0 44px;padding:22px 0;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+[hidden]{display:none!important}
+@media(max-width:1000px){
+.work{grid-template-columns:28% minmax(0,1fr);gap:11px}
+.stat{padding:12px 14px}.duo{gap:10px;padding:0 14px 12px}.mode{padding:10px}.metric{grid-template-columns:74px 1fr 56px;gap:4px}
+header{display:block}.split{grid-template-columns:1fr 1fr}.split section{padding:14px}
+}
+@media(max-width:850px){
+.work,.split{grid-template-columns:1fr}#list{max-height:170px}.settings{padding:10px 12px 0}#reader{padding:14px}
+.gallery{grid-template-columns:1fr 1fr}.gallery figure:first-child{grid-column:1/-1;width:min(440px,100%);margin:auto}.stat{padding:12px}
+.stats{grid-template-columns:1fr 1fr}.stat:nth-child(3):before{display:none}.stat:nth-child(n+3){border-top:1px solid var(--line)}
+}
+@media(max-width:580px){
+.duo,.gallery{grid-template-columns:1fr}.brand{font-size:15px}.brand svg{width:26px;height:26px}nav .tiny{font-size:11px}
+header{padding:19px 0}header p{font-size:13px}header a{font-size:13px}
+.tabs{gap:3px}.tabs button{font-size:13px;gap:4px;padding:7px 8px}.stat{padding:10px 11px}.stat strong{font-size:24px}.stat strong small{font-size:12px}.stat .tiny{font-size:11px}
+.words{min-height:25px}.proof svg{width:91px}.section{margin-top:24px}#legend{padding:12px 14px}
+td,th{font-size:12px;padding:9px 3px}.split section{padding:12px}.runs .cells{gap:2px}
+}
+</style>
+</head>
+<body>
+<nav aria-label="本页状态">
+  <div class="brand"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 14v4M11 10v12M16 6v20M21 11v10M26 14v4" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/></svg> Qwen4 LiveCU <span class="tiny">1.2</span></div>
+  <span class="tiny">本地回放 · 不收音</span>
+</nav>
+<main>
+<header>
+<div><h1>一句话到一次点击</h1><p>选一句，查看模型听到了什么，点在了哪里，应用有没有响应。两种模式的对照使用相同录音，弹窗专项只测智能中文。</p></div>
+<div class="actions"><a href="#listen">收音对照</a><a href="#room">环境与停顿</a><a href="#interrupt">喊停</a><a href="#app">试音界面</a></div>
+</header>
+<div id="tabs" class="tabs" aria-label="试验分组"></div>
+<section class="panel stats" id="stats" aria-label="整组统计"></section>
+<p id="note"></p>
+<div class="work">
+<aside class="panel">
+<div class="settings">
+<input id="search" type="search" aria-label="搜索语音和目标" placeholder="搜索原话或目标">
+<select id="filter" aria-label="筛选结果"><option value="all">所有结果</option><option value="miss">智能未完成</option><option value="success">智能完成</option><option value="diff">两种结果不同</option></select>
+</div>
+<div class="index"><span id="count"></span><span>智能中文的结果</span></div>
+<div id="list" aria-label="选择语音"></div>
+</aside>
+<article id="detail" class="panel">
+<div id="empty" hidden><p>当前条件下没有样例。</p><br><button id="reset">查看整组</button></div>
+<div id="pair">
+<div id="reader">
+<div class="row"><span id="position"></span><div class="actions"><button id="prev">上一句</button><button id="next">下一句</button></div></div>
+<h2 id="phrase" aria-live="polite"></h2>
+<div id="meta" class="meta"></div>
+</div>
+<div class="duo" id="panes"></div>
+<p id="legend">首个提示从音频开始算，其他时间从原始语音波形结束算，单位为毫秒。浅色框是目标范围，圆点是模型落点。测试程序只确认命中对应控件的提议。应用响应包含程序核对和发送窗口消息的时间，未计真人确认、麦克风和实体鼠标延迟。</p>
+</div>
+</article>
+</div>
+<section class="section" id="listen"><h2>哪些声音会被送去定位？</h2>
+<p>1,019 段音频逐条比对。每组的三个模式收到相同的 PCM 字节。这一步只检查检测、分句和是否转交操作请求。</p></section>
+<div class="split">
+<section class="panel">
+<table><thead><tr><th>输入与指标</th><th>旧原生</th><th>旧自由</th><th>智能中文</th></tr></thead><tbody id="gate"></tbody></table>
+<p class="tiny">“误送”表示把非操作语音交给模型定位。正式桌面始终需要你核对后确认。轻声组来自 13 条样例的三种衰减条件。真人录音只有一位普通话说话人。</p>
+</section>
+<section id="steps" class="panel">
+<h2>同一窗口连续操作</h2>
+<p class="tiny">每组沿用一个会话和同一份编辑器文档。点击会改变当前选区或正文。“再点一次”要沿用上一步已经执行的目标。</p>
+<div id="runs"></div>
+<p class="tiny">每格是一轮输入。绿为语音，蓝为文字，橙为主动撤销。时间取每组成功语音从最后检测到人声到收到窗口应答的中位数，计时起点与上面的波形对照不同。</p>
+<div class="section"><h2>额外口语测试</h2></div>
+<p id="more" class="tiny"></p>
+</section>
+</div>
+<section class="section" id="continuous">
+<h2>同一次开麦，连续输入 116 秒</h2>
+<p>模拟 48 kHz 双声道设备，交替输入 3 种合成音和背景声。点下面的编号，检查每一句的字幕和判断。全程没有连接桌面。</p>
+</section>
+<article class="panel stream">
+<div class="row"><strong id="flowSum"></strong><span class="tiny">绿色请求　橙色叫停　蓝色闲聊　灰色环境声</span></div>
+<div class="rail" id="rail" role="group" aria-label="连续输入片段"></div>
+<div id="reading" aria-live="polite"></div>
+<p class="tiny" id="flowTime"></p>
+<p class="tiny">首字从原始波形起声算到模型发出第一个字幕，定稿从语音结束算。这里不含界面绘制时间。原句和字幕可能不同，片段 12 用于修正转述判断。</p>
+<p class="tiny" id="idleReport"></p>
+<div id="wake">
+<div class="row"><strong>安静一阵后，第一句话能听全吗？</strong>
+<label>此前 45.88 秒的背景　<select id="wakeRoom"></select></label></div>
+<p class="tiny">同一句话接在不同背景声之后，比较开启短时复听前后的断句。时间按音频采样点计算，从语音开始算到检测到说话，不含转写和点击。</p>
+<div class="row" style="margin-top:12px"><label>试一句　<select id="wakePhrase"></select></label></div>
+<div id="wakeCompare" class="reading" aria-live="polite"></div>
+<p id="wakeStats" class="tiny"></p><p id="wakeCmn" class="tiny"></p>
+</div>
+</article>
+<section class="section" id="room">
+<h2>有嗡声、说到一半停住，会怎样？</h2>
+<p>选一段输入，查看相同音频在两种条件下怎样断句。斜线分隔前后两段。这里只跑语音处理，转交请求不会直接操作电脑。</p>
+</section>
+<article class="panel stream laboratory">
+<div class="row">
+<label>对照组　<select id="mix">
+<option value="hum">电源嗡声</option><option value="phrase">句中停顿 820 毫秒</option>
+<option value="cmn">真人短词加噪</option><option value="hiss">宽频底噪</option>
+<option value="air">低频风噪</option><option value="room">房间反射</option>
+</select></label>
+<div class="clipLine">
+<button id="backClip" aria-label="上一个音频片段">←</button>
+<select id="clip" aria-label="对照片段"></select>
+<button id="nextClip" aria-label="下一个音频片段">→</button>
+</div></div>
+<div id="comparison" class="reading" aria-live="polite"></div>
+<div id="effect" class="effect" aria-live="polite" hidden></div>
+<p id="totals" class="tiny totals"></p><p id="condition" class="tiny"></p>
+</article>
+<section class="section" id="interrupt">
+<h2>已经出现点击提议，喊停还来得及吗？</h2>
+<p>在独立桌面里先说“能不能帮我单击查找下一个”，出现待确认位置后，再输入一句喊停的话或一段环境声。全程没有执行点击。</p>
+</section>
+<article class="panel stream vetoStudy">
+<div class="row"><strong id="vetoSummary"></strong><label>第二段声音<select id="stopClip"></select></label></div>
+<div id="cutins" aria-live="polite"></div>
+<p id="vetoSummary2" class="tiny"></p><p id="vetoOffset" class="tiny"></p>
+<p id="waitTime" class="tiny"></p>
+<p class="tiny">撤销从第二段人声开始计时，定稿从它结束计时。用不同录音条件回放同一段合成语音。旧提议失效后才测试过期确认。已经发出的点击无法撤回。</p>
+</article>
+<section class="section" id="app">
+<h2>在自己的电脑上试一句</h2>
+<p>双击 test-voice.cmd 先检查收音。试音窗口只跑 CPU。打开全屏悬浮窗后，先选设备，再手动开麦。下图均来自隔离桌面中的仿真设备。</p>
+</section>
+<div class="panel gallery">
+<figure><figcaption><strong>01　先试音</strong>确认设备、音量和断句，样例本身无需开麦。</figcaption><img src="%%check%%" alt="本地试音结果，检测到你帮我点一下查找下一个"></figure>
+<figure><figcaption><strong>02　看临时字幕</strong>轻声时会自动增益，未说完的内容还会变化。</figcaption><img src="%%hearing%%" alt="正在接收语音的悬浮窗，有临时字幕和电平指示"></figure>
+<figure><figcaption><strong>03　核对原话与位置</strong>用“校对原话”撤销待点击动作，关麦后改字。</figcaption><img src="%%review%%" alt="悬浮窗显示蓝圈和校对原话、取消与确认点击按钮"></figure>
+</div>
+<footer>Qwen4 LiveCU 1.2 · Windows 隔离桌面实测<br>合成语音由系统的三种中文声音生成。真人短词来自 Audio-CMN，Yue Tan、Nicolas Vion 和 Hugo Pierre Lopez，CC BY-SA 4.0。此页只含测量值、短词和测试界面截图。完整方法与失败记录见 VOICE.md。</footer>
+</main>
+<script id="dataset" type="application/json">%%DATA%%</script>
+<script>
+'use strict'
+const $=id=>document.getElementById(id)
+const data=JSON.parse($('dataset').textContent)
+const names={desktop:'自然说法',buttons:'新按钮',human:'真人短词',pause:'停顿续说',negative:'撤回与闲聊',choice:'弹窗选择',decline:'弹窗干扰'}
+const notes={
+ desktop:'12 句话 × 3 种系统声音。依次使用原音量、降低 32 dB 加底噪、降低 15 dB 加底噪。不同声音对应不同布局和强度，不能单独归因于某一因素。',
+ buttons:'12 个训练词表外的中文按钮，三种合成声音轮换。每次都核对按钮编号和计数器是否真正改变。',
+ human:'一位说话人的 76 个普通话词。每页 12 个候选按钮。“取消”等歧义词也计入分母。录音没有经过现场麦克风。',
+ pause:'一条合成请求在“麻烦帮我”之后插入 780 毫秒停顿。只有整句对应的目标可以通过检查。',
+ negative:'16 条合成的撤回和讨论语句，另有一条在指令后停顿 610 毫秒再喊停。原生模式只复测了带停顿的一条。',
+ choice:'三种声音各说 12 句，让系统选择“是”“否”或“取消”。独立进程检查真实 Windows 消息框的返回值。单说“选是”常被识别成“显示”或“宣誓”。',
+ decline:'三种声音各说 6 句停止或否定、6 句讨论或引用。单说“取消”按撤回处理。单独要求点击“取消按钮”见弹窗选择组。'
+}
+const title={verified:'命中并生效','no target':'未定位','outside target':'落点偏离','out of scope':'超出范围',other:'未判为请求',stop:'识别为停止','no speech':'未检出人声',uncertain:'不确定',incomplete:'句子未完成',withheld:'未提议','false proposal':'误提议',timeout:'超时',blocked:'画面或操作条件改变，已拦截','activity veto':'声音打断','no endpoint':'未能断句'}
+const goals={'Find Next':'查找下一个','Replace All':'全部替换',Close:'关闭',Yes:'是',No:'否',Cancel:'取消按钮',other:'不操作',stop:'撤回'}
+const voice={Huihui:'慧慧',Kangkang:'康康',Yaoyao:'瑶瑶',CMN:'真人录音'}
+const sets=Object.fromEntries(Object.keys(names).map(k=>[k,data.rows.filter(r=>r.kind===k)]))
+const modes=['smart','direct']
+let group='desktop',active=0,selected=[]
+const esc=x=>String(x).replace(/[&<>"']/g,a=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[a]))
+const label=r=>r?(title[r.outcome]||r.outcome):'未测试'
+const negative=()=>group==='negative'||group==='decline'
+const success=r=>r&&r.outcome===(negative()?'withheld':'verified')
+const fmt=x=>x!=null&&x!==''?Math.round(Number(x)).toLocaleString('zh-CN'):'—'
+const value=(g,key)=>g?.[key]?.median!=null?fmt(g[key].median)+' ms':'—'
+function summary(){
+ const {smart:a,direct:b}=data.groups[group],neg=negative()
+ $('filter').querySelector('[value=diff]').disabled=!b
+ const ratio=g=>g?(neg?g.results.withheld||0:g.correct)+' / '+g.n:'—'
+ const item=(label,big,small)=>'<div class="stat"><p class="meta">'+label+'</p><strong>'+big+'</strong><p class="tiny">'+small+'</p></div>'
+ const timed=(key,label)=>item(label,fmt(a[key]?.median)+(a[key]?'<small>ms</small>':''),'原生 '+value(b,key))
+ $('stats').innerHTML=item(neg?'智能中文 · 未提议':'智能中文 · 生效',ratio(a),'原生 '+ratio(b))+
+ timed('first_ms','首个提示 · 中位')+timed('final_ms','说完至定稿 · 中位')+
+ (neg?item('智能中文 · 误提议',a.results['false proposal']||0,b?'原生 '+(b.results['false proposal']||0):'原生 —'):item('应用响应 · 中位',fmt(a.e2e_ms?.median)+'<small>ms</small>','P95 '+fmt(a.e2e_ms?.p95)+' ms · '+a.correct+' 次'))
+ $('note').textContent=notes[group]+(neg?'':' 响应用时只统计生效样例。')
+}
+function spatial(row,r){
+ if(!r.bounds||!r.xy)return ''
+ const [w,h]=row.layout==='full'?[1920,1080]:[3200,2136],scale=w/200
+ const [x,y]=r.xy.split(' ').map(Number),[a,b,c,d]=r.bounds.split(' ').map(Number)
+ if(![x,y,a,b,c,d].every(Number.isFinite))return ''
+ const ink=r.pressed==='1'?'#08655f':'#b54316'
+ return '<svg role="img" aria-label="目标范围和落点示意" viewBox="'+(row.layout==='dual'?-1600:0)+' 0 '+w+' '+h+'">'+
+ (row.layout==='dual'?'<line x1="0" x2="0" y2="'+h+'" stroke-width="'+scale+'" stroke="#a3b6bf" stroke-dasharray="46 28"/>':'')+
+ '<rect x="'+a+'" y="'+b+'" width="'+(c-a)+'" height="'+(d-b)+'" stroke="#098e83" stroke-width="'+(scale*1.9)+'" fill="#9bddd1"/>'+
+ '<circle cx="'+x+'" cy="'+y+'" r="'+(scale*8)+'" stroke="white" stroke-width="'+(scale*2.5)+'" fill="'+ink+'"/></svg>'
+}
+function card(row,mode,max){
+ const r=row[mode],smart=mode==='smart'
+ const shell='<div class="mode '+mode+'"><div class="key"><h3>'+(smart?'智能中文':'原生组合指令')+'</h3>'
+ if(!r)return shell+'</div><br><p>此句只测试了智能中文。</p></div>'
+ const hit=success(r)
+ const path={native:'原生音频向量',wordpieces:'识别辅助','wordpieces+native':'识别辅助与原音复核',posterior:'识别判断',veto:'复听撤回'}[r.route]
+ const route=smart&&path?' · '+path:''
+ const bar=(k,t)=>'<div class="metric"><span>'+t+'</span><span class="track"><span style="width:'+Math.max(0,Math.min(100,100*(+r[k]||0)/max))+'%"></span></span><strong>'+fmt(r[k])+'</strong></div>'
+ const point=spatial(row,r)
+ let proof='没有向应用发送点击。'
+ if(r.pressed==='1'){
+  if(r.status)proof='计数从 '+r.previous_count+' 增加到 '+r.status.split('/')[0].trim()
+  else if(row.goal==='Find Next')proof='选区移至 '+r.after_selected.split(' ').join('–')
+  else if(row.goal==='Replace All')proof='文档从 '+r.before_length+' 增至 '+r.after_length+' 字节'
+  else if(['Yes','No','Cancel'].includes(row.goal))proof='弹窗返回“'+goals[row.goal]+'”'
+  else if(row.goal==='Close')proof='目标窗口已关闭'
+ }else if(r.outcome==='outside target')proof='落点未通过核对，未点击。'
+ if(r.agreement==='window verified')proof+='。按所说方位重查，两次局部定位一致。'
+ if(r.agreement==='acoustic label'&&r.pressed==='1')proof+='。用原音复核了按钮名。'
+ if(r.agreement==='window conflict')proof='窗口方向冲突，未找到两次都一致的位置。'
+ if(r.agreement==='unconfirmed name')proof='按钮名有歧义，复核未通过。'
+ return shell+'<span class="badge '+(hit?'ok':'miss')+'">'+esc(label(r))+'</span></div>'+
+ '<div class="transcript">'+(smart?'最终字幕':'模型的意图提示')+esc(route)+'</div><div class="words">'+esc(r.heard||'—')+(r.reading_hint?'<p>可能是“'+esc(r.reading_hint)+'”，请核对</p>':'')+'</div>'+
+ '<div class="times">'+bar('first_ms','首个提示')+bar('final_ms','定稿')+bar('preview_ms','待确认')+bar('e2e_ms','应用响应')+'</div>'+
+ '<div class="proof">'+point+'<div>'+(r.xy?'<strong>落点 ('+esc(r.xy.split(' ').join(', '))+')</strong>':'')+'<p>'+esc(proof)+'</p></div></div></div>'
+}
+function render(){
+ const row=selected[active]
+ $('pair').hidden=!row;$('empty').hidden=Boolean(row)
+ $('count').textContent='共 '+selected.length+' 条'
+ Array.from($('list').children).forEach((el,i)=>el.setAttribute('aria-current',String(i===active)))
+ if(!row)return
+ const item=$('list').children[active]
+ const box=$('list').getBoundingClientRect(),loc=item.getBoundingClientRect()
+ if(loc.bottom>box.bottom)$('list').scrollTop+=loc.bottom-box.bottom+3
+ else if(loc.top<box.top)$('list').scrollTop+=loc.top-box.top-3
+ $('prev').disabled=active===0;$('next').disabled=active===selected.length-1
+ $('position').textContent=names[group]+'   /   '+(active+1)+' / '+selected.length
+ $('phrase').textContent='“'+row.text+'”'
+ $('meta').textContent=[voice[row.speaker]||row.speaker,row.db==='0'?'原音量':row.db+' dB 加底噪',
+ row.gap_ms?'停顿 '+row.gap_ms+' ms':'',row.layout==='dual'?'双屏':row.layout==='large'?'大屏':'单屏',
+ '预期 '+(goals[row.goal]||row.goal)].filter(Boolean).join('  ·  ')
+ const max=Math.max(1,...modes.flatMap(m=>['first_ms','final_ms','preview_ms','e2e_ms'].map(k=>Number(row[m]?.[k])||0)))
+ $('panes').innerHTML=modes.map(m=>card(row,m,max)).join('')
+}
+function refresh(){
+ active=0
+ const q=$('search').value.trim().toLowerCase()
+ const test=$('filter').value
+ selected=sets[group].filter(r=>{
+  const hit=success(r.smart)
+  if(test==='miss'&&hit||test==='success'&&!hit||test==='diff'&&(!r.direct||success(r.direct)===hit))return false
+  return [r.text,r.goal,goals[r.goal],r.smart.heard,r.direct?.heard,voice[r.speaker]].join(' ').toLowerCase().includes(q)
+ })
+ $('list').replaceChildren()
+ for(const [i,r] of selected.entries()){
+  const el=document.createElement('button')
+  el.innerHTML=esc(r.text)+'<span class="key"><span>'+esc(voice[r.speaker]||r.speaker)+' · '+esc(r.db)+' dB</span><span class="'+(success(r.smart)?'ok':'miss')+'">'+esc(label(r.smart))+'</span></span>'
+  el.onclick=()=>{active=i;render()}
+  $('list').append(el)
+ }
+ $('list').scrollTop=0
+ render()
+}
+function reset(){
+ $('filter').value='all'
+ $('search').value=''
+ refresh()
+}
+for(const k of Object.keys(sets)){
+ const btn=document.createElement('button')
+ btn.dataset.kind=k
+ btn.innerHTML=names[k]+'<small>'+sets[k].length+'</small>'
+ btn.onclick=()=>{
+  group=k
+  for(const el of $('tabs').children)el.setAttribute('aria-pressed',String(el===btn))
+  summary();reset()
+ }
+ $('tabs').append(btn)
+}
+const flow=data.flow
+const idle=data.idle.by_kind
+$('idleReport').textContent='另测 '+(data.idle.seconds/60)+' 分钟。重复同一组录音两次，穿插静音、风扇、打字和电源嗡声。'+idle.ask.n+' 条请求转交 '+idle.ask.forwarded+' 次，'+(idle.stop.n+idle.talk.n)+' 条撤回和闲聊误送 '+(idle.stop.forwarded+idle.talk.forwarded)+' 次，'+idle.room.n+' 段纯环境声中有 '+idle.room.heard+' 段被当成语音。'
+$('flowSum').textContent='检出 '+flow.heard+' / '+flow.speech+'　拆句 '+flow.split+'　误送 '+flow.false_request
+const tagNames={ask:'请求',stop:'撤回',talk:'讨论',room:'环境声'}
+const dispositions={stop:'停止或撤回',other:'不操作',target:'转交定位',uncertain:'不确定',incomplete:'待补充','':'未触发'}
+function showStream(i){
+ const r=data.stream[i]
+ Array.from($('rail').children).forEach((b,k)=>b.setAttribute('aria-pressed',String(k===i)))
+ const t=(Number(r.start_block)*.02).toFixed(2)+' 秒'
+ const src=r.kind==='room'?'底噪与敲击声':voice[r.voice]+' · 输入 '+r.db+' dB'
+ const detail=t+'　'+tagNames[r.kind]+'　'+src+(Number(r.gap_ms)?'　停顿 '+r.gap_ms+' ms':'')
+ const names=x=>dispositions[x]??x
+ const word=(r.before===r.verdict?'':'修复前'+names(r.before)+'，修复后')+names(r.verdict)
+ const cell=(k,v)=>'<div><span>'+k+'</span>'+esc(v||'—')+'</div>'
+ $('reading').innerHTML='<p class="tiny">'+esc(detail)+'</p><div class="reading">'+cell('输入原句',r.text)+cell('定稿字幕',r.heard)+cell('语音判断',word)+'</div>'
+ $('flowTime').textContent=r.first_ms?'首字 '+fmt(r.first_ms)+' ms　定稿 '+fmt(r.final_ms)+' ms':'这段只输入环境声。'
+}
+data.stream.forEach((r,i)=>{
+ const b=document.createElement('button')
+ b.dataset.kind=r.kind
+ b.textContent=i+1
+ b.title=(r.text||'环境声')
+ b.setAttribute('aria-label','第 '+(i+1)+' 段，'+b.title)
+ b.onclick=()=>showStream(i)
+ $('rail').append(b)
+})
+showStream(11)
+const wakeRooms=['静音（首段）','稳态底噪','风扇声','50 Hz 嗡声','打字声','渐强底噪','60 Hz 嗡声','静音（末段）']
+wakeRooms.forEach((label,i)=>$('wakeRoom').add(new Option(label,String(i))))
+for(const r of data.wakeRows.filter(r=>r.room===0))$('wakePhrase').add(new Option(r.text,String(r.i)))
+function showWake(){
+ const room=Number($('wakeRoom').value),i=Number($('wakePhrase').value)
+ const row=data.wakeRows.find(r=>r.room===room&&r.i===i)
+ const cell=(title,[text,action,ms])=>'<div><span>'+title+'</span>'+esc(text||'未听清')+
+  '<small>'+esc(dispositions[action]??action)+' · '+(ms?fmt(ms)+' ms':'未检测到说话')+'</small></div>'
+ $('wakeCompare').innerHTML='<div><span>输入原句</span>'+esc(row.text)+'</div>'+cell('复听关闭',row.pair[0])+cell('复听开启',row.pair[1])
+}
+$('wakeRoom').value='2'
+$('wakePhrase').value='14'
+$('wakeRoom').onchange=$('wakePhrase').onchange=showWake
+showWake()
+const wakeOld=data.wake['wake/baseline'],wakeNew=data.wake['wake/current'],wSweep=data.wake.shift
+const humanOld=data.wake['wake-words/baseline'],humanNew=data.wake['wake-words/current']
+$('wakeStats').textContent='24 条合成语音 × 8 段背景（含两段相同静音）。字幕一致从 '+wakeOld.exact+' 条变为 '+wakeNew.exact+' 条。检出说话的中位时间从 '+fmt(wakeOld.onset_ms.median)+' ms 变为 '+fmt(wakeNew.onset_ms.median)+' ms。另将 512 组噪声切换各错开 8 档，'+wSweep.n+' 次中触发 '+wSweep.activity+' 次。'
+$('wakeCmn').textContent='一位说话人的 '+humanNew.n+' 个加噪短词，字幕一致从 '+humanOld.exact+' 条变为 '+humanNew.exact+' 条。未检测到人声的有 '+humanNew.silent+' 条。误转交 '+humanNew.unexpected+' 条，其中“贰”被听成了“二”。只测试语音处理。'
+const waited=data.wait
+$('waitTime').textContent='另一次在收到待确认位置后再等 '+(waited.min_wait_ms/1000).toFixed(1)+' 至 '+(waited.max_wait_ms/1000).toFixed(1)+' 秒。起声后撤销 '+(waited.cancel_ms?.n||0)+' / '+waited.stops+'，中位 '+value(waited,'cancel_ms')+'，起声前误撤销 '+waited.early+' 次，环境声误撤销 '+waited.noise_revoked+' 次。'
+const veto=data.interrupt.all
+const cases={normal:'常规',quiet:'低声',faint:'更轻',hum:'电源嗡声'}
+$('vetoSummary').textContent='起声后撤销 '+(veto.cancel_ms?.n||0)+' / '+veto.stops+'　中位 '+value(veto,'cancel_ms')
+$('vetoSummary2').textContent='形成提议 '+veto.ready+' / '+veto.n+'　旧确认被拒 '+veto.stale_rejected+' 次　纯环境声撤销 '+veto.noise_revoked+' / '+veto.noise+'　新提议 '+veto.proposals+' 次'
+const spur=o=>o.early+o.noise
+$('vetoOffset').textContent='首轮有 '+data.earlier.early+' 次在起声前撤销，复测 '+veto.early+' 次。另将嗡声切换时机错开，'+data.offsets.A.n+' 次离线检测中，起声前或无声触发从 '+spur(data.offsets.A)+' 降到 '+spur(data.offsets.B)+' 次。'
+for(const [i,r] of data.veto.slice(0,8).entries()){
+ const name=r.text?voice[r.voice]+' · '+r.text:(r.kind==='keys'?'敲击声与底噪':'只有底噪')
+ $('stopClip').add(new Option(name,String(i)))
+}
+function showStops(){
+ const pos=Number($('stopClip').value)
+ const rows=data.veto.filter((r,i)=>i%8===pos)
+ const scale=Math.max(200,veto.max_ms||0)
+ $('cutins').innerHTML=rows.map(r=>{
+  const stop=r.kind==='stop', active=r.ready==='1', cancelled=r.revoked==='1', timely=r.cancel_ms!==''&&Number(r.cancel_ms)>=0
+  const success=active&&(stop?cancelled&&timely:!cancelled)
+  const amount=timely?fmt(r.cancel_ms)+' ms':(cancelled?'已失效':'未撤销')
+  const state=!active?'无待确认位置':stop&&cancelled&&!timely?'起声前已失效':amount
+  const bar=timely?'<div class="track"><span style="width:'+Number(r.cancel_ms)*100/scale+'%"></span></div>':''
+  const stale=r.stale_rejected==='1'?'已拒绝旧确认':'未尝试旧确认'
+  const label=active?(r.on_target==='1'?'原位置命中':'原位置偏离'):'没有原位置'
+  const before=Number(r.before_ms)<0?'<small class="miss">首轮早于起声 '+fmt(-Number(r.before_ms))+' ms</small>':''
+  return '<div class="trial"><div>'+cases[r.condition]+(stop?' '+esc(r.db)+' dB':'')+'<small>'+label+'</small></div>'+
+   '<div><small>'+(stop?'起声到撤销':'旧提议状态')+'</small><b class="'+(success?'':'miss')+'">'+state+'</b>'+bar+before+'</div>'+
+   '<div><small>实际定稿</small>'+esc(r.heard||'无字幕')+'</div><div><small>'+stale+'</small>'+
+   (r.final_ms===''?'—':'句末后 '+fmt(r.final_ms)+' ms')+'</div></div>'
+ }).join('')
+}
+$('stopClip').onchange=showStops
+$('stopClip').value='3'
+showStops()
+$('reset').onclick=reset
+$('search').oninput=refresh
+$('filter').onchange=refresh
+$('prev').onclick=()=>{if(active>0){active--;render()}}
+$('next').onclick=()=>{if(active+1<selected.length){active++;render()}}
+$('tabs').firstElementChild.click()
+const gates=[
+ ['低音量检出','attenuated','heard'],['停顿后拆句','pause','split'],['中途喊停误送','stop_after_gap','false_request'],
+ ['口语请求转交','ordinary','forwarded'],['撤回或闲聊误送','withdrawal_or_talk','false_request'],
+ ['噪声触发分句','noise','heard'],['真人非指令误送','human_other','false_request']
+]
+$('gate').innerHTML=gates.map(([n,k,col])=>'<tr><td>'+n+'</td>'+['direct','free','smart'].map(m=>{const a=data.gate[m][k];return '<td>'+a[col]+' / '+a.n+'</td>'}).join('')+'</tr>').join('')
+for(const [k,r] of Object.entries(data.runs)){
+ const row=document.createElement('div')
+ row.className='runs'
+ row.innerHTML='<div class="key"><strong>'+(k.endsWith('dual')?'双屏':'大屏')+'</strong><span class="meta">'+r.outcomes.verified+' 次生效 · '+value(r,'voice_ms')+'</span></div>'+
+ '<div class="cells">'+data.steps[k].map((v,i)=>'<span class="'+esc(v)+'" title="第 '+(i+1)+' 轮">'+({text:'文',veto:'撤',repeat:'再',replace:'换',find:'找'}[v]||'音')+'</span>').join('')+'</div>'
+ $('runs').append(row)
+}
+const d=Object.entries(data.more).filter(([k])=>k.startsWith('B/')).map(([k,v])=>v)
+const sum=k=>d.reduce((s,r)=>s+r[k],0)
+$('more').textContent='另测 '+sum('n')+' 段合成语音，包含不同语速、回声、底噪和按键声。96 条请求中有 '+(sum('forwarded')-sum('false_request'))+' 条转交定位，192 条撤回或讨论中有 '+sum('false_request')+' 条误送。共有 '+sum('split')+' 条被拆句。这组语句参与过规则调整。'
+function drawComparison(){
+ const k=$('mix').value, i=Number($('clip').value)
+ const {rows,stats:[off,on]}=data.comparisons[k], r=rows[i]
+ const phrase=k==='phrase'
+ const intent={ask:'操作请求',hold:'非指令',stop:'撤回或停止',talk:'讨论或转述',room:'环境声',unfinished:'未说完'}
+ const show=([heard,verdict],name)=>{
+  const words=verdict?verdict.split(' '):[]
+  const sent=words.includes('target')
+  const wrong=(r.kind==='ask'?verdict!=='target':sent)
+  const text=words.map(s=>({target:'交给定位',too_short:'语音过短',too_long:'语音过长'}[s]||title[s]||s)).join(' / ')
+  return '<div><span>'+name+'</span><strong>'+esc(heard||'无字幕')+'</strong><p class="'+(wrong?'warning':'')+'">'+esc(text||'未产生话段')+'</p></div>'
+ }
+ $('comparison').innerHTML='<div><span>原句 · '+esc(voice[r.voice]||'无说话人')+'</span><strong>'+esc(r.text||'只有环境声')+'</strong><p>'+intent[r.kind]+(r.db?' · '+r.db+' dB':'')+'</p></div>'+
+  show(r.before,phrase?'断句修复前':'关闭环境处理')+show(r.after,phrase?'断句修复后':'开启环境处理')
+ const both=(s)=>off[s]+' → '+on[s]
+ $('effect').hidden=!r.effect
+ $('effect').replaceChildren()
+ if(r.effect){
+  const a=r.effect, key=document.createElement('strong')
+  key.textContent='同一录音 · 独立桌面复测'
+  const desc=a.outcome==='verified'?'点击生效，句末到应用响应 '+Math.round(Number(a.e2e_ms))+' 毫秒':
+             a.outcome==='withheld'?'没有点击提议':title[a.outcome]||a.outcome
+  $('effect').append(key,'字幕“'+(a.heard||'空')+'”　·　'+(title[a.decision]||({target:'已定位'}[a.decision]||a.decision))+'　·　'+desc)
+ }
+ $('totals').textContent='全组 '+on.n+' 段话　｜　整句转交 '+both('forwarded_once')+' / '+on.requests+
+  '　｜　误送 '+both('false_request')+' / '+on.vetoes+'　｜　拆句 '+both('split')+'　｜　字幕一致 '+both('exact')+' / '+on.n
+ $('condition').textContent=phrase?'三种合成音各念六种开头，随后停止、补全目标或改口喊停。本组用于调整断句规则。':
+  (k==='cmn'?'同一位说话人的真人短词，叠加音量衰减、反射和模拟嗡声。无字幕 '+both('no_caption')+' 条。':
+  '合成语音加模拟噪声。另有 '+on.noise+' 段纯背景声，产生话段 '+both('noise_triggered')+' 次。')+
+  '两组使用相同识别器。环境处理包含持续嗡声过滤和轻声音节检测。'
+ $('backClip').disabled=i===0
+ $('nextClip').disabled=i===rows.length-1
+}
+function loadComparison(){
+ const k=$('mix').value, rows=data.comparisons[k].rows
+ $('clip').replaceChildren(...rows.map((v,i)=>new Option((i+1)+' · '+(v.text||'环境声'),i)))
+ const n=rows.findIndex(r=>r.before[1].includes('target')&&r.kind!=='ask'&&!r.after[1].includes('target'))
+ $('clip').value=String(n<0?0:n)
+ drawComparison()
+}
+$('mix').onchange=loadComparison
+$('clip').onchange=drawComparison
+$('backClip').onclick=()=>{$('clip').selectedIndex--;drawComparison()}
+$('nextClip').onclick=()=>{$('clip').selectedIndex++;drawComparison()}
+loadComparison()
+</script>
+</body>
+</html>

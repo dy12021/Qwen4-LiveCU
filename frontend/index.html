@@ -22,7 +22,7 @@
     </header>
     <div id="intro" hidden>
       <div class="introGrid">
-        <div class="introText"><h1>让 Qwen 帮你点一下</h1><p>先用练习文档试试「查找下一个」。</p></div>
+        <div class="introText"><h1>从整个桌面开始</h1><p>跨窗口操作，点击前先核对位置。</p></div>
         <svg class="illustration" viewBox="0 0 125 100" fill="none" aria-hidden="true">
           <rect x="18" y="23" width="79" height="54" rx="9" fill="var(--pale)" stroke="var(--line)" transform="rotate(-12 18 23)"/>
           <rect x="26" y="25" width="83" height="55" rx="10" fill="var(--paper)" stroke="var(--line)" stroke-width="1.4"/>
@@ -33,13 +33,16 @@
           <path d="M80 55q-2-4 3-2l32 14q4 2-1 4l-12 3 7 10q1 2-1 4l-3 2q-2 1-4-1l-8-10-5 10q-2 4-3 0Z" fill="var(--ink)" stroke="var(--paper)" stroke-width="2.5"/>
         </svg>
       </div>
-      <button class="primary wide" id="practice"><i data-icon="doc"></i>打开练习文档</button>
-      <button class="secondary wide" id="choose"><i data-icon="window"></i>选择其他窗口</button>
+      <button class="primary wide" id="desktop"><i data-icon="desktop"></i>连接整个桌面</button>
+      <div class="scopes">
+        <button class="secondary wide" id="choose"><i data-icon="window"></i>选单个窗口</button>
+        <button class="secondary wide" id="practice"><i data-icon="doc"></i>练习文档</button>
+      </div>
       <label class="detailChoice" title="仅放大送入视觉模型的小窗口截图，最长边须不超过 1024 像素。可能增加耗时。">
         <input id="detail" type="checkbox" role="switch"><span class="switch"></span>
-        <span>小窗口放大 1.25 倍</span><small>增加视觉计算量</small>
+        <span>小窗口放大 1.25 倍</span><small>仅单窗口生效</small>
       </label>
-      <p class="privacy"><i data-icon="lock"></i>仅在本机处理，麦克风默认关闭</p>
+      <p class="privacy"><i data-icon="lock"></i>当前未采集屏幕，麦克风已关闭</p>
     </div>
     <div id="windows" hidden>
       <div class="row"><button class="link" id="back"><i data-icon="back"></i>返回</button><b>选择一个可见窗口</b><button class="link" id="refresh"><i data-icon="refresh"></i>刷新</button></div>
@@ -50,19 +53,28 @@
       <div class="load-mark"><i></i><i></i><i></i><i></i><i></i></div>
       <h2 id="loadingText">正在启动本地后端</h2>
       <p id="loadingNote">尚未收音，也没有读取桌面。</p>
+      <button id="cancelLoading" class="link" hidden>取消连接</button>
     </div>
     <div id="fail" hidden>
       <p id="failMessage"></p>
       <button id="retry" class="secondary wide">重新连接后端</button>
     </div>
     <div id="active" hidden>
-      <div class="row target"><i data-icon="window"></i><b id="source"></b><span id="magnification" title="视觉模型输入已放大，蓝圈仍按原窗口标记" hidden>1.25×</span><button id="disconnect" class="link">断开</button></div>
-      <div id="preview"><img id="frame" alt="当前窗口预览" hidden><span id="waiting">等待读取画面</span></div>
+      <div class="row target"><i id="targetIcon" data-icon="window"></i><b id="source"></b><span id="magnification" title="视觉模型输入已放大，蓝圈仍按原窗口标记" hidden>1.25×</span><button id="switchScope" class="link">换范围</button><button id="disconnect" class="link">断开</button></div>
+      <div id="preview"><img id="frame" alt="当前画面预览" hidden><span id="waiting">等待读取画面</span><span id="surfaceSize" hidden></span></div>
       <div class="meta"><span id="counts"></span><span id="safety">逐次确认</span></div>
       <div class="compose">
         <div class="row">
           <select id="mode" aria-label="语音模式"></select>
+          <button id="selectInput" class="link" aria-controls="inputBox" aria-expanded="false">麦克风</button>
           <button id="wav" class="link" title="导入本地 16 kHz 单声道 PCM16 WAV"><i data-icon="audio"></i>导入音频</button>
+        </div>
+        <div class="row" id="inputBox" hidden>
+          <select id="inputSource" aria-label="麦克风设备"><option value="0">系统默认麦克风</option></select>
+          <button id="reloadInputs" class="link">刷新</button>
+        </div>
+        <div class="row" id="voiceInfo" hidden>
+          <span id="liveVoice"></span><button id="editVoice" class="link" hidden>校对</button>
         </div>
         <div class="samples" id="samples"></div>
         <form id="command">

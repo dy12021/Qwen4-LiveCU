@@ -84,16 +84,15 @@ class Vision(Proc):
             if prior is not None and prior.shape!=image.shape:raise ValueError('Joint inputs must be aligned')
             src=[image] if prior is None else [prior,image]
             names=[]
-            for i,x in enumerate(src):
-                if x.ndim!=3 or x.shape[2]!=3 or x.dtype!=np.uint8:raise ValueError('Expected BGR uint8')
-                names.append('capture%d.bmp'%i)
-                # The bundled image reader on Windows uses WIC. Use lossless PNG for portability.
-                names[-1]='capture%d.png'%i
-                ok,buf=cv2.imencode('.png',x,[cv2.IMWRITE_PNG_COMPRESSION,1])
-                if not ok:raise RuntimeError('PNG encoding failed')
-                (self.folder/names[-1]).write_bytes(buf.tobytes())
             target=self.folder/'grid.sve'
             try:
+                for i,x in enumerate(src):
+                    if x.ndim!=3 or x.shape[2]!=3 or x.dtype!=np.uint8:raise ValueError('Expected BGR uint8')
+                    # Track the name before writing, including on a partial disk write.
+                    names.append('capture%d.png'%i)
+                    ok,buf=cv2.imencode('.png',x,[cv2.IMWRITE_PNG_COMPRESSION,1])
+                    if not ok:raise RuntimeError('PNG encoding failed')
+                    (self.folder/names[-1]).write_bytes(buf.tobytes())
                 self.send('ENC '+'|'.join(names)+' grid.sve')
                 s=self.recv()
                 if not s.startswith('OK '):raise RuntimeError(s)

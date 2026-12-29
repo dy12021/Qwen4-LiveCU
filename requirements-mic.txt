@@ -1,0 +1,6 @@
+# Standalone Windows CPU level meter, streaming captions and local samples.
+-r requirements-asr.txt
+numpy>=1.26,<3
+PyAudio==0.2.14
+av>=14,<18
+requests>=2.32,<3

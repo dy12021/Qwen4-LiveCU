@@ -6,7 +6,11 @@ set "NODE_PATH="
 set "ELECTRON_RUN_AS_NODE="
 if not exist ".venv\Scripts\python.exe" goto missing
 if not exist "runtime\electron-v45.5.0\electron.exe" goto setup
-start "" /D "%~dp0" "%~dp0runtime\electron-v45.5.0\electron.exe" "%~dp0frontend"
+if /i "%~1"=="--choose" (
+    start "" /D "%~dp0" "%~dp0runtime\electron-v45.5.0\electron.exe" "%~dp0frontend" --choose
+) else (
+    start "" /D "%~dp0" "%~dp0runtime\electron-v45.5.0\electron.exe" "%~dp0frontend"
+)
 popd
 exit /b 0
 :setup

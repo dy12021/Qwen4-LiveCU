@@ -33,6 +33,7 @@ $py = '.\.venv\Scripts\python.exe'
 ```powershell
 .\build.ps1 -Toolkit $env:CUDA_PATH
 & $py -B -X utf8 predict.py --device cuda:0 --wav samples\count.wav --image results\watchRelease_002.png --previous results\watchRelease_002_previous.png
+# 启动后将自动读取所有显示器。需要手动选择时运行 & $py app.py --choose
 .\run.cmd
 ```
 
@@ -40,7 +41,7 @@ $py = '.\.venv\Scripts\python.exe'
 
 ### 可选的 Open Skydive 悬浮窗
 
-完成以上准备后，关闭独立运行的经典控制台，执行下列命令。Electron 单独安装，前端不调用上游的云服务。适配器仍为 1.0.0 版本。参见[悬浮窗操作、离线安装与六项界面检查](CAPSULE.md)。
+完成以上准备后，关闭独立运行的经典控制台。下方最后一行会默认连接整个桌面。若只需要一个窗口，改用 `.\run-window.cmd`。Electron 单独安装，前端不调用上游云服务。适配器仍为 1.0.0 版本。参见[悬浮窗操作和检查](CAPSULE.md)及[全屏实验复测](DESKTOP.md#checks)。
 
 ```powershell
 & $py scripts\setup_capsule.py
@@ -87,13 +88,16 @@ $py = '.\.venv\Scripts\python.exe'
 
 ### 可选的识别辅助模式
 
-此模式使用 SenseVoiceSmall 的后验。另需 Strata 安装目录中的 gguf-py 或兼容的 Python gguf 包。原生路径不要求此模式。
+自由语音与智能中文共用 SenseVoiceSmall。智能中文还需 direct 和本机语音检测器，验证资源并重启后会排在首位。只做本地试音不需要显卡或 Qwen4。生成后验表和运行智能中文需要 Strata 安装目录中的 gguf-py 或兼容的 Python gguf 包。原生模式不依赖这些组件。
 
 ```powershell
-& $py -m pip install onnxruntime kaldi-native-fbank
-& $py scripts\resources.py sense tokens
+& $py -m pip install -r requirements-asr.txt
+& $py scripts\resources.py sense tokens vad
 & $py scripts\posterior_bank.py
+.\test-voice.cmd
 ```
+
+[实时语音实测](VOICE.md#checks)给出了 20 毫秒输入、轻声、改口、否定句、连续桌面操作和模拟驱动测试的复测流程。现成结果只需 Python 3.11 标准库即可复算。
 
 ## 2　回归测试
 

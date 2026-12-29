@@ -4,11 +4,11 @@ Dictionary labels from Audio-CMN (2015), Yue Tan, Nicolas Vion, Hugo Pierre Lope
 from pathlib import Path
 import os,sys,json,subprocess as sp,re,random,hashlib,collections,concurrent.futures as ft
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
-from scripts.mandarin import folder,REV,get
+from scripts.mandarin import folder,REV,get,evaluation_sequence
 root=Path(__file__).resolve().parents[1]
 def main():
     cmn=json.loads((folder/'index.json').read_text('utf8'))['rows']
-    seq=json.loads((root/'data/sequence.json').read_text('utf8'))
+    seq=evaluation_sequence()
     plan=json.loads((root/'data/plan.json').read_text('utf8'))
     avoid={r['text'] for r in seq+cmn+plan['utterances']}
     avoid.update('没有 不 不要 不用 保存 记录 重复 清空 结束 关 开 查找 选 查 点击 设置 点击 删 停下 重做 复制 粘贴 重置 可以 切换 点 上 下 左 右 返回 前 后 第一 第二 打开 确定 启动 退出 继续 找 查找 上面 下面 说明 终止'.split())
@@ -25,6 +25,9 @@ def main():
     hold=ids[:120];dev=ids[120:520];train=ids[520:4520]
     challenge=[dict(valid[k],id=i,file='negative-%03d.mp3'%i,target='Other',group='new_negative') for i,k in enumerate(hold)]
     (folder/'negative.json').write_text(json.dumps(challenge,ensure_ascii=False,indent=1),'utf8')
+    if '--from-plan' in sys.argv:
+        print(len(challenge),'evaluation items, no training files written')
+        return
     items=[]
     def add(v,s,split):
         if s in avoid:return

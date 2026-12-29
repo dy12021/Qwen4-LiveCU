@@ -4,6 +4,7 @@ import requests,zipfile,hashlib,time,sys,concurrent.futures as ft,shutil
 root=Path(__file__).resolve().parents[1]
 base='https://huggingface.co/csukuangfj/sherpa-onnx-sense-voice-zh-en-ja-ko-yue-2024-07-17/resolve/2365baeacb507f821a0c8120fcee3d484dba7a07/'
 assets={
+ 'vad':('models/silero_vad_v6.onnx','https://raw.githubusercontent.com/SYSTRAN/faster-whisper/v1.2.1/faster_whisper/assets/silero_vad_v6.onnx','4cbf549b8326f60f80f2536d9eefeb450a9abe83365a098031c89719f1be17d2'),
  'npp':('runtime/npp.zip','https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v8.9.9.1/npp.8.9.9.1.portable.x64.zip','cbcefa34677e10fe6dd19802f7d6b3b9860cd6de62afeaae7680e09c51b47779'),
  'sense':('models/sensevoice-small.int8.onnx',base+'model.int8.onnx','c71f0ce00bec95b07744e116345e33d8cbbe08cef896382cf907bf4b51a2cd51'),
  'tokens':('models/sense-tokens.txt',base+'tokens.txt','2cfc92fc2ff26aaa690b7c01fd96b41109413881'),

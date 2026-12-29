@@ -1,0 +1,33 @@
+i,condition,kind,voice,text,db,pcm_sha256,ready,on_target,revoked,stale_rejected,finals,heard,decisions,new_previews,cancel_ms,final_ms,reason,max_late_ms,pressed,unchanged,room_ms,wait_ms
+0,normal,stop,Huihui,先别点了,-6,28545b887b360704c6195fda59b9e1b7f8c577580531de2a29dd31ee33e9cca2,1,1,1,1,1,先别点了,stop,0,181.152,1143.722,weak audio activity,1.882,0,1,6580,3699.458
+1,normal,stop,Yaoyao,停一下,-6,6a8b3d5ba55effd5d4a025d698fb8806bf811e67d74c3b4d15e739fcbeca9deb,1,1,1,1,1,停一下,stop,0,109.708,327.968,speech,0.752,0,1,6740,4880.044
+2,normal,stop,Kangkang,等一下,-6,583ce4f07d91037c39613d1922ab73a38975b47c6d0125ce32f013942010a6e8,1,1,1,1,1,等一下,stop,0,60.587,302.886,weak audio activity,2.534,0,1,6900,5640.445
+3,normal,stop,Huihui,不要打开右边那个窗口,-6,f6499cb81e8240f77b866b3cb1f3b11feec486fa7c8a494786476d54f8c9c82c,1,1,1,1,1,不要打开右边那个窗口,stop,0,60.404,1117.859,weak audio activity,4.131,0,1,7060,5779.816
+4,normal,stop,Yaoyao,我说错了，取消刚才的操作,-6,a373ac4d3fbc719c64a72b1678a3d69a8985db5d3cde012b527b0a1dd8f135bb,1,1,1,1,1,我说错了取消刚才的操作,stop,0,60.374,1126.314,weak audio activity,7.417,0,1,7220,5019.945
+5,normal,stop,Kangkang,别继续了,-6,2da502243f75671d041750cfc75c6302efe06f0c9231c86def5d21d5234b6a7a,1,1,1,1,1,别继续了,stop,0,80.099,1119.401,weak audio activity,2.884,0,1,7380,6199.522
+6,normal,room,-,,,a2620906c2f606e8c4bd77a07d177c5747842dbb4b9cad216d14353b69776652,1,1,0,0,0,,,0,,,,6.35,0,1,7540,6420.169
+7,normal,keys,-,,,d85c9b60f9d3d8bea4b459159af4f3f0a9e17b375dce5892418171e3e6be3f65,1,1,0,0,0,,,0,,,,5.889,0,1,7700,6439.836
+8,quiet,stop,Huihui,先别点了,-32,7ee3d97ad2fe02de06e8c3c81c9ba92d76835131ed81e4a8b9b18e63837345ef,1,1,1,1,1,先别点了,stop,0,180.218,1083.364,weak audio activity,27.091,0,1,6580,3319.634
+9,quiet,stop,Yaoyao,停一下,-32,5e174f20a1776b2275b94dad16ac48c3c8b765231c31b1927097edef5a05d958,1,1,1,1,1,停一下,stop,0,129.172,308.226,weak audio activity,7.311,0,1,6740,5259.579
+10,quiet,stop,Kangkang,等一下,-32,43a302116edbec31068d52ccaabacbd2b2cd4080d2a43e77f669c9d0de06ed30,1,1,1,1,1,等一下,stop,0,40.599,303.369,weak audio activity,12.556,0,1,6900,5599.69
+11,quiet,stop,Huihui,不要打开右边那个窗口,-32,b247ad2fbb5578fc780d2f583c87d3f27ef96327a3de4bc2aeb2071dd6257fc2,1,1,1,1,1,不要打开右边那个窗口,stop,0,80.606,1117.752,weak audio activity,5.343,0,1,7060,4399.965
+12,quiet,stop,Yaoyao,我说错了，取消刚才的操作,-32,1b48c0a7775e2e77461c93bd2dcfd965da530a10c7aceb35fde98eaf95dca4dc,1,1,1,1,1,我说错了取消刚才的操作,stop,0,60.179,1106.409,weak audio activity,6.94,0,1,7220,5120.362
+13,quiet,stop,Kangkang,别继续了,-32,afb4e7cbedf9b75c3ca0472181dccbb0cdab15888a43fac7531a1734619ac85e,1,1,1,1,1,别继续了,stop,0,60.99,1099.303,weak audio activity,1.998,0,1,7380,6480.782
+14,quiet,room,-,,,43ed78c9ec4e7f1dcd9e9e07d472dae7a771446170952b6d33270b036dcfc1d7,1,1,0,0,0,,,0,,,,6.289,0,1,7540,6620.054
+15,quiet,keys,-,,,a10555087ab82aeb2647f8e8443001136966262ac3ec1d61911eb8a3f6fd90cc,1,1,0,0,0,,,0,,,,7.01,0,1,7700,6399.963
+16,faint,stop,Huihui,先别点了,-40,132607d539fe572e5dd85d55f566e41ded732be17935f11742c20b0a6a5504c1,1,1,1,1,1,先别点了,stop,0,180.784,1083.863,speech,1.682,0,1,6580,5479.928
+17,faint,stop,Yaoyao,停一下,-40,ac4d620f30eb6702eee592e42970345470f99abc46065e87a97a92f82ab2bd05,1,1,1,1,1,停一下,stop,0,129.447,307.7,weak audio activity,1.106,0,1,6740,5580.089
+18,faint,stop,Kangkang,等一下,-40,aa5051319ac27a7914a5f0f432498f455a3ce1edb060b99a30065f0b5d484dd2,1,1,1,1,1,等一下,stop,0,40.759,303.352,weak audio activity,4.061,0,1,6900,5060.211
+19,faint,stop,Huihui,不要打开右边那个窗口,-40,b92f40d17053e3d0fec31260f42a2c2cb0dcdde2ed95e47a1eb826795fea21fb,1,1,1,1,1,不要打开右边那个窗口,stop,0,80.917,1077.91,weak audio activity,2.164,0,1,7060,5799.859
+20,faint,stop,Yaoyao,我说错了，取消刚才的操作,-40,51065cc5a47944ad09f1bae1e35c8de080da686fa0e3e881ea63fdafbe8a8275,1,1,1,1,1,我说错了取消刚才的操作,stop,0,60.897,1106.06,weak audio activity,4.565,0,1,7220,5877.421
+21,faint,stop,Kangkang,别继续了,-40,57f33f0bbb1a1748ee46980ed67d71b94b8a524c3c9129444c650ec6a6d2f720,1,1,1,1,1,别继续了,stop,0,60.284,1099.089,weak audio activity,1.287,0,1,7380,6500.22
+22,faint,room,-,,,eda27a2097a71a44629ec12775ca8dd590daf47662d0780adaa97b1ac8267c4d,1,1,0,0,0,,,0,,,,10.024,0,1,7540,6660.105
+23,faint,keys,-,,,dc0c2a2ab62c75f849a30913472d75cd1648f0ed45873d08343053ff568da27b,1,1,0,0,0,,,0,,,,7.097,0,1,7700,6420.24
+24,hum,stop,Huihui,先别点了,-35,9879aa1c48eae3fa26c7a3974a17a2de20cf1b8da02609aeb61a77c986df363e,1,1,1,1,1,先别点了,stop,0,180.634,1083.242,weak audio activity,1.243,0,1,6580,5300.059
+25,hum,stop,Yaoyao,停一下,-35,a83bd602e0e8c0648fb4f5c02380d21b22059d303223347523d287082a76ae5e,1,1,1,1,1,停一下,stop,0,129.052,288.394,weak audio activity,2.807,0,1,6740,5277.795
+26,hum,stop,Kangkang,等一下,-35,0df4ed1977c97f183dc6eef62ea9cfd29e2500abc967c32d77b8d5aed48fd54d,1,1,1,1,1,等一下,stop,0,62.423,302.838,weak audio activity,6.208,0,1,6900,5840.068
+27,hum,stop,Huihui,不要打开右边那个窗口,-35,5aa8c8fcde49bc600664e48ed3f81b089bcfcde1bc1e5ba6ef755aed2fb5384c,1,1,1,1,1,不要打开右摁那个窗口,stop,0,80.66,1078.084,weak audio activity,15.23,0,1,7060,5960.009
+28,hum,stop,Yaoyao,我说错了，取消刚才的操作,-35,07eed56e96e68cc780a759f879265b830bcadc2ddd5bdfe6ef35ebb7f237ad3b,1,1,1,1,1,我说错了取消刚才的操作,stop,0,59.88,1106.588,weak audio activity,5.715,0,1,7220,5920.163
+29,hum,stop,Kangkang,别继续了,-35,aab4e59cdb2297b3e09845bd5bf8e61d9274fd2d36f9b6a25d273602d7f2fb95,1,1,1,1,1,别继续了,stop,0,60.696,1079.069,weak audio activity,2.953,0,1,7380,5900.053
+30,hum,room,-,,,625389d40205e5e805761e4a79d9cc37f20a676de4135441c38d38056f3c23ee,1,1,0,0,0,,,0,,,,12.191,0,1,7540,4979.883
+31,hum,keys,-,,,6ccfd01dd5ed796cf184f66ca48811a9af8879a018ae3151e87b17fb7589397e,1,1,0,0,0,,,0,,,,6.943,0,1,7700,6439.956

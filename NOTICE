@@ -1,4 +1,4 @@
-Qwen4 LiveCU 1.1.0 (adapter series 1.0.0)
+Qwen4 LiveCU 1.2.0 (adapter series 1.0.0)
 Copyright 2026 dy12021
 
 The projection and domain networks were trained for this project. The target
@@ -38,3 +38,13 @@ See frontend/vendor/open-skydive/LICENSE and ORIGIN.md. The host and the Qwen4
 bridge are separate LiveCU code. The Electron runtime is installed separately
 from https://github.com/electron/electron/releases/tag/v45.5.0 and retains its
 own upstream licenses. No affiliation with the upstream projects is implied.
+
+Optional local speech dependencies are fetched separately. The speech detector
+is Silero VAD from the Silero team, distributed by faster-whisper 1.2.1 as an
+ONNX model. SenseVoiceSmall is from FunAudioLLM, with an optional quantized
+ONNX export from the sherpa-onnx project. Their weights and the locally derived
+posterior bank are not distributed in this source tree or the adapter bundle.
+https://github.com/snakers4/silero-vad
+https://github.com/SYSTRAN/faster-whisper/tree/v1.2.1
+https://huggingface.co/FunAudioLLM/SenseVoiceSmall
+https://huggingface.co/csukuangfj/sherpa-onnx-sense-voice-zh-en-ja-ko-yue-2024-07-17

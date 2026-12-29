@@ -8,6 +8,12 @@ sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 from livecu.pcm import *
 REV='3b48e380c5eb5d23c1d3d815d52c182a812c81c8'
 folder=ROOT/'data'/'mandarin'
+def evaluation_sequence():
+    """The word split only needs planned text, not trained features or audio."""
+    if '--from-plan' in sys.argv:
+        return json.loads((ROOT/'data/seq-plan.json').read_text('utf8'))['utterances']
+    return json.loads((ROOT/'data/sequence.json').read_text('utf8'))
+
 def manifest():
     orig=ROOT/'data/cmn-index'
     if not (orig/'.git').exists():
@@ -19,7 +25,7 @@ def manifest():
     for line in listing:
         head,p=line.split('\t',1)
         if p.startswith('64k/hsk/cmn-') and p.endswith('.mp3'):utterance[p[12:-4]]=(head.split()[-1],p)
-    command={v['text']:v['target'] for v in json.loads((ROOT/'data/sequence.json').read_text('utf8')) if v['split']=='test' and v['text'] in utterance}
+    command={v['text']:v['target'] for v in evaluation_sequence() if v['split']=='test' and v['text'] in utterance}
     # Ordinary nouns only, selected before running inference.
     nouns='苹果 森林 大海 山谷 沙漠 面包 蓝天 空气 高山 明天 天气 北京 上海 足球 医生 老师 大学 学生 熊猫 饺子 食品 公司 机场 火车 牛奶 瓶子 医院 小孩 友谊 科学 音乐 夏天 老虎 高兴 春节 晚饭 蛋糕 早晨 地铁 体育 朋友 电视 气候 咖啡 蔬菜 火车站 鞋子 空调 城市 苹果 西瓜 花园 鸡蛋 雪 水果 太阳 月亮 农村 天空 飞机 司机 河流 游泳 早饭 篮球 牛肉 食堂 树木 广告 电影'.split()
     other={word:'Other' for word in nouns if word in utterance}

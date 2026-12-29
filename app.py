@@ -4,13 +4,15 @@ from pathlib import Path
 BASE=Path(__file__).resolve().parent
 os.chdir(BASE)
 from livecu.window import dpi,gui,visible,pid,Window
+from livecu.desktop import Desktop,protect,same_pixels
 dpi()
 import tkinter as tk
 from tkinter import ttk,messagebox,filedialog
 from PIL import Image,ImageTk,ImageDraw
 from livecu.engine import engines
 from livecu.controller import Controller
-from livecu.speech import Frontend,Microphone
+from livecu.speech import Frontend,Microphone,input_choices
+from livecu.listening import input_hint,smart_ready
 from livecu.installed import installed_modes
 from livecu.practice import Practice
 from livecu.pcm import read
@@ -30,8 +32,19 @@ def btn(parent,s,command,kind='muted',n=14,**kw):
 def sep(parent):box(parent,LINE,height=1).pack(fill='x',pady=14)
 MODES={'原生中文 · 组合指令':'direct','原生中文 · 自然说法':'varied','原生短词 · 中英口令':'word','自由语音 · 识别辅助':'free'}
 TEXT={'stop':'已停止，不会执行上一个动作','other':'识别为非操作语句','out of scope':'未识别为支持的操作，请换个说法。','uncertain':'声音不够明确，请重新说','no target':'未得到可执行的目标','too short':'声音太短，已忽略','too long':'语音过长，请拆成短指令','length':'音频长度不支持'}
+TEXT['different repeat']='未能确认还是上一次的按钮，请说出按钮名称。'
 INSTALLED=installed_modes()
 MODES={k:v for k,v in MODES.items() if v in INSTALLED} or {'缺少语音权重':'direct'}
+if {'free','direct'}.issubset(MODES.values()) and smart_ready():
+    MODES={'智能中文 · 本地识别辅助':'smart',**MODES}
+TEXT['incomplete']='还没听清目标。请说出操作和按钮名。'
+SMART_HELP='可以说“能帮我点一下左边的查找下一个吗”。自动调节收音，停顿可续说，每次点击前须确认。'
+
+def heard_label(value,features):
+    name=features.get('homophone')
+    if name:return f'“{value}” · 可能是“{name}”，请核对'
+    return value
+
 class App:
     def __init__(self,root):
         self.r=root;self.r.title('Qwen4 LiveCU   ·   本地实验室')
@@ -53,8 +66,17 @@ class App:
         sample_file=BASE/'samples/samples.json'
         self.sample_info=json.loads(sample_file.read_text('utf8')) if sample_file.exists() else {}
         self.mode=tk.StringVar(value=next(iter(MODES)))
+        self.devices=[]
+        self.device=None
+        self.heard=''
+        self.heard_final=False
+        self.speech_hint=''
+        self.input_name=tk.StringVar(value='系统默认麦克风')
         self.auto=tk.BooleanVar(value=False)
-        self.expected=tk.StringVar(value='请选择窗口，或打开下方练习文档')
+        self.hw=0
+        self.listing=[(0,'整个桌面')]
+        self.expected=tk.StringVar(value='整个桌面')
+        self.desktop_protected=False
         style=ttk.Style()
         style.theme_use('clam')
         style.configure('TCombobox',fieldbackground='white',background='#eff4f7',bordercolor=LINE,darkcolor=LINE,lightcolor=LINE,arrowcolor=TEAL,padding=6)
@@ -77,23 +99,28 @@ class App:
         left.grid_propagate(False);left.pack_propagate(False)
         p=box(left);p.pack(fill='both',expand=True,padx=19,pady=15 if self.small else 20)
         line=box(p);line.pack(fill='x')
-        txt(line,'操作窗口',17,INK,True).pack(side='left')
+        txt(line,'操作范围',17,INK,True).pack(side='left')
         self.refreshbtn=btn(line,'刷新列表',self.refresh,'white',13)
         self.refreshbtn.pack(side='right')
-        self.pick=ttk.Combobox(p,textvariable=self.expected,state='readonly',font=face(13))
+        self.pick=ttk.Combobox(p,textvariable=self.expected,state='readonly',font=face(13),values=['整个桌面'])
         self.pick.pack(fill='x',pady=(5,10));self.pick.bind('<<ComboboxSelected>>',self.choose)
         line=box(p);line.pack(fill='x')
-        self.demo=btn(line,'打开练习文档',self.open_practice,'action',14)
+        self.demo=btn(line,'打开练习文档',self.open_practice,'muted',13)
         self.demo.pack(side='left',fill='x',expand=True)
-        self.attach_button=btn(line,'连接所选窗口',self.connect_selected,'muted',13)
+        self.attach_button=btn(line,'连接整个桌面',self.connect_selected,'action',13)
         self.attach_button.pack(side='left',fill='x',expand=True,padx=(9,0))
-        self.hint=txt(p,'连接后加载本地模型，只读取选中窗口的画面。',12,DIM,wraplength=282);self.hint.pack(fill='x',pady=(9,0))
+        self.hint=txt(p,'默认操作整个桌面。刷新列表可以改选单个窗口。',12,DIM,wraplength=282);self.hint.pack(fill='x',pady=(9,0))
         self.gap1=box(p,LINE,height=1);self.gap1.pack(fill='x',pady=14)
         txt(p,'语音输入',17,INK,True).pack(fill='x')
         self.modepick=ttk.Combobox(p,state='readonly',font=face(13),values=list(MODES),textvariable=self.mode)
         self.modepick.pack(fill='x',pady=(10,8));self.modepick.bind('<<ComboboxSelected>>',self.change_mode)
-        self.mbutton=btn(p,'开启麦克风',self.microphone)
-        self.mbutton.pack(fill='x')
+        micline=box(p);micline.pack(fill='x')
+        self.mbutton=btn(micline,'开启麦克风',self.microphone)
+        self.mbutton.pack(side='right',padx=(6,0))
+        self.inputs=ttk.Combobox(micline,state='readonly',font=face(12),textvariable=self.input_name,
+            values=['系统默认麦克风'],postcommand=self.refresh_inputs,width=13)
+        self.inputs.pack(side='left',fill='x',expand=True)
+        self.inputs.bind('<<ComboboxSelected>>',lambda e:self.select_input(self.inputs.current()))
         self.meter=tk.Canvas(p,height=10,highlightthickness=0,bg=PAPER)
         self.meter.pack(fill='x',pady=8)
         line=box(p);line.pack(fill='x')
@@ -107,11 +134,13 @@ class App:
             b.grid(row=j//3,column=j%3,sticky='ew',padx=(0 if j%3==0 else 4,0),pady=2)
         self.help=txt(p,'直接读取声学向量。支持查找、替换、方位和纠正等已训练的指令。样例回放不出声。',12,DIM,wraplength=284)
         self.help.pack(fill='x',pady=(9,0))
+        if MODES[self.mode.get()]=='smart':self.help.config(text=SMART_HELP)
         self.gap2=box(p,LINE,height=1);self.gap2.pack(fill='x',pady=14)
         txt(p,'执行方式',17,INK,True).pack(fill='x')
         self.checkbtn=tk.Checkbutton(p,text='练习窗口自动点击',variable=self.auto,bg=PAPER,fg=INK,
                 font=face(14),activebackground=PAPER,selectcolor=PAPER,anchor='w',command=self.change_auto)
         self.checkbtn.pack(fill='x',pady=(6,3))
+        if MODES[self.mode.get()] in ('varied','free','smart'):self.checkbtn.config(state='disabled')
         self.guardhint=txt(p,'其他窗口需要逐次确认。按 Esc 撤销待执行动作并关闭录音。',12,DIM,wraplength=282)
         self.guardhint.pack(fill='x')
         tools=box(p);tools.pack(side='bottom',fill='x',pady=(6,0))
@@ -129,7 +158,7 @@ class App:
                 self.guardhint.config(text='其他窗口需要逐次确认。按 Esc 撤销待执行动作并关闭录音。')
         left.bind('<Configure>',reflow)
         btn(tools,'清空上下文',self.clear,'muted',12).pack(side='left',fill='x',expand=True)
-        btn(tools,'断开窗口',self.disconnect,'muted',12).pack(side='left',fill='x',expand=True,padx=(8,0))
+        btn(tools,'断开连接',self.disconnect,'muted',12).pack(side='left',fill='x',expand=True,padx=(8,0))
         right=box(row,BG);right.grid(row=0,column=1,sticky='nswe')
         right.columnconfigure(0,weight=1);right.rowconfigure(0,weight=1)
         pane=box(right);pane.grid(row=0,column=0,sticky='nsew')
@@ -140,7 +169,7 @@ class App:
         self.canvas.pack(fill='both',expand=True,padx=18,pady=(0,12))
         self.canvas.bind('<Configure>',lambda _:setattr(self,'lastdraw',None))
         banner=box(pane);banner.pack(fill='x',padx=20,pady=(0,15))
-        self.live_status=txt(banner,'先打开练习文档，体验一条语音指令。',14,TEAL,True,wraplength=440)
+        self.live_status=txt(banner,'默认连接整个桌面，点击前请核对位置。',14,TEAL,True,wraplength=440)
         self.live_status.pack(side='left',fill='both',expand=True)
         self.execute=btn(banner,'确认点击   Ctrl + Enter',self.approve,'action',13)
         self.execute.pack(side='right');self.execute.config(state='disabled',bg='#eaf0f4')
@@ -175,40 +204,55 @@ class App:
         keep=self.hw
         self.listing=[(h,t) for h,p,t in visible() if p!=os.getpid() and t.strip()]
         if self.practice and self.practice.alive():self.listing.insert(0,(self.practice.hwnd,'练习文档'))
+        self.listing.insert(0,(0,'整个桌面'))
         self.pick.config(values=[t[:54] for h,t in self.listing])
         idx=next((j for j,(h,t) in enumerate(self.listing) if keep==h),-1)
         if idx>=0:self.pick.current(idx)
         else:
             if self.hw is not None and (self.s or self.want):self.disconnect()
-            self.hw=None
-            self.expected.set('从列表中选择目标窗口')
-        self.record(f'列表中有 {len(self.listing)} 个可选窗口，选择后点“连接”。')
+            self.hw=0;self.pick.current(0)
+        self.attach_button.config(text='连接整个桌面' if self.hw==0 else '连接所选窗口')
+        self.record(f'可以选整个桌面或 {len(self.listing)-1} 个单独窗口。')
     def choose(self,*a):
         j=self.pick.current()
         if j<0:return
         self.hw=self.listing[j][0]
+        self.attach_button.config(text='连接整个桌面' if not self.hw else '连接所选窗口')
         if self.s and self.s.w.hwnd==self.hw:
             self.say('当前窗口已连接。');return
         if self.want and self.want.hwnd==self.hw and self.loading:return
         if self.s or self.want:self.disconnect(clear=False)
         self.auto.set(False)
-        self.say('已选择窗口。点击“连接所选窗口”开始。')
+        self.say('已选择整个桌面。' if self.hw==0 else '已选择窗口。点击“连接所选窗口”开始。')
     def open_practice(self):
         if self.loading:self.say('模型正在加载。加载完成后可连接练习文档。');return
         try:
             if not self.practice or not self.practice.alive():self.practice=Practice()
             self.hw=self.practice.hwnd
-            self.listing=[(self.hw,'练习文档')]
-            self.pick.config(values=['练习文档']);self.pick.current(0)
+            self.listing=[(0,'整个桌面'),(self.hw,'练习文档')]
+            self.pick.config(values=['整个桌面','练习文档']);self.pick.current(1)
             self.connect_selected()
         except Exception as e:self.problem(e)
+    def connect_desktop(self):
+        if self.exiting:return
+        self.hw=0
+        self.listing=[(0,'整个桌面')]
+        self.pick.config(values=['整个桌面']);self.pick.current(0)
+        self.connect_selected()
+    def protect_console(self,enabled):
+        if self.desktop_protected==enabled:return
+        self.desktop_protected=enabled
+        try:protect(gui.GetAncestor(self.r.winfo_id(),2),enabled)
+        except Exception:pass  # The frame reader masks controls when exclusion is unavailable.
     def connect_selected(self):
-        if not self.hw:self.refresh();self.say('请选择要连接的窗口。');return
+        if self.hw is None:self.hw=0
         self.disconnect(clear=False)
+        desktop=self.hw==0
+        self.attach_button.config(text='连接整个桌面' if desktop else '连接所选窗口')
         try:
-            self.want=Window(self.hw)
+            self.want=Desktop([getattr(self,'host_pid',0)]) if desktop else Window(self.hw)
             if self.loading:
-                self.say('加载完成后将连接所选窗口。');return
+                self.say('加载完成后将连接整个桌面。' if desktop else '加载完成后将连接所选窗口。');return
             if self.q is None:self.load()
             else:self.attach()
         except Exception as e:self.problem(e)
@@ -239,10 +283,17 @@ class App:
         if self.want is None:return
         try:
             self.want.check()
+            self.protect_console(bool(getattr(self.want,'desktop',False)))
             self.serial+=1;sid=self.serial
             self.auto_enabled=False
             s=Controller(self.q,self.vision,self.front,self.want,mode=MODES[self.mode.get()],notify=lambda e:self.inbox.put(('event',sid,e)))
             self.s=s;self.auto.set(False)
+            if s.desktop:
+                self.source.config(text=s.w.caption+'  ·  实时')
+                self.say('已连接整个桌面。每次点击前会显示落点。')
+                self.record('桌面可跨窗口操作，麦克风默认关闭。')
+                self.lastdraw=None;self.hint.config(text='断开连接可停止读取屏幕。刷新列表可改为单窗口。')
+                return
             self.source.config(text='练习文档' if self.isdemo() else (gui.GetWindowText(s.w.hwnd) or '已连接窗口')[:26])
             self.say('可以回放指令、输入文字或开启麦克风。')
             self.record('已连接练习文档。默认只预览。' if self.isdemo() else '已连接目标窗口。每次点击都需要确认。')
@@ -250,20 +301,22 @@ class App:
         except Exception as e:self.problem(e)
     def change_mode(self,*a):
         self.stop(quiet=True)
+        self.clear_heard()
         mode=MODES[self.mode.get()]
         self.help.config(text={'direct':'直接读取声学向量。支持查找、替换、方位和纠正等已训练的指令。样例回放不出声。',
             'varied':'适合更口语化的表达。闲聊可能触发提议，全部操作需确认。仍使用原生声学向量。',
             'word':'适合中文短口令和 yes、no、stop 等英文短词。样例可选“计数”或“替换”。',
+            'smart':SMART_HELP,
             'free':'使用 SenseVoiceSmall 识别头辅助理解中文长句，同音词可能混淆。每次点击建议核对。'}[mode])
         if self.s:
-            self.s.audio.mode=mode
+            self.s.audio.select(mode)
             self.s.autocheck=None
         self.auto_enabled=False;self.auto.set(False)
-        self.checkbtn.config(state='disabled' if mode in ('varied','free') else 'normal')
+        self.checkbtn.config(state='disabled' if mode in ('varied','free','smart') else 'normal')
         self.say('已切换语音模式。')
     def change_auto(self):
         self.stop(quiet=True)
-        if not self.isdemo() or MODES[self.mode.get()] in ('varied','free'):
+        if not self.isdemo() or MODES[self.mode.get()] in ('varied','free','smart') or self.mic:
             self.auto.set(False);self.say('此窗口或输入模式需要逐次确认。');return
         self.auto_enabled=self.auto.get()
         self.s.autocheck=self.gate if self.auto_enabled else None
@@ -278,30 +331,58 @@ class App:
             try:self.mic.close()
             except Exception:pass
             self.mic=None;self.mbutton.config(text='开启麦克风',bg='#e9eef3',fg=INK)
+            self.inputs.config(state='readonly')
+    def clear_heard(self):
+        self.heard='';self.heard_final=False;self.speech_hint=''
     def no_preview(self):
         self.preview=self.tentative=None
         self.execute.config(state='disabled',bg='#eaf0f4')
     def stop(self,quiet=False):
+        cancel_connect=not quiet and self.loading and self.want is not None
+        if cancel_connect:self.want=None
         if self.s:self.s.stop()
         self.stop_input();self.no_preview()
         if self.s and not self.s.policy.gate.used:self.s.stop('input released')
         if not quiet:
-            self.say('已停止，麦克风已关闭。');self.record('已撤销所有待执行动作。')
+            self.say('已取消连接，模型加载后保持断开。' if cancel_connect else '已停止，麦克风已关闭。')
+            self.record('已撤销所有待执行动作。')
     def clear(self):
         self.stop(quiet=True)
+        self.clear_heard()
         if self.s:self.s.policy.clear()
         self.recent=[];self.record('已清空当前模型会话。')
         self.tokens.config(text='等待下一条指令');self.say('已清空对话上下文。')
     def disconnect(self,clear=True):
         self.serial+=1
         self.stop(quiet=True)
+        self.clear_heard()
         if self.s:
             self.s.close();self.s=None
         self.want=None;self.auto.set(False);self.auto_enabled=False
+        self.protect_console(False)
+        self.photo=None;self.canvas.delete('all')
         self.lastdraw=None;self.source.config(text='实时画面');self.tokens.config(text='音频、画面与点击均在本机处理')
         self.stats.config(text='尚未连接')
         if clear:
-            self.hw=None;self.expected.set('未选择窗口');self.say('已断开，模型保持就绪。' if self.q else '已断开。')
+            self.hw=0;self.expected.set('整个桌面');self.attach_button.config(text='连接整个桌面')
+            if not self.listing or self.listing[0][0]!=0:self.listing=[(0,'整个桌面')];self.pick.config(values=['整个桌面'])
+            self.hint.config(text='默认操作整个桌面。刷新列表可以改选单个窗口。')
+            self.say('已断开，模型保持就绪。' if self.q else '已断开。')
+    def refresh_inputs(self):
+        if self.mic or self.playing is not None:return
+        try:
+            self.devices=input_choices()
+            self.inputs.config(values=['系统默认麦克风']+[d.label for d in self.devices])
+            if self.device and self.device not in self.devices:
+                self.input_name.set('请重新选择麦克风')
+            else:self.inputs.current(0 if self.device is None else self.devices.index(self.device)+1)
+        except Exception as e:self.problem(e)
+    def select_input(self,index):
+        if self.mic or self.playing is not None:return
+        if type(index) is not int or not 0<=index<=len(self.devices):return
+        self.device=self.devices[index-1] if index else None
+        self.inputs.current(index)
+        self.say('已选择输入设备。麦克风仍然关闭。')
     def microphone(self):
         if not self.need():return
         if self.mic:self.stop();return
@@ -309,9 +390,21 @@ class App:
         self.stop(quiet=True)
         try:
             sid=self.serial
-            self.s.audio.segmenter.reset()
-            self.mic=Microphone(self.s.audio.segmenter,lambda e:self.inbox.put(('micerror',sid,str(e))))
-            self.mbutton.config(text='正在听   ·   关闭麦克风',bg=LIGHT,fg=TEAL)
+            s=self.s
+            self.clear_heard()
+            self.auto_enabled=False;self.auto.set(False);s.autocheck=None
+            def broken(e):
+                if not s.closed:
+                    s.stop('microphone disconnected')
+                    self.inbox.put(('micerror',sid,str(e)))
+            def gap():
+                if not s.closed:
+                    s.stop('input gap')
+                    self.inbox.put(('gap',sid,None))
+            seg=s.audio.select(MODES[self.mode.get()],microphone=True)
+            self.mic=Microphone(seg,broken,device=self.device,on_gap=gap)
+            self.inputs.config(state='disabled')
+            self.mbutton.config(text='关闭麦克风',bg=LIGHT,fg=TEAL)
             self.say('正在听。新的声音会撤销上一个待执行动作。')
         except Exception as e:self.problem(e)
     def text(self,*a):
@@ -320,6 +413,7 @@ class App:
             if self.playing is not None:self.say('回放结束后再发文字指令。');return
             if self.mic and self.s.audio.segmenter.tag is not None:
                 self.say('正在收音。等这句话结束后再发文字指令。');return
+            self.clear_heard()
             self.s.text(self.entry.get().strip())
         except Exception as e:self.problem(e)
     def sample(self,k):
@@ -339,7 +433,8 @@ class App:
             if path.stat().st_size>16*1024*1024:raise ValueError('请使用 7 秒以内的短 WAV')
             x=read(path)
             if not 320<=len(x)<=112000:raise ValueError('请使用 20 毫秒到 7 秒之间的短 WAV')
-            self.s.audio.segmenter.reset()
+            self.clear_heard()
+            self.s.audio.select(MODES[self.mode.get()])
             self.playing=kill=threading.Event()
             self.say('正在按原速读取语音…')
             sid=self.serial;s=self.s
@@ -353,6 +448,8 @@ class App:
         self.approve()
         return 'break'
     def approve(self):
+        if self.mic and self.mic.interrupted:
+            self.stop();self.say('收音中断，已撤销本次操作。',RED);return
         if self.s and self.preview is not None:
             try:self.s.approve(self.preview);self.no_preview()
             except Exception as e:self.problem(e)
@@ -362,9 +459,13 @@ class App:
     def event(self,a):
         k=a['event']
         if k=='onset':
+            if not a.get('resumed'):self.clear_heard()
             self.no_preview();self.say('正在接收指令…')
         elif k=='speech':
-            if a['diagnostic']:self.say(('已听到   ' if a['final'] else '正在听   ')+a['diagnostic'][:44])
+            self.heard=a['diagnostic'][:100]
+            self.heard_final=a['final']
+            self.speech_hint=heard_label(self.heard,a['features'])
+            if self.heard:self.say(('已听到   ' if a['final'] else '正在听   ')+self.speech_hint[:50])
         elif k=='prediction':
             tr=a['trace']
             self.tokens.config(text=f"音频 {tr['audio_tokens']}   ·   视觉 {tr['vision_tokens']}   ·   复用 {tr['reused']} / {tr['n']} token")
@@ -379,17 +480,19 @@ class App:
         elif k=='preview' and self.s and self.s.policy.gate.valid(a['tag']):
             self.tentative=None
             self.preview=a['tag'];self.execute.config(state='normal',bg=TEAL)
-            x,y=a['point']
-            self.say(f"待确认    {a['diagnostic'][:22]}     ({x}, {y})")
+            x,y=a.get('screen') or a['point']
+            self.say(f"待确认    {(self.speech_hint or a['diagnostic'])[:36]}     ({x}, {y})")
             self.record('生成落点   '+a['diagnostic'][:27],f"推理 {self.last_ms:.0f} ms")
         elif k=='clicked':
             self.no_preview()
-            x,y=a['point']
+            x,y=a.get('mouse',{}).get('screen') or a['point']
             self.say(f"已发送第 {a['turn']} 次点击    ({x}, {y})")
-            self.record(f'窗口已接收点击   ({x}, {y})', '人工确认' if a['manual'] else '自动练习')
+            self.record(f'已发送鼠标点击   ({x}, {y})', '人工确认' if a['manual'] else '自动练习')
         elif k=='fault':
             if self.s and self.s.video.error:
-                self.stop_input();self.no_preview();self.say('窗口已关闭或无法读取。请重新连接。',RED)
+                if self.s.desktop:
+                    self.disconnect();self.say('桌面已切换、锁定或不可读取。请重新连接。',RED)
+                else:self.stop_input();self.no_preview();self.say('窗口已关闭或无法读取。请重新连接。',RED)
             else:self.problem(a.get('message','读取失败'))
         elif k=='veto':self.no_preview();self.say('检测到新的声音，已撤销待执行动作。')
         elif k=='blocked':
@@ -410,19 +513,31 @@ class App:
                 self.loading=False;self.loaded.config(text='●   加载失败',fg='#ffb5a8')
                 self.problem(item)
             elif k=='micerror':self.stop();self.problem(item)
+            elif k=='gap':
+                self.no_preview();self.clear_heard();self.say('收音中断，已撤销动作。稍停一下再说。')
             elif k=='event':self.event(item)
         if self.s and self.preview is not None:
             candidate=self.s.proposed
             if not self.s.policy.gate.valid(self.preview) or candidate is None:self.no_preview()
             elif time.perf_counter()-candidate.ready>12:
                 self.s.stop('expired');self.no_preview();self.say('落点已过期。请重新发出指令。')
+            elif self.s.desktop:
+                frame=self.s.video.frame
+                if (frame is None or not same_pixels(candidate.observation.frame,frame,candidate.point)
+                        or not self.s.w.valid_target(frame,candidate.point,candidate.target)):
+                    self.s.stop('changed');self.no_preview()
+                    self.say('落点被遮挡或画面已变化，本次没有点击。请重新发指令。',RED)
         if not self.exiting:self.r.after(45,self.pump)
     def redraw(self):
         if self.exiting:return
         cv=self.canvas;w=cv.winfo_width();h=cv.winfo_height()
         f=self.s.video.frame if self.s and not self.s.video.error else None
         self.meter.delete('all')
-        power=min(1.,self.s.audio.segmenter.level*9.) if self.s else 0.
+        seg=self.s.audio.segmenter if self.s else None
+        power=getattr(seg,'meter',min(1.,seg.level*9.)) if seg else 0.
+        if self.mic and not self.preview:
+            hint=input_hint(seg)
+            if hint and not self.heard and not self.mic.interrupted:self.say(hint)
         for j in range(36):
             self.meter.create_rectangle(j*8,2,j*8+6,8,fill=TEAL if j<36*power else '#dce6ed',width=0)
         if self.s:
@@ -444,14 +559,18 @@ class App:
                 cv.create_rectangle(mid-41,center-70,mid+41,center-12,fill='#ffffff',outline='#8fa9b8',width=2)
                 for j,z in enumerate([8,23,34,18,26,12]):
                     cv.create_line(mid-20+j*8,center-40-z/2,mid-20+j*8,center-40+z/2,fill=TEAL,width=4,capstyle='round')
-                cv.create_text(mid,center+21,text='正在加载本地模型' if self.loading else '选择一个窗口开始',fill=INK,font=face(20,True))
-                cv.create_text(mid,center+55,text='GPU 0 + GPU 1     /     本地运行' if self.loading else '打开练习文档后，点“查找下一个”即可回放语音',fill=DIM,font=face(13))
+                cv.create_text(mid,center+21,text='正在加载本地模型' if self.loading else '连接整个桌面',fill=INK,font=face(20,True))
+                cv.create_text(mid,center+55,text='GPU 0 + GPU 1     /     本地运行' if self.loading else '可以跨窗口操作，也可以刷新列表改选单个窗口',fill=DIM,font=face(13))
             else:
-                img=Image.fromarray(f.bgr[:,:,::-1])
-                scale=min((w-24)/img.width,(h-24)/img.height,1.3)
-                ww=max(1,int(img.width*scale));hh=max(1,int(img.height*scale))
+                scale=min((w-24)/f.rect[2],(h-24)/f.rect[3],1.3)
+                ww=max(1,int(f.rect[2]*scale));hh=max(1,int(f.rect[3]*scale))
                 offx=(w-ww)//2;offy=(h-hh)//2
-                self.photo=ImageTk.PhotoImage(img.resize((ww,hh),Image.Resampling.LANCZOS))
+                if f.scene is not None:
+                    import cv2
+                    thumb=cv2.resize(f.bgr,(ww,hh),interpolation=cv2.INTER_AREA)
+                    img=Image.fromarray(cv2.cvtColor(thumb,cv2.COLOR_BGR2RGB))
+                else:img=Image.fromarray(f.bgr[:,:,::-1]).resize((ww,hh),Image.Resampling.LANCZOS)
+                self.photo=ImageTk.PhotoImage(img)
                 cv.create_rectangle(offx-1,offy-1,offx+ww,offy+hh,outline=LINE)
                 cv.create_image(offx,offy,anchor='nw',image=self.photo)
                 if provisional and not pending and provisional.observation.frame.rect==f.rect:
@@ -472,6 +591,7 @@ class App:
         self.r.destroy()
 def main():
     r=tk.Tk();app=App(r)
+    if '--choose' not in sys.argv:r.after(150,app.connect_desktop)
     try:r.mainloop()
     finally:
         if not app.exiting:app.quit()
